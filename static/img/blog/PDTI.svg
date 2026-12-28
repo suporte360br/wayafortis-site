@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 628" width="1200" height="628">
+<defs><linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1920"/><stop offset="1" stop-color="#132F38"/></linearGradient>
+<radialGradient id="b"><stop offset="0" stop-color="#00B08D" stop-opacity=".55"/><stop offset="1" stop-color="#00B08D" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="628" fill="url(#f)"/><circle cx="925" cy="320" r="360" fill="url(#b)"/><circle cx="925" cy="320" r="150" fill="none" stroke="#00B08D" stroke-opacity="0.34" stroke-width="2"/><circle cx="925" cy="320" r="235" fill="none" stroke="#00B08D" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="3 14"/><circle cx="925" cy="320" r="325" fill="none" stroke="#00B08D" stroke-opacity="0.22" stroke-width="2"/><circle cx="925" cy="320" r="420" fill="none" stroke="#00B08D" stroke-opacity="0.16" stroke-width="2" stroke-dasharray="3 14"/><circle cx="925" cy="320" r="520" fill="none" stroke="#00B08D" stroke-opacity="0.10" stroke-width="2"/><circle cx="865" cy="213" r="3" fill="#00B08D" opacity=".55"/><circle cx="1012" cy="391" r="4" fill="#00B08D" opacity=".55"/><circle cx="786" cy="480" r="5" fill="#00B08D" opacity=".55"/><circle cx="973" cy="265" r="6" fill="#00B08D" opacity=".55"/><circle cx="766" cy="157" r="3" fill="#00B08D" opacity=".55"/><circle cx="963" cy="363" r="4" fill="#00B08D" opacity=".55"/><circle cx="1061" cy="206" r="5" fill="#00B08D" opacity=".55"/><circle cx="1110" cy="128" r="6" fill="#00B08D" opacity=".55"/><circle cx="1135" cy="349" r="3" fill="#00B08D" opacity=".55"/>
+<g transform="translate(769 164) scale(13)" fill="none" stroke="#fff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h9l5 5v15H5z"/><path d="M14 2v5h5M8 12h8M8 16h8"/></g>
+<rect x="72" y="420" width="90" height="8" rx="4" fill="#00B08D"/>
+<g font-family="Montserrat,'Segoe UI',Arial,sans-serif" fill="#fff">
+<text x="72" y="505" font-size="56" font-weight="800">Políticas e Planos</text>
+<text x="72" y="567" font-size="26" font-weight="700" letter-spacing="7" fill="#BFC5CC">WAYA FORTIS</text></g>
+</svg>
