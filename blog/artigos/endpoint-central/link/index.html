@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+    <head>
+        
+        <meta property="og:type" content="website" />              
+        <meta property='og:locale' content='pt_BR'/>
+        <meta property='og:site_name' content='Waya Fortis'/>
+        <meta property="og:url" content="/blog/artigos/endpoint-central/" />
+        <meta name="robots" content="index, follow">
+
+        
+  <meta property="og:title" content="Endpoint Central" />    
+  <meta property="og:image" content="/uploads/endpoint_427dc4b477.png" />
+  <meta property="article:published_time" content="2024-05-29T14:00:17.156Z">
+  <meta property="article:author" content="Waya Fortis">
+  <meta name="description" content="A Solução **Endpoint Central** amplia um serviço tradicional de gerenciamento de endpoints (notebooks e desktops), oferecendo mais profundidade e personalização.
+">
+  <meta property="og:description" content="A Solução **Endpoint Central** amplia um serviço tradicional de gerenciamento de endpoints (notebooks e desktops), oferecendo mais profundidade e personalização.
+">    
+
+
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">             
+        <link rel="icon" href="/favicon.ico" sizes="any" /><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <title>Endpoint Central</title>        
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="author" content="Waya Fortis">        
+        
+        
+            <meta property="og:type" content="article" />            
+        
+
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        
+        <meta name="keywords" content="Waya Fortis, Waya Fortis, Waya Fortis, Cyber, Cybersecurity, Cybersegurança, Information Security, Segurança da informação, Security Consulting Consultoria, Cyber Defense, Defesa Cibernética, Cloud Security, Segurança em Cloud, Security Operations Center, SOC, Continuidade de negócios, Privacidade, Prevenção, Data Protection, Threat Intel, Threat Intelligence, threat hunting, Endpoint Security, , Service Desk,, IT Security, Segurança em Tecnologia, Tecnologia, TI, Gestão de Vulnerabilidades, Penetration Test, Pentest, Teste de Intrusão, Teste de Penetração, Security Compliance, Risk Management, Gestão de Risco, CSIRT, Gestão de Incidentes de Segurança, Security Incident Response, Incident Response, NOC, Phishing Protection, Security Awareness, Programa de conscientização, Pílulas de segurança, Firewall Protection, Identity and Access Management, Gestão de Acessos, Encryption Services, Secure Web Gateway, Zero Trust, ZTNA, Zero Trust Network Access, Audit, Auditoria,  Avaliação de Conformidade, Assessment, Compliance, Managed Security Services, Cybersecurity Solutions, Cyber Risk Assessment, Security Monitoring, Monitoramento de segurança, ICMA, Inteligência Cibernetica e Monitoramento de Ameaças, Keycloak, GLPI, Orange Testing, Simulação de Phishing, Portal de segurança, matérias de segurança, IAM, IDM, ITSM SIEM, Microsoft 365, Cofre de senhas, SSO, E-learning segurança, DLP, Data Loss Prevention, Engenharia social, Malware, Phishing, Vishing, Smishing, golpe, fraude, RFC 2142, RFC 2350, DMARC, DKIM e SPF">   
+        
+        <link nonce="f77fea7bbe05302c20e375e496dd8331cd17d1f047b500b501f49a343e04dacd" rel="stylesheet" href="/static/css/raleway.css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+
+        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/vendor/bootstrap.min.css" as="style" >
+        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/vendor/bootstrap.min.css"></noscript>
+
+        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/cookieconsent.css">
+        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/cookieconsent.css"></noscript>
+
+        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/portal.css">
+        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/portal.css"></noscript>                
+        
+        
+  <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/post-modern.css">
+
+        <link rel="stylesheet" href="/static/css/bootstrap-icons.css">
+
+
+        
+        
+    <style id="wf-sem-servidor">#search-bar,#search-backdrop,#lawSearchForm,#verbeteSearchForm,#userMenu,[aria-label="Abrir busca"]{display:none!important}</style>
+</head>
+    <body>
+
+        
+
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light p-0">
+    <div class="container-fluid">
+
+      <a class="navbar-brand ms-4 ps-3" href="/">
+        <img class="header-logo" src="/static/img/wayafortis-logo.svg" alt="Logo Waya Fortis"/>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse me-5" id="navbarSupportedContent">
+
+        
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="menu-cherokee" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              A Waya Fortis
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="menu-cherokee">
+              <li><a class="dropdown-item" href="/quem-somos/">Nossa História</a></li>
+              <li><a class="dropdown-item" href="/quem-somos/#missao-e-valores">Missão, Visão e Valores</a></li>
+<li><a class="dropdown-item" href="/apresentacao-institucional/">Apresentação Institucional</a></li>
+              <li><a class="dropdown-item" href="/politica-de-privacidade/">Política de Privacidade e Proteção de Dados</a></li>
+              <li><a class="dropdown-item" href="/cartilha-codigo-de-conduta-etica-e-compliance/">Código de Conduta, Ética e Compilance</a></li>
+              <li><a class="dropdown-item" href="/politica-esg/">Política de ESG</a></li>
+              <li><a class="dropdown-item" href="/cartilha-manual-de-boas-praticas-em-home-office/">Manual de Boas Práticas em Home Office</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="menu-fazemos" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              O que fazemos
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="menu-fazemos">
+              <li><a class="dropdown-item" href="/o-que-fazemos/servicos-seguranca/">Segurança da Informação</a></li>
+              <li>
+                <a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/soc/">
+                  - Centro de Monitoramento - SOC/NOC
+                </a>                
+              </li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/seguranca-da-informacao/">- Consultoria em Segurança da Informação</a></li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/cyber-security/">- Cybersecurity</a></li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/solucoes/continuidade-de-negocios/">- Continuidade de Negócios</a></li>
+
+              <li>
+                <a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/o-que-fazemos/treinamento-e-conscientizacao/">
+                  - Treinamento e Conscientização
+                </a>                
+              </li>
+
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/ciso-as-a-service/">- Ciso as a Service</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/servicos-tecnologia/">Tecnologia da Informação</a></li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/tecnologia-da-informacao/">- Consultoria em TI</a></li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/ti-as-a-service/">- TI as a service</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/solucoes-cherokee/">Soluções</a></li>
+              <li><a class="dropdown-item" href="/servicos/alocacao-de-recursos/">Alocação de Recursos</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/auditoria/">Auditorias</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/prevencao-a-fraudes/">Prevenção</a></li>
+              <li><a class="dropdown-item" href="/solucoes/avalia%C3%A7%C3%A3o-de-conformidade/">Avaliação de Conformidade</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownBlog" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Blog e Notícias
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdownBlog">
+              <li><a class="dropdown-item" href="/blog/artigos/">Blog</a></li>
+              <li><a class="dropdown-item" href="/cartilha-de-seguranca-para-internet/">Cartilha de Segurança para Internet</a></li>
+              <li><a class="dropdown-item" href="/dicas/seguranca">Dicas de Segurança</a></li>
+              <li><a class="dropdown-item" href="/filmes-e-series/">Filmes e Séries</a></li>
+              <li><a class="dropdown-item" href="/principais-eventos">Principais Eventos</a></li>
+              <li><a class="dropdown-item" href="/cursos-e-treinamentos">Cursos e Treinamentos</a></li>
+              <li><a class="dropdown-item" href="/glossario/">Glossário</a></li>
+              <li><a class="dropdown-item" href="/leis/">Leis</a></li>
+              <li><a class="dropdown-item" href="/referencias/">Principais Referências</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownContato" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Contato
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdownContato">
+              <li><a class="dropdown-item" href="/contato/">Fale Conosco</a></li>
+              <li><a class="dropdown-item" href="/trabalhe-conosco">Faça parte do nosso time</a></li>
+              <li><a class="dropdown-item" href="/requisicao-de-dados/">Manutenção de Dados Pessoais</a></li>
+              <li><a class="dropdown-item" href="/csirt/">Notificação de Incidente</a></li>
+            </ul>
+          </li>
+         
+
+        </ul>
+
+        <!-- Barra de busca -->
+          <form id="search-bar" class="">
+            <div class="d-flex align-items-center container-fluid p-0">
+              <input id="searchInput" class="form-control ps-0 pe-0" type="search" placeholder="Buscar em todo o site" aria-label="Search">
+              <button class="btn p-1 me-1" type="submit" aria-label="Buscar" title="Buscar">
+                <svg xmlns="http://www.w3.org/2000/svg" class="header-icon" width="21" height="21" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 
+                          3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85zm-5.242 
+                          1.656a5.5 5.5 0 1 1 0-11 
+                          5.5 5.5 0 0 1 0 11z"/>
+                </svg>
+              </button>
+              <button type="button" id="btn-close-search" class="btn p-1" aria-label="Fechar busca" title="Fechar Busca">
+                <!-- X (fechar) -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="header-icon" width="21" height="21" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M2.146 2.146a.5.5 0 0 1 .708 0L8 
+                          7.293l5.146-5.147a.5.5 0 0 1 
+                          .708.708L8.707 8l5.147 
+                          5.146a.5.5 0 0 1-.708.708L8 
+                          8.707 2.854 13.854a.5.5 0 0 
+                          1-.708-.708L7.293 8 2.146 
+                          2.854a.5.5 0 0 1 0-.708z"/>
+                </svg>
+              </button>
+            </div>
+          </form>        
+
+        <!-- Ícones do cabeçalho -->
+        <div class="d-flex align-items-center ms-3" id="header-icons">          
+
+          <!-- Botão/ícone de busca (visível inicialmente) -->
+          <button id="btn-open-search" class="btn p-2" aria-label="Abrir busca" title="Abrir Busca">
+            <!-- Lupa -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="header-icon" width="21" height="21" fill="currentColor" viewBox="0 0 16 16" >
+              <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 3.85a1 
+                      1 0 0 0 1.415-1.414l-3.85-3.85zm-5.242 
+                      1.656a5.5 5.5 0 1 1 0-11 
+                      5.5 5.5 0 0 1 0 11z"/>
+            </svg>
+          </button>
+          
+          
+
+          <!-- Ícone de usuário com dropdown -->
+          <div class="dropdown ms-3">
+            <button class="btn btn-link p-2 dropdown-toggle" id="userMenu" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Portal de Colaboradores" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Área restrita">
+              <svg xmlns="http://www.w3.org/2000/svg" class="header-icon header-icon-user" width="21" height="21" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
+                <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 
+                      1 0 8zm8-7a7 7 0 0 
+                      0-5.468 11.37C3.242 11.226 
+                      5.52 10 8 10s4.757 1.225 
+                      5.468 2.37A7 7 0 0 0 8 1z"/>
+              </svg>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userMenu">
+              <li><a class="dropdown-item" href="/area-restrita/">Colaboradores</a></li>
+              <li><a class="dropdown-item" href="#">Sistemas</a></li>
+            </ul>
+          </div>
+
+          <!-- Ícone dinâmico com texto -->
+          
+          
+            <div class="d-flex justify-content-start">
+              
+              <a class="btn btn-link p-2 ms-2 me-0" data-texto="Dezembro Vermelho: Informação e prevenção contra o HIV/AIDS" aria-label="Campanha" href="/blog/artigos/dezembro-vermelho/" title="Dezembro Vermelho: Informação e prevenção contra o HIV/AIDS">
+                <img class="header-campaign-logo" src="/uploads/Logo_Vermelho_1d1b3a066c.png" width="21" height="21" alt="Logo Dezembro Vermelho: Informação e prevenção contra o HIV/AIDS"/>
+              </a>
+            
+            </div>
+            
+              
+            
+          
+            
+          
+
+        </div>
+
+      </div>
+    </div>
+  </nav>
+</header>
+
+<div id="search-backdrop" class="search-backdrop d-none"></div>
+        
+        <main>
+            
+
+<section class="post-header p-5 d-flex flex-column flex-lg-row">
+
+  <!-- Coluna esquerda: Imagem + Tags + Data -->
+  <div class="cover-container d-flex flex-column align-items-start pe-lg-5 mb-4 mb-lg-0">
+    <img src="/uploads/endpoint_427dc4b477.png" 
+         alt="Imagem - Endpoint Central" 
+         class="post-cover img-fluid rounded shadow-sm mb-2" 
+         loading="lazy" width="1000">
+
+    <div class="d-flex w-100 justify-content-between">
+      <!-- Tags alinhadas à esquerda -->
+      <div class="tags-container d-flex flex-wrap justify-content-start align-items-end">
+        
+          
+          <a href="/blog/artigos/tags/software" 
+             class="badge bg-success me-2">software</a>
+        
+          
+          <a href="/blog/artigos/tags/gerenciamento" 
+             class="badge bg-success me-2">gerenciamento</a>
+        
+      </div>
+
+      <!-- Data alinhada à direita -->
+      <div class="post-meta">
+        <span class="post-date">25/05/2021</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Coluna direita: Últimos posts -->
+  <div class="last-posts-container d-flex flex-column align-items-start">
+    <h3 class="mb-3 page-title-h2">Últimos Posts</h3>
+    
+      <a class="footer-link mb-4" href="/blog/artigos/keycloak-a-solucao-completa-para-gestao-de-identidade-e-acesso">            
+        <div class="d-flex justify-content-start align-items-center">              
+          <img class="me-2 footer-blog-img" loading="lazy" src="/uploads/thumbnail_keycloak_0587fb5d4b.png" alt="Keycloak: A Solução Completa para Gestão de Identidade e Acesso"/>              
+          <div class="d-flex flex-column justify-content-center align-items-start">
+            <p class="mb-1">Keycloak: A Solução Completa para Gestão de Identidade e Acesso</p>
+            <p class="mb-0 text-muted small">By Waya Fortis</p>
+          </div>  
+        </div>            
+      </a>
+    
+      <a class="footer-link mb-4" href="/blog/artigos/ia-para-seguranca">            
+        <div class="d-flex justify-content-start align-items-center">              
+          <img class="me-2 footer-blog-img" loading="lazy" src="/uploads/thumbnail_IA_para_Seguranca_8867f0d6e1.png" alt="IA para Segurança: Como a Inteligência Artificial está transformando a proteção das empresas "/>              
+          <div class="d-flex flex-column justify-content-center align-items-start">
+            <p class="mb-1">IA para Segurança: Como a Inteligência Artificial está transformando a proteção das empresas </p>
+            <p class="mb-0 text-muted small">By Waya Fortis</p>
+          </div>  
+        </div>            
+      </a>
+    
+      <a class="footer-link mb-4" href="/blog/artigos/seguranca-para-ia">            
+        <div class="d-flex justify-content-start align-items-center">              
+          <img class="me-2 footer-blog-img" loading="lazy" src="/uploads/thumbnail_Blog_IA_f231975fd6.png" alt="Segurança para IA: Como proteger empresas e dados na era da Inteligência Artificial "/>              
+          <div class="d-flex flex-column justify-content-center align-items-start">
+            <p class="mb-1">Segurança para IA: Como proteger empresas e dados na era da Inteligência Artificial </p>
+            <p class="mb-0 text-muted small">By Waya Fortis</p>
+          </div>  
+        </div>            
+      </a>
+    
+  </div>
+
+</section>
+
+<article class="post-body p-5 pb-0 pt-0">
+  <!-- Título -->
+  <h1 class="page-title mb-3">Endpoint Central</h1>
+
+  <div class="post-content">
+    <p>A Solução <strong>Endpoint Central</strong> amplia um serviço tradicional de gerenciamento de endpoints (notebooks e desktops), oferecendo mais profundidade e personalização.</p>
+    <p>Automatize rotinas regulares de gerenciamento de endpoint, como instalação de patches, implantação de software, geração de imagens e implantação de sistemas operacionais. Além disso, ele também permite que você gerencie ativos e licenças de software, monitore estatísticas de uso de software, gerencie o uso de dispositivos USB, controle de endpoints remotos e muito mais. Como um gerenciador de endpoints, o Endpoint Central oferece suporte aos sistemas operacionais Windows, Mac e Linux.</p>
+<p>Gerencie seus dispositivos móveis para implantar perfis e políticas, configurar dispositivos para wifi, VPN, contas de e-mail, etc. Aplique restrições em instalações de aplicativos, uso de câmera, navegador e proteja seus dispositivos habilitando senha, bloqueio e limpeza remota, etc. Gerencie todos os seus smartphones e tablets iOS, Android e Windows a partir de uma única console.</p>
+<h2>Endpoint Security add-on para Endpoint Central: quebrando os silos entre gerenciamento de endpoint e segurança</h2>
+<p>O maior desafio das organizações em crescimento, atualmente, é o número crescente de terminais. Com o aumento acentuado dos endpoints, as soluções tradicionais de antivírus, varredura de arquivos e segurança não são páreo para as brechas de segurança que esses dispositivos representam para a rede. Em um estudo conduzido pela CISO MAG, cerca de 37% dos entrevistados não usavam nenhum tipo de solução para proteção de endpoint ou estavam apenas no processo de avaliação de possíveis soluções de segurança. O mesmo estudo teve cerca de 33% afirmando que o maior desafio com soluções de segurança de endpoint está na complexidade de implantação, gerenciamento e uso.</p>
+<p>Vários painéis, agentes e processos de segurança complexos costumam causar mais confusão do que ajudar a proteger a rede. Para evitar o incômodo envolvendo com várias soluções de segurança, o Endpoint Central agora apresenta o Endpoint Security add-on, que irá lidar com a segurança holística e o gerenciamento de todos os endpoints em sua rede.</p>
+<h2>Novos recursos de Segurança</h2>
+<ol>
+<li>Identificação de vulnerabilidades dos endpoints</li>
+<li>Extensão de segurança do navegador</li>
+<li>Extensão de controle de aplicativos</li>
+<li>Extensão de controle de dispositivos</li>
+<li>Extensão de gerenciamento do BitLocker</li>
+</ol>
+<h2>1. Identificação de vulnerabilidades dos endpoints</h2>
+<p>Verifique regularmente todos os seus endpoints gerenciados em busca de vulnerabilidades conhecidas, ameaças e configurações incorretas (padrão ou insatisfatórias) para selar os pontos de entrada de ataques cibernéticos com nossa avaliação completa de vulnerabilidade e recursos de mitigação</p>
+<ul>
+<li>Avaliação de vulnerabilidade: identifique e avalie riscos reais de uma infinidade de vulnerabilidades espalhadas por sua rede</li>
+<li>Gerenciamento de configuração de segurança: acompanhe os desvios de configuração e implante configurações seguras para eliminar brechas de segurança.</li>
+<li>Mitigação de vulnerabilidade de dia zero: identifique e reduza vulnerabilidades de dia zero com scripts pré-construídos e testados.</li>
+<li>Proteção do servidor da web: detecta e corrige SSL expirado, acesso inadequado ao diretório raiz da web e outras falhas do servidor da web.</li>
+<li>Auditoria de software de alto risco: analise e desinstale o software inseguro, não autorizado e sem suporte do fornecedor.</li>
+<li>Auditoria de antivírus: obtenha informações sobre sistemas nos quais o antivírus está ausente, inativo e desatualizado.</li>
+<li>Auditoria de porta: monitore as portas em uso e os processos em execução e identifique portas não intencionais que podem ser ativadas por malware ou aplicativos desconhecidos.</li>
+</ul>
+<h2>2. Extensão de segurança do navegador</h2>
+<p>Os navegadores são provavelmente os endpoints mais negligenciados e os pontos de entrada mais comuns para malware. Monitore e aplique medidas de segurança nos navegadores usados ​​em sua organização com nosso conjunto inclusivo de recursos para segurança do navegador.</p>
+<ul>
+<li>Controle e gerenciamento: exerça controle sobre a instalação e o uso de extensões e plug-ins do navegador.</li>
+<li>Filtro da Web: controle o acesso à Internet fornecendo ou negando acesso a sites específicos.</li>
+<li>Filtro de download: restrinja os downloads de arquivos de sites não autorizados e garanta uma navegação segura.</li>
+<li>Roteamento de navegador: direcione automaticamente aplicativos legados web para navegadores legados quando abertos em navegadores modernos.</li>
+<li>Gerenciador de regras Java: atribua versões Java específicas a aplicativos da web com base em requisitos.</li>
+<li>Personalização do navegador: gerencie marcadores, defina navegadores padrão, configure políticas para aprimorar a segurança do navegador e adapte as configurações do navegador para atender aos seus requisitos organizacionais.</li>
+<li>Bloqueio do navegador: aplique o modo quiosque com sites e aplicativos comerciais da Web aprovados por TI.</li>
+<li>Conformidade do navegador: descubra o status de conformidade dos computadores com as configurações de segurança e alcance 100% de conformidade.</li>
+</ul>
+<h2>3. Extensão de controle de aplicativos</h2>
+<p>Aplicativos não autorizados que representam um risco para a segurança e produtividade da sua organização? Use nosso conjunto abrangente de recursos para controlar aplicativos colocando-os na lista negra, na lista branca ou na lista cinza com facilidade.</p>
+<ul>
+<li>Lista de permissões de aplicativos: crie listas de permissões automaticamente, especificando seus pré-requisitos na forma de regras de controle de aplicativos.</li>
+<li>Lista negra de aplicativos: controle a improdutividade e limite os riscos de ataques cibernéticos, bloqueando aplicativos não comerciais e executáveis ​​mal-intencionados.</li>
+<li>Regulador de flexibilidade: regula o nível de flexibilidade preferido durante a aplicação das políticas de controle de aplicativos.</li>
+<li>Gerenciamento de privilégios de endpoint: evite ataques de elevação de privilégio atribuindo acesso privilegiado específico de aplicativo com base na necessidade.</li>
+</ul>
+<h2>4. Complemento de controle de dispositivo</h2>
+<p>Diga adeus aos USBs perdidos em sua rede. Regule e restrinja dispositivos periféricos em sua organização e monitore de perto a transferência de arquivos dentro e fora de sua rede com nossos recursos cuidadosamente selecionados para controle de dispositivos.</p>
+<ul>
+<li>Controle de dispositivos e portas: controle todas as portas e dispositivos removíveis conectados, bloqueie o acesso não autorizado aos seus dados e monitore todas as ações de dispositivos e arquivos de forma eficaz.</li>
+<li>Controle de acesso a arquivos: evite a perda de dados com políticas de controle de acesso baseadas em funções estritas – defina permissão somente leitura, bloqueie a cópia de dados de dispositivos e muito mais.</li>
+<li>Controle de transferência de arquivos: Limite as transferências de dados sem precedentes – limite as transferências de arquivos definindo o tamanho máximo e o tipo de arquivo que pode ser transferido do seu computador.</li>
+<li>Lista de dispositivos confiáveis: crie acesso exclusivo para dispositivos para acessar seu computador, adicionando-os à lista de dispositivos confiáveis.</li>
+<li>Acesso temporário: Crie um acesso seguro e temporário para dispositivos acessarem seus computadores quando quiserem e o que desejam de forma eficaz.</li>
+<li>Sombreamento de arquivos: proteja os arquivos envolvidos nas operações de transferência de dados, criando e armazenando cópias espelhadas em compartilhamentos protegidos por senha.</li>
+<li>Rastreamento de arquivo: monitore as ações do arquivo em tempo real, registre detalhes importantes, como nomes e localizações de arquivos, junto com os computadores, dispositivos e usuários envolvidos.</li>
+</ul>
+<h2>5. Extensão de gerenciamento do BitLocker</h2>
+<p>Habilite o armazenamento de dados apenas em dispositivos criptografados com BitLocker para proteger dados confidenciais / corporativos contra roubo. Monitore a criptografia do BitLocker e o status do TPM em todos os dispositivos gerenciados.</p>
+<p>Para obter mais detalhes sobre o Endpoint Security Add-on, verifique algumas perguntas frequentes e outros recursos de segurança de endpoint no Desktop Central.</p>
+<p><strong>Link matéria original:</strong> <a href="link">https://www.manageengine.com/products/desktop-central/endpoint-security-features.html?endpoint_security_hp</a></p>
+  </div>
+
+  
+    
+
+</article> 
+
+
+
+
+        </main>
+
+        
+<footer >    
+   <div class="row justify-content-center no-glutters">
+    <div class="col-md-4 ps-4 pe-4">
+      <div class="link-container">
+        <p class="footer-title mb-2">
+          Sobre a Waya Fortis
+        </p>
+        <ul class="list-unstyled">
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/o-que-fazemos/solucoes-cherokee/">Soluções</a></li>
+<li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/csirt/">CSIRT</a></li>
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/estatisticas-de-incidentes-brasil/">Estatística de Incidentes no Brasil</a></li>
+</ul>
+      </div>  
+      <div class="link-container">
+        <p class="footer-title mb-2">
+          Sobre o Site
+        </p>
+        <ul class="list-unstyled" >
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/politica-de-privacidade/">Políticas de Privacidade</a></li>
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/termos-de-uso/">Termos de Uso</a></li>
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/politica-de-cookies/">Políticas de Cookie</a></li>
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a href="#" data-cc="show-preferencesModal" class="footer-link">Atualizar Preferências de Cookies</a></li>          
+        </ul>
+      </div>   
+        
+    </div>
+    <div class="col-md-4 ps-4 pe-4">
+      <div class="link-container">
+        <p class="footer-title mb-2">
+          Contatos
+        </p>
+        <ul class="list-unstyled" >
+          <li class="d-flex align-items-center"><img height="10px" width="10px" loading="lazy" class="me-2" src="/static/img/map.svg" alt="Ícone site"/><a class="footer-link" href="/">wayafortis.com.br</a></li>
+          <li class="d-flex align-items-center"><img height="10px" width="10px" loading="lazy" class="me-2" src="/static/img/envelope.svg" alt="Ícone envelope"/>contato@wayafortis.com.br</li>                   
+        </ul>
+        
+      </div>  
+      <p class="mb-1 mt-4">DPO | Encarregado de Dados</p>
+      <a href="mailto:dpo@wayafortis.com.br" class="mb-2">dpo@wayafortis.com.br</a>
+    </div>    
+    <div class="col-md-4 ps-4 pe-4 d-flex justify-content-start align-items-start">
+      <div class="link-container">
+        <p class="footer-title mb-2">
+          Últimos Posts
+        </p>
+        <div class="lastPosts-container d-flex flex-column justify-content-start">
+          
+            <a class="footer-link mb-5" href="/blog/artigos/keycloak-a-solucao-completa-para-gestao-de-identidade-e-acesso">            
+              <div class="d-flex justify-content-start align-items-center">              
+                <img  class="me-2 footer-blog-img" loading="lazy" src=/uploads/thumbnail_keycloak_0587fb5d4b.png alt="Ícone Mapa"/>              
+                <div class="d-flex flex-column justify-content-center align-items-start">
+                  <p class="mb-1">Keycloak: A Solução Completa para Gestão de Identidade e Acesso</p>
+                  <p class="mb-0">By Waya Fortis</p>
+                </div>  
+              </div>            
+            </a>
+          
+            <a class="footer-link mb-5" href="/blog/artigos/ia-para-seguranca">            
+              <div class="d-flex justify-content-start align-items-center">              
+                <img  class="me-2 footer-blog-img" loading="lazy" src=/uploads/thumbnail_IA_para_Seguranca_8867f0d6e1.png alt="Ícone Mapa"/>              
+                <div class="d-flex flex-column justify-content-center align-items-start">
+                  <p class="mb-1">IA para Segurança: Como a Inteligência Artificial está transformando a proteção das empresas </p>
+                  <p class="mb-0">By Waya Fortis</p>
+                </div>  
+              </div>            
+            </a>
+          
+            <a class="footer-link mb-5" href="/blog/artigos/seguranca-para-ia">            
+              <div class="d-flex justify-content-start align-items-center">              
+                <img  class="me-2 footer-blog-img" loading="lazy" src=/uploads/thumbnail_Blog_IA_f231975fd6.png alt="Ícone Mapa"/>              
+                <div class="d-flex flex-column justify-content-center align-items-start">
+                  <p class="mb-1">Segurança para IA: Como proteger empresas e dados na era da Inteligência Artificial </p>
+                  <p class="mb-0">By Waya Fortis</p>
+                </div>  
+              </div>            
+            </a>
+          
+                                    
+        </div>
+      </div>         
+      
+    </div>
+   </div>
+   <div class="row justify-content-center align-items-center">
+    <p class="col d-flex justify-content-center align-items-center mb-0">Suas informações, acessíveis só pra você</p>
+   </div>
+</footer>
+ 
+
+        <script nonce="NGINX_CSP_NONCE"  type="text/javascript" src="/uploads/bootstrap_bundle_min_de09a4b879.js"></script>
+        <script nonce="NGINX_CSP_NONCE"  type="text/javascript" src="/static/js/portal.js"></script>
+        <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/cookieconsent-config.js"></script>
+        <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/header.js"></script>
+        
+  <script nonce="NGINX_CSP_NONCE" src="/static/js/axios.min.js"></script>        
+  <script nonce="NGINX_CSP_NONCE" src="/static/js/post_detail.js"></script>
+  <script nonce="NGINX_CSP_NONCE" type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Endpoint Central",
+    "image": ["/uploads/endpoint_427dc4b477.png"],
+    "datePublished": "2024-05-29T14:00:16.140Z",
+    "dateModified": "2025-07-30T19:46:51.808Z",
+    "author": { "@type": "Organization", "name": "Waya Fortis", "url": "/" },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Waya Fortis",
+      "logo": { "@type": "ImageObject", "url": "/static/img/wayafortis-icon.svg" }
+    },
+    "description": "A Solução **Endpoint Central** amplia um serviço tradicional de gerenciamento de endpoints (notebooks e desktops), oferecendo mais profundidade e personalização.
+",
+    "articleBody": "
+Automatize rotinas regulares de gerenciamento de endpoint, como instalação de patches, implantação de software, geração de imagens e implantação de sistemas operacionais. Além disso, ele também permite que você gerencie ativos e licenças de software, monitore estatísticas de uso de software, gerencie o uso de dispositivos USB, controle de endpoints remotos e muito mais. Como um gerenciador de endpoints, o Endpoint Central oferece suporte aos sistemas operacionais Windows, Mac e Linux.
+
+Gerencie seus dispositivos móveis para implantar perfis e políticas, configurar dispositivos para wifi, VPN, contas de e-mail, etc. Aplique restrições em instalações de aplicativos, uso de câmera, navegador e proteja seus dispositivos habilitando senha, bloqueio e limpeza remota, etc. Gerencie todos os seus smartphones e tablets iOS, Android e Windows a partir de uma única console.
+
+## Endpoint Security add-on para Endpoint Central: quebrando os silos entre gerenciamento de endpoint e segurança
+O maior desafio das organizações em crescimento, atualmente, é o número crescente de terminais. Com o aumento acentuado dos endpoints, as soluções tradicionais de antivírus, varredura de arquivos e segurança não são páreo para as brechas de segurança que esses dispositivos representam para a rede. Em um estudo conduzido pela CISO MAG, cerca de 37% dos entrevistados não usavam nenhum tipo de solução para proteção de endpoint ou estavam apenas no processo de avaliação de possíveis soluções de segurança. O mesmo estudo teve cerca de 33% afirmando que o maior desafio com soluções de segurança de endpoint está na complexidade de implantação, gerenciamento e uso.
+
+Vários painéis, agentes e processos de segurança complexos costumam causar mais confusão do que ajudar a proteger a rede. Para evitar o incômodo envolvendo com várias soluções de segurança, o Endpoint Central agora apresenta o Endpoint Security add-on, que irá lidar com a segurança holística e o gerenciamento de todos os endpoints em sua rede.
+
+## Novos recursos de Segurança
+  1. Identificação de vulnerabilidades dos endpoints
+  2. Extensão de segurança do navegador
+  3. Extensão de controle de aplicativos
+  4. Extensão de controle de dispositivos
+  5. Extensão de gerenciamento do BitLocker
+  
+## 1. Identificação de vulnerabilidades dos endpoints
+Verifique regularmente todos os seus endpoints gerenciados em busca de vulnerabilidades conhecidas, ameaças e configurações incorretas (padrão ou insatisfatórias) para selar os pontos de entrada de ataques cibernéticos com nossa avaliação completa de vulnerabilidade e recursos de mitigação
+
+  - Avaliação de vulnerabilidade: identifique e avalie riscos reais de uma infinidade de vulnerabilidades espalhadas por sua rede
+  - Gerenciamento de configuração de segurança: acompanhe os desvios de configuração e implante configurações seguras para eliminar brechas de segurança.
+  - Mitigação de vulnerabilidade de dia zero: identifique e reduza vulnerabilidades de dia zero com scripts pré-construídos e testados.
+  - Proteção do servidor da web: detecta e corrige SSL expirado, acesso inadequado ao diretório raiz da web e outras falhas do servidor da web.
+  - Auditoria de software de alto risco: analise e desinstale o software inseguro, não autorizado e sem suporte do fornecedor.
+  - Auditoria de antivírus: obtenha informações sobre sistemas nos quais o antivírus está ausente, inativo e desatualizado.
+  - Auditoria de porta: monitore as portas em uso e os processos em execução e identifique portas não intencionais que podem ser ativadas por malware ou aplicativos desconhecidos.
+
+## 2. Extensão de segurança do navegador
+Os navegadores são provavelmente os endpoints mais negligenciados e os pontos de entrada mais comuns para malware. Monitore e aplique medidas de segurança nos navegadores usados ​​em sua organização com nosso conjunto inclusivo de recursos para segurança do navegador.
+
+  - Controle e gerenciamento: exerça controle sobre a instalação e o uso de extensões e plug-ins do navegador.
+  - Filtro da Web: controle o acesso à Internet fornecendo ou negando acesso a sites específicos.
+  - Filtro de download: restrinja os downloads de arquivos de sites não autorizados e garanta uma navegação segura.
+  - Roteamento de navegador: direcione automaticamente aplicativos legados web para navegadores legados quando abertos em navegadores modernos.
+  - Gerenciador de regras Java: atribua versões Java específicas a aplicativos da web com base em requisitos.
+  - Personalização do navegador: gerencie marcadores, defina navegadores padrão, configure políticas para aprimorar a segurança do navegador e adapte as configurações do navegador para atender aos seus requisitos organizacionais.
+  - Bloqueio do navegador: aplique o modo quiosque com sites e aplicativos comerciais da Web aprovados por TI.
+  - Conformidade do navegador: descubra o status de conformidade dos computadores com as configurações de segurança e alcance 100% de conformidade.
+
+## 3. Extensão de controle de aplicativos
+Aplicativos não autorizados que representam um risco para a segurança e produtividade da sua organização? Use nosso conjunto abrangente de recursos para controlar aplicativos colocando-os na lista negra, na lista branca ou na lista cinza com facilidade.
+
+  - Lista de permissões de aplicativos: crie listas de permissões automaticamente, especificando seus pré-requisitos na forma de regras de controle de aplicativos.
+  - Lista negra de aplicativos: controle a improdutividade e limite os riscos de ataques cibernéticos, bloqueando aplicativos não comerciais e executáveis ​​mal-intencionados.
+  - Regulador de flexibilidade: regula o nível de flexibilidade preferido durante a aplicação das políticas de controle de aplicativos.
+  - Gerenciamento de privilégios de endpoint: evite ataques de elevação de privilégio atribuindo acesso privilegiado específico de aplicativo com base na necessidade.
+  
+## 4. Complemento de controle de dispositivo
+Diga adeus aos USBs perdidos em sua rede. Regule e restrinja dispositivos periféricos em sua organização e monitore de perto a transferência de arquivos dentro e fora de sua rede com nossos recursos cuidadosamente selecionados para controle de dispositivos.
+
+  - Controle de dispositivos e portas: controle todas as portas e dispositivos removíveis conectados, bloqueie o acesso não autorizado aos seus dados e monitore todas as ações de dispositivos e arquivos de forma eficaz.
+  - Controle de acesso a arquivos: evite a perda de dados com políticas de controle de acesso baseadas em funções estritas – defina permissão somente leitura, bloqueie a cópia de dados de dispositivos e muito mais.
+  - Controle de transferência de arquivos: Limite as transferências de dados sem precedentes – limite as transferências de arquivos definindo o tamanho máximo e o tipo de arquivo que pode ser transferido do seu computador.
+  - Lista de dispositivos confiáveis: crie acesso exclusivo para dispositivos para acessar seu computador, adicionando-os à lista de dispositivos confiáveis.
+  - Acesso temporário: Crie um acesso seguro e temporário para dispositivos acessarem seus computadores quando quiserem e o que desejam de forma eficaz.
+  - Sombreamento de arquivos: proteja os arquivos envolvidos nas operações de transferência de dados, criando e armazenando cópias espelhadas em compartilhamentos protegidos por senha.
+  - Rastreamento de arquivo: monitore as ações do arquivo em tempo real, registre detalhes importantes, como nomes e localizações de arquivos, junto com os computadores, dispositivos e usuários envolvidos.
+
+## 5. Extensão de gerenciamento do BitLocker
+Habilite o armazenamento de dados apenas em dispositivos criptografados com BitLocker para proteger dados confidenciais / corporativos contra roubo. Monitore a criptografia do BitLocker e o status do TPM em todos os dispositivos gerenciados.
+
+Para obter mais detalhes sobre o Endpoint Security Add-on, verifique algumas perguntas frequentes e outros recursos de segurança de endpoint no Desktop Central.
+
+**Link matéria original:** [https://www.manageengine.com/products/desktop-central/endpoint-security-features.html?endpoint_security_hp](link)",
+    "url": "/blog/artigos/endpoint\u002Dcentral/",
+    "inLanguage": "pt-BR"
+  }
+  </script>
+
+
+    </body>
+</html>

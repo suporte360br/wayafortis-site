@@ -1,0 +1,107 @@
+.card{
+    width: 20rem;    
+    padding: 0;    
+}
+
+.card-hover:hover{
+    border: 1px solid !important;
+    cursor: pointer !important;
+}
+
+.border-yellow{
+    border: 1px yellow solid;
+  }
+
+  .border-green{
+    border: 1px green solid;
+  }
+
+  .border-red{
+    border: 1px red solid;
+  }
+  
+.card-admin:hover{
+    border-width: 2px;
+    cursor: pointer;
+}
+
+.card-img-top{
+  width: 100%;
+  height: auto; /* Mantém a proporção da imagem */
+  object-fit: cover; /* Pode ser ajustado para 'contain' ou 'cover' conforme necessário */
+}
+.resume-text{
+    text-align: left;
+    height: 75px;
+    overflow: hidden;
+}
+
+.posts-container{
+   display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start; /* Alinha à esquerda por padrão */
+  gap: 25px;
+  
+}
+
+.page-title-h2{
+  font-size: 18px;
+  font-weight: 700;
+  color: black;
+  height: 45px;
+  overflow: hidden;
+  text-align: left;
+}
+
+/* ==== Estilo base dos cards ==== */
+.card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* efeito de elevação */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ==== Borda moderna no topo ==== */
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 4px;                /* altura da borda */
+  width: 0%;                  /* começa invisível */
+  background: linear-gradient(90deg, #0e2a36, #00a884, #008F72);
+  transition: width 0.4s ease;
+  border-radius: 0 50px 50px 0; /* borda arredondada na direita */
+}
+
+/* quando passa o mouse, a borda "cresce" */
+.card:hover::before {
+  width: 100%;
+}
+
+/* ==== Cards especiais de moderação já existentes ==== */
+.card-admin.border-green::before {
+  background: linear-gradient(90deg, #28a745, #5cd68a);
+}
+
+.card-admin.border-yellow::before {
+  background: linear-gradient(90deg, #ffc107, #ffda6a);
+}
+
+.card-admin.border-red::before {
+  background: linear-gradient(90deg, #dc3545, #f77);
+}
+
+
+
+/* Estilos para responsividade em telas menores */
+@media (max-width: 768px) {  
+  .posts-container{
+    justify-content: center;
+}
+}

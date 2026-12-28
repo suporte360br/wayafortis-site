@@ -1,0 +1,36 @@
+
+footer{
+    margin-top: 0;
+}
+.navbar{
+    margin-bottom: 0;
+    border-bottom: none;
+}
+
+.img-solutions{   
+   width: 100%;
+      
+}
+
+.vertical-text {    
+    font-size: 18px;    
+    display: inline-block;    
+    color: white;
+}
+
+.bg-green {
+    background-color: #0B1920;
+}
+
+.bg-black {
+    background-color: black;
+}
+
+.text-link{ 
+    color: var(--bs-body-color);   
+    text-decoration: underline !important;
+}
+
+.text-link:hover{
+    color: blue;
+}

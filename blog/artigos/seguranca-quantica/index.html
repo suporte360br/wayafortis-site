@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+    <head>
+        
+        <meta property="og:type" content="website" />              
+        <meta property='og:locale' content='pt_BR'/>
+        <meta property='og:site_name' content='Waya Fortis'/>
+        <meta property="og:url" content="/blog/artigos/seguranca-quantica/" />
+        <meta name="robots" content="index, follow">
+
+        
+  <meta property="og:title" content="Segurança Quântica: A corrida para blindar a criptografia na era quântica" />    
+  <meta property="og:image" content="/uploads/Blog_267ed9a578.png" />
+  <meta property="article:published_time" content="2026-05-28T14:33:43.400Z">
+  <meta property="article:author" content="Waya Fortis">
+  <meta name="description" content="A computação quântica pode tornar obsoleta toda a criptografia que protege a internet hoje. O risco já começou, dados roubados agora podem ser descriptografados no futuro. Entenda o que é segurança quântica e o que sua empresa precisa fazer antes que seja tarde demais.">
+  <meta property="og:description" content="A computação quântica pode tornar obsoleta toda a criptografia que protege a internet hoje. O risco já começou, dados roubados agora podem ser descriptografados no futuro. Entenda o que é segurança quântica e o que sua empresa precisa fazer antes que seja tarde demais.">    
+
+
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">             
+        <link rel="icon" href="/favicon.ico" sizes="any" /><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <title>Segurança Quântica: A corrida para blindar a criptografia na era quântica</title>        
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="author" content="Waya Fortis">        
+        
+        
+            <meta property="og:type" content="article" />            
+        
+
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        
+        <meta name="keywords" content="Waya Fortis, Waya Fortis, Waya Fortis, Cyber, Cybersecurity, Cybersegurança, Information Security, Segurança da informação, Security Consulting Consultoria, Cyber Defense, Defesa Cibernética, Cloud Security, Segurança em Cloud, Security Operations Center, SOC, Continuidade de negócios, Privacidade, Prevenção, Data Protection, Threat Intel, Threat Intelligence, threat hunting, Endpoint Security, , Service Desk,, IT Security, Segurança em Tecnologia, Tecnologia, TI, Gestão de Vulnerabilidades, Penetration Test, Pentest, Teste de Intrusão, Teste de Penetração, Security Compliance, Risk Management, Gestão de Risco, CSIRT, Gestão de Incidentes de Segurança, Security Incident Response, Incident Response, NOC, Phishing Protection, Security Awareness, Programa de conscientização, Pílulas de segurança, Firewall Protection, Identity and Access Management, Gestão de Acessos, Encryption Services, Secure Web Gateway, Zero Trust, ZTNA, Zero Trust Network Access, Audit, Auditoria,  Avaliação de Conformidade, Assessment, Compliance, Managed Security Services, Cybersecurity Solutions, Cyber Risk Assessment, Security Monitoring, Monitoramento de segurança, ICMA, Inteligência Cibernetica e Monitoramento de Ameaças, Keycloak, GLPI, Orange Testing, Simulação de Phishing, Portal de segurança, matérias de segurança, IAM, IDM, ITSM SIEM, Microsoft 365, Cofre de senhas, SSO, E-learning segurança, DLP, Data Loss Prevention, Engenharia social, Malware, Phishing, Vishing, Smishing, golpe, fraude, RFC 2142, RFC 2350, DMARC, DKIM e SPF">   
+        
+        <link nonce="a6ebe572c76e9aff43097615dde455b330bdb9a7ec134006c41d806810cf2213" rel="stylesheet" href="/static/css/raleway.css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+
+        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/vendor/bootstrap.min.css" as="style" >
+        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/vendor/bootstrap.min.css"></noscript>
+
+        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/cookieconsent.css">
+        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/cookieconsent.css"></noscript>
+
+        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/portal.css">
+        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/portal.css"></noscript>                
+        
+        
+  <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/post-modern.css">
+
+        <link rel="stylesheet" href="/static/css/bootstrap-icons.css">
+
+
+        
+        
+    <style id="wf-sem-servidor">#search-bar,#search-backdrop,#lawSearchForm,#verbeteSearchForm,#userMenu,[aria-label="Abrir busca"]{display:none!important}</style>
+</head>
+    <body>
+
+        
+
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light p-0">
+    <div class="container-fluid">
+
+      <a class="navbar-brand ms-4 ps-3" href="/">
+        <img class="header-logo" src="/static/img/wayafortis-logo.svg" alt="Logo Waya Fortis"/>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse me-5" id="navbarSupportedContent">
+
+        
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="menu-cherokee" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              A Waya Fortis
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="menu-cherokee">
+              <li><a class="dropdown-item" href="/quem-somos/">Nossa História</a></li>
+              <li><a class="dropdown-item" href="/quem-somos/#missao-e-valores">Missão, Visão e Valores</a></li>
+<li><a class="dropdown-item" href="/apresentacao-institucional/">Apresentação Institucional</a></li>
+              <li><a class="dropdown-item" href="/politica-de-privacidade/">Política de Privacidade e Proteção de Dados</a></li>
+              <li><a class="dropdown-item" href="/cartilha-codigo-de-conduta-etica-e-compliance/">Código de Conduta, Ética e Compilance</a></li>
+              <li><a class="dropdown-item" href="/politica-esg/">Política de ESG</a></li>
+              <li><a class="dropdown-item" href="/cartilha-manual-de-boas-praticas-em-home-office/">Manual de Boas Práticas em Home Office</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="menu-fazemos" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              O que fazemos
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="menu-fazemos">
+              <li><a class="dropdown-item" href="/o-que-fazemos/servicos-seguranca/">Segurança da Informação</a></li>
+              <li>
+                <a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/soc/">
+                  - Centro de Monitoramento - SOC/NOC
+                </a>                
+              </li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/seguranca-da-informacao/">- Consultoria em Segurança da Informação</a></li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/cyber-security/">- Cybersecurity</a></li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/solucoes/continuidade-de-negocios/">- Continuidade de Negócios</a></li>
+
+              <li>
+                <a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/o-que-fazemos/treinamento-e-conscientizacao/">
+                  - Treinamento e Conscientização
+                </a>                
+              </li>
+
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/ciso-as-a-service/">- Ciso as a Service</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/servicos-tecnologia/">Tecnologia da Informação</a></li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/tecnologia-da-informacao/">- Consultoria em TI</a></li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/ti-as-a-service/">- TI as a service</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/solucoes-cherokee/">Soluções</a></li>
+              <li><a class="dropdown-item" href="/servicos/alocacao-de-recursos/">Alocação de Recursos</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/auditoria/">Auditorias</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/prevencao-a-fraudes/">Prevenção</a></li>
+              <li><a class="dropdown-item" href="/solucoes/avalia%C3%A7%C3%A3o-de-conformidade/">Avaliação de Conformidade</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownBlog" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Blog e Notícias
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdownBlog">
+              <li><a class="dropdown-item" href="/blog/artigos/">Blog</a></li>
+              <li><a class="dropdown-item" href="/cartilha-de-seguranca-para-internet/">Cartilha de Segurança para Internet</a></li>
+              <li><a class="dropdown-item" href="/dicas/seguranca">Dicas de Segurança</a></li>
+              <li><a class="dropdown-item" href="/filmes-e-series/">Filmes e Séries</a></li>
+              <li><a class="dropdown-item" href="/principais-eventos">Principais Eventos</a></li>
+              <li><a class="dropdown-item" href="/cursos-e-treinamentos">Cursos e Treinamentos</a></li>
+              <li><a class="dropdown-item" href="/glossario/">Glossário</a></li>
+              <li><a class="dropdown-item" href="/leis/">Leis</a></li>
+              <li><a class="dropdown-item" href="/referencias/">Principais Referências</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownContato" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Contato
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdownContato">
+              <li><a class="dropdown-item" href="/contato/">Fale Conosco</a></li>
+              <li><a class="dropdown-item" href="/trabalhe-conosco">Faça parte do nosso time</a></li>
+              <li><a class="dropdown-item" href="/requisicao-de-dados/">Manutenção de Dados Pessoais</a></li>
+              <li><a class="dropdown-item" href="/csirt/">Notificação de Incidente</a></li>
+            </ul>
+          </li>
+         
+
+        </ul>
+
+        <!-- Barra de busca -->
+          <form id="search-bar" class="">
+            <div class="d-flex align-items-center container-fluid p-0">
+              <input id="searchInput" class="form-control ps-0 pe-0" type="search" placeholder="Buscar em todo o site" aria-label="Search">
+              <button class="btn p-1 me-1" type="submit" aria-label="Buscar" title="Buscar">
+                <svg xmlns="http://www.w3.org/2000/svg" class="header-icon" width="21" height="21" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 
+                          3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85zm-5.242 
+                          1.656a5.5 5.5 0 1 1 0-11 
+                          5.5 5.5 0 0 1 0 11z"/>
+                </svg>
+              </button>
+              <button type="button" id="btn-close-search" class="btn p-1" aria-label="Fechar busca" title="Fechar Busca">
+                <!-- X (fechar) -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="header-icon" width="21" height="21" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M2.146 2.146a.5.5 0 0 1 .708 0L8 
+                          7.293l5.146-5.147a.5.5 0 0 1 
+                          .708.708L8.707 8l5.147 
+                          5.146a.5.5 0 0 1-.708.708L8 
+                          8.707 2.854 13.854a.5.5 0 0 
+                          1-.708-.708L7.293 8 2.146 
+                          2.854a.5.5 0 0 1 0-.708z"/>
+                </svg>
+              </button>
+            </div>
+          </form>        
+
+        <!-- Ícones do cabeçalho -->
+        <div class="d-flex align-items-center ms-3" id="header-icons">          
+
+          <!-- Botão/ícone de busca (visível inicialmente) -->
+          <button id="btn-open-search" class="btn p-2" aria-label="Abrir busca" title="Abrir Busca">
+            <!-- Lupa -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="header-icon" width="21" height="21" fill="currentColor" viewBox="0 0 16 16" >
+              <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 3.85a1 
+                      1 0 0 0 1.415-1.414l-3.85-3.85zm-5.242 
+                      1.656a5.5 5.5 0 1 1 0-11 
+                      5.5 5.5 0 0 1 0 11z"/>
+            </svg>
+          </button>
+          
+          
+
+          <!-- Ícone de usuário com dropdown -->
+          <div class="dropdown ms-3">
+            <button class="btn btn-link p-2 dropdown-toggle" id="userMenu" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Portal de Colaboradores" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Área restrita">
+              <svg xmlns="http://www.w3.org/2000/svg" class="header-icon header-icon-user" width="21" height="21" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
+                <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 
+                      1 0 8zm8-7a7 7 0 0 
+                      0-5.468 11.37C3.242 11.226 
+                      5.52 10 8 10s4.757 1.225 
+                      5.468 2.37A7 7 0 0 0 8 1z"/>
+              </svg>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userMenu">
+              <li><a class="dropdown-item" href="/area-restrita/">Colaboradores</a></li>
+              <li><a class="dropdown-item" href="#">Sistemas</a></li>
+            </ul>
+          </div>
+
+          <!-- Ícone dinâmico com texto -->
+          
+          
+            <div class="d-flex justify-content-start">
+              
+              <a class="btn btn-link p-2 ms-2 me-0" data-texto="Dezembro Vermelho: Informação e prevenção contra o HIV/AIDS" aria-label="Campanha" href="/blog/artigos/dezembro-vermelho/" title="Dezembro Vermelho: Informação e prevenção contra o HIV/AIDS">
+                <img class="header-campaign-logo" src="/uploads/Logo_Vermelho_1d1b3a066c.png" width="21" height="21" alt="Logo Dezembro Vermelho: Informação e prevenção contra o HIV/AIDS"/>
+              </a>
+            
+            </div>
+            
+              
+            
+          
+            
+          
+
+        </div>
+
+      </div>
+    </div>
+  </nav>
+</header>
+
+<div id="search-backdrop" class="search-backdrop d-none"></div>
+        
+        <main>
+            
+
+<section class="post-header p-5 d-flex flex-column flex-lg-row">
+
+  <!-- Coluna esquerda: Imagem + Tags + Data -->
+  <div class="cover-container d-flex flex-column align-items-start pe-lg-5 mb-4 mb-lg-0">
+    <img src="/uploads/Blog_267ed9a578.png" 
+         alt="Imagem - Segurança Quântica: A corrida para blindar a criptografia na era quântica" 
+         class="post-cover img-fluid rounded shadow-sm mb-2" 
+         loading="lazy" width="1000">
+
+    <div class="d-flex w-100 justify-content-between">
+      <!-- Tags alinhadas à esquerda -->
+      <div class="tags-container d-flex flex-wrap justify-content-start align-items-end">
+        
+          
+          <a href="/blog/artigos/tags/seguranca" 
+             class="badge bg-success me-2">segurança</a>
+        
+          
+          <a href="/blog/artigos/tags/criptografia" 
+             class="badge bg-success me-2">criptografia</a>
+        
+      </div>
+
+      <!-- Data alinhada à direita -->
+      <div class="post-meta">
+        <span class="post-date">28/05/2026</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Coluna direita: Últimos posts -->
+  <div class="last-posts-container d-flex flex-column align-items-start">
+    <h3 class="mb-3 page-title-h2">Últimos Posts</h3>
+    
+      <a class="footer-link mb-4" href="/blog/artigos/keycloak-a-solucao-completa-para-gestao-de-identidade-e-acesso">            
+        <div class="d-flex justify-content-start align-items-center">              
+          <img class="me-2 footer-blog-img" loading="lazy" src="/uploads/thumbnail_keycloak_0587fb5d4b.png" alt="Keycloak: A Solução Completa para Gestão de Identidade e Acesso"/>              
+          <div class="d-flex flex-column justify-content-center align-items-start">
+            <p class="mb-1">Keycloak: A Solução Completa para Gestão de Identidade e Acesso</p>
+            <p class="mb-0 text-muted small">By Waya Fortis</p>
+          </div>  
+        </div>            
+      </a>
+    
+      <a class="footer-link mb-4" href="/blog/artigos/ia-para-seguranca">            
+        <div class="d-flex justify-content-start align-items-center">              
+          <img class="me-2 footer-blog-img" loading="lazy" src="/uploads/thumbnail_IA_para_Seguranca_8867f0d6e1.png" alt="IA para Segurança: Como a Inteligência Artificial está transformando a proteção das empresas "/>              
+          <div class="d-flex flex-column justify-content-center align-items-start">
+            <p class="mb-1">IA para Segurança: Como a Inteligência Artificial está transformando a proteção das empresas </p>
+            <p class="mb-0 text-muted small">By Waya Fortis</p>
+          </div>  
+        </div>            
+      </a>
+    
+      <a class="footer-link mb-4" href="/blog/artigos/seguranca-para-ia">            
+        <div class="d-flex justify-content-start align-items-center">              
+          <img class="me-2 footer-blog-img" loading="lazy" src="/uploads/thumbnail_Blog_IA_f231975fd6.png" alt="Segurança para IA: Como proteger empresas e dados na era da Inteligência Artificial "/>              
+          <div class="d-flex flex-column justify-content-center align-items-start">
+            <p class="mb-1">Segurança para IA: Como proteger empresas e dados na era da Inteligência Artificial </p>
+            <p class="mb-0 text-muted small">By Waya Fortis</p>
+          </div>  
+        </div>            
+      </a>
+    
+  </div>
+
+</section>
+
+<article class="post-body p-5 pb-0 pt-0">
+  <!-- Título -->
+  <h1 class="page-title mb-3">Segurança Quântica: A corrida para blindar a criptografia na era quântica</h1>
+
+  <div class="post-content">
+    <p>A computação quântica pode tornar obsoleta toda a criptografia que protege a internet hoje. O risco já começou, dados roubados agora podem ser descriptografados no futuro. Entenda o que é segurança quântica e o que sua empresa precisa fazer antes que seja tarde demais.</p>
+    <p><br></p>
+<h4><strong>A ameaça invisível que já começou </strong></h4>
+<p>Durante décadas, a internet foi construída sobre um princípio considerado seguro: a dificuldade matemática de quebrar criptografias modernas. Sistemas bancários, aplicativos de mensagens, assinaturas digitais, certificados SSL, blockchain, governos e praticamente toda a economia digital dependem disso. </p>
+<p>Hoje, um computador tradicional levaria milhares ou até milhões de anos para quebrar os algoritmos criptográficos mais utilizados no mundo, como RSA e ECC (Elliptic Curve Cryptography). Porém, esse cenário pode mudar radicalmente com a chegada dos computadores quânticos. </p>
+<p>A chamada segurança quântica surge justamente para preparar empresas, governos e usuários para uma nova era em que a computação terá poder suficiente para comprometer a infraestrutura digital atual. </p>
+<p><br></p>
+<h4><strong>O que é segurança quântica? </strong></h4>
+<p>Segurança quântica é o conjunto de tecnologias, práticas e algoritmos desenvolvidos para proteger dados contra-ataques realizados por computadores quânticos. </p>
+<p>Ela envolve principalmente: </p>
+<ul>
+<li>Criptografia pós-quântica (Post-Quantum Cryptography – PQC): Novos algoritmos matemáticos resistentes a ataques quânticos.  </li>
+<li>Distribuição Quântica de Chaves (QKD): Técnica baseada nas leis da física quântica para troca segura de chaves criptográficas.  </li>
+<li>Estratégias de transição criptográfica: Migração gradual dos sistemas atuais para padrões resistentes ao futuro.  </li>
+</ul>
+<p><br></p>
+<h4><strong>Quanto tempo levaria para quebrar a criptografia hoje? </strong></h4>
+<p>Os sistemas modernos utilizam problemas matemáticos extremamente difíceis para computadores tradicionais. </p>
+<p>Por exemplo: </p>
+<ul>
+<li>Uma chave RSA-2048 levaria bilhões de anos para ser quebrada usando força bruta com tecnologia atual.  </li>
+<li>Criptografia ECC, amplamente usada em celulares e fintechs, também é considerada praticamente inviolável hoje.  </li>
+<li>A segurança atual depende do fato de que computadores clássicos processam informações de forma linear e limitada. </li>
+</ul>
+<p><br></p>
+<h4><strong>O que muda com o computador quântico? </strong></h4>
+<p>Computadores quânticos utilizam princípios da mecânica quântica, como: </p>
+<ul>
+<li>superposição;  </li>
+<li>interferência;  </li>
+<li>emaranhamento quântico.  </li>
+</ul>
+<p>Isso permite executar certos cálculos exponencialmente mais rápido que máquinas tradicionais. </p>
+<p>O maior temor vem do chamado Algoritmo de Shor, criado em 1994, capaz de fatorar números gigantes rapidamente em um computador quântico suficientemente poderoso. </p>
+<p>Na prática, isso significa que RSA, ECC e Diffie-Hellman podem se tornar vulneráveis, ou seja, as tecnologias que sustentam a internet moderna poderiam ser quebradas em horas ou minutos. </p>
+<p><br></p>
+<h4><strong>Os computadores quânticos já conseguem fazer isso? </strong></h4>
+<p>Ainda não. Os computadores quânticos atuais possuem limitações importantes: </p>
+<ul>
+<li>baixa estabilidade;  </li>
+<li>muitos erros;  </li>
+<li>poucos qubits úteis;  </li>
+<li>dificuldade de escala.  </li>
+</ul>
+<p>Hoje, empresas como IBM, Google, Microsoft, IonQ, Rigetti e D-Wave já possuem máquinas quânticas operacionais, mas ainda insuficientes para quebrar criptografia robusta em larga escala. </p>
+<p>Especialistas estimam que um computador quântico capaz de comprometer RSA-2048 pode levar entre: </p>
+<ul>
+<li>10 e 20 anos;  </li>
+<li>alguns cenários apontam para antes de 2035;  </li>
+<li>cenários conservadores falam em 2040+.  </li>
+</ul>
+<p>O problema é que ninguém sabe exatamente quando ocorrerá o salto tecnológico. </p>
+<p><br></p>
+<h4><strong>O perigo já existe: “Harvest Now, Decrypt Later” </strong></h4>
+<p>Mesmo sem computadores quânticos funcionais hoje, o risco já começou. </p>
+<p>Governos e grupos avançados podem estar adotando a estratégia chamada “Harvest Now, Decrypt Later”, ou seja: </p>
+<ul>
+<li>Roubar e armazenar dados criptografados agora;  </li>
+<li>Esperar computadores quânticos maduros;  </li>
+<li>Descriptografar tudo no futuro.  </li>
+</ul>
+<p>Isso é especialmente crítico para informações com longo prazo de validade: </p>
+<ul>
+<li>segredos industriais;  </li>
+<li>propriedade intelectual;  </li>
+<li>dados médicos;  </li>
+<li>registros financeiros;  </li>
+<li>documentos governamentais;  </li>
+<li>comunicações diplomáticas;  </li>
+<li>dados de defesa.  </li>
+</ul>
+<p>Se uma informação precisa permanecer confidencial por 10, 20 ou 30 anos, ela já está em risco. </p>
+<p><br></p>
+<h4><strong>Quando a computação quântica será comercial? </strong></h4>
+<p>Ela já começou a entrar no mercado. </p>
+<p>Hoje existem serviços quânticos via nuvem oferecidos por: </p>
+<ul>
+<li>IBM Quantum;  </li>
+<li>Amazon Braket;  </li>
+<li>Microsoft Azure Quantum;  </li>
+<li>Google Quantum AI.  </li>
+</ul>
+<p>Por enquanto, o uso comercial ainda é restrito a: </p>
+<ul>
+<li>pesquisa científica;  </li>
+<li>otimização;  </li>
+<li>química molecular;  </li>
+<li>inteligência artificial;  </li>
+<li>logística;  </li>
+<li>finanças.  </li>
+</ul>
+<p>Mas a tendência é de aceleração. Os próximos 5 a 15 anos devem trazer: </p>
+<ul>
+<li>aumento massivo de qubits;  </li>
+<li>redução de erros;  </li>
+<li>aplicações corporativas reais;  </li>
+<li>integração com IA;  </li>
+<li>primeiros impactos concretos na segurança digital.  </li>
+</ul>
+<p><br></p>
+<h4><strong>O que as empresas devem fazer agora? </strong></h4>
+<p>A maior recomendação dos especialistas é clara, iniciar imediatamente a transição criptográfica.</p>
+<p>A migração será longa e complexa devido a:</p>
+<ul>
+<li>sistemas legados;  </li>
+<li>APIs;  </li>
+<li>certificados;  </li>
+<li>dispositivos IoT;  </li>
+<li>infraestruturas híbridas;  </li>
+<li>bancos de dados históricos.  </li>
+</ul>
+<p>Trocar toda a base criptográfica pode levar anos e depende muito do tamanho da empresa, sistemas, integrações etc.  </p>
+<p><br></p>
+<h4><strong>Principais ações recomendadas:</strong></h4>
+
+<ol>
+  <li>Inventariar criptografia atual: As empresas precisam descobrir:
+    <ul>
+      <li>onde usam RSA;</li>
+      <li>ECC;</li>
+      <li>TLS;</li>
+      <li>VPNs;</li>
+      <li>certificados digitais;</li>
+      <li>assinaturas criptográficas.</li>
+    </ul>
+    <p>Muitas organizações nem sabem exatamente onde a criptografia está implementada.</p>
+  </li>
+
+  <li>Adotar criptografia pós-quântica
+    <p>O NIST (National Institute of Standards and Technology), dos EUA, já iniciou a padronização dos algoritmos pós-quânticos.</p>
+    <p>Alguns dos principais candidatos incluem:</p>
+    <ul>
+      <li>CRYSTALS-Kyber;</li>
+      <li>CRYSTALS-Dilithium;</li>
+      <li>SPHINCS+;</li>
+      <li>Falcon.</li>
+    </ul>
+    <p>Esses algoritmos foram desenvolvidos para resistir a ataques quânticos.</p>
+  </li>
+
+  <li>Criar arquitetura "crypto-agile"
+    <p>Sistemas modernos precisam permitir troca rápida de algoritmos criptográficos.</p>
+    <p>Isso evita ficar preso a tecnologias obsoletas no futuro.</p>
+  </li>
+
+  <li>Atualizar políticas de segurança
+    <p>As áreas de Tecnologia, Segurança da Informação, Compliance, Privacidade, Governança e Gestão de Riscos precisam incluir ameaças quânticas em seus planejamentos.</p>
+  </li>
+
+  <li>Monitorar regulamentações globais
+    <p>Governos já começaram movimentos formais. Os EUA, União Europeia e China estão investindo bilhões em:</p>
+    <ul>
+      <li>segurança pós-quântica;</li>
+      <li>soberania tecnológica;</li>
+      <li>defesa cibernética.</li>
+    </ul>
+  </li>
+</ol>
+
+<p><br></p>
+<h4><strong>A evolução da criptografia</strong></h4>
+
+<p>A história da criptografia sempre foi uma corrida entre proteção e quebra de códigos.</p>
+
+<ol>
+  <li>Primeira fase: criptografia clássica
+    <ul>
+      <li>cifras simples;</li>
+      <li>máquinas como Enigma;</li>
+      <li>códigos militares.</li>
+    </ul>
+  </li>
+
+  <li>Segunda fase: criptografia computacional
+    <p>Com a internet surgiram:</p>
+    <ul>
+      <li>RSA;</li>
+      <li>AES;</li>
+      <li>TLS;</li>
+      <li>HTTPS;</li>
+      <li>certificados digitais.</li>
+    </ul>
+    <p>Essa fase sustentou o crescimento do comércio eletrônico e da economia digital.</p>
+  </li>
+
+  <li>Terceira fase: criptografia pós-quântica
+    <p>Agora entramos em uma nova era:</p>
+    <ul>
+      <li>algoritmos resistentes à computação quântica;</li>
+      <li>autenticação avançada;</li>
+      <li>segurança baseada em física quântica;</li>
+      <li>novos protocolos de internet.</li>
+    </ul>
+  </li>
+</ol>
+
+<p><br></p>
+<h4><strong>Ferramentas e sistemas já estão evoluindo </strong></h4>
+<p>Grandes empresas de tecnologia já iniciaram a migração. </p>
+<p><strong>Google:</strong> Já testa conexões híbridas pós-quânticas no Chrome. </p>
+<p><strong>Microsoft: </strong> Integra algoritmos pós-quânticos em soluções corporativas e Azure. </p>
+<p><strong>Cloudflare:</strong> Implementa TLS pós-quântico experimental. </p>
+<p><strong>Apple:</strong> Começou a adicionar proteção pós-quântica em componentes do iMessage. </p>
+<p><strong>IBM:</strong> Investe fortemente em segurança quântica empresarial. </p>
+<p><br></p>
+<h4><strong>O futuro da segurança digital </strong></h4>
+<p>A computação quântica representa um dos maiores saltos tecnológicos da história, sendo comparada à chegada da internet ou da inteligência artificial. </p>
+<p>Ela poderá revolucionar: </p>
+<ul>
+<li>medicina;  </li>
+<li>descoberta de materiais;  </li>
+<li>IA;  </li>
+<li>logística;  </li>
+<li>energia;  </li>
+<li>finanças.  </li>
+</ul>
+<p>Mas também pode tornar obsoleta boa parte da segurança digital atual. </p>
+<p>A corrida já começou... As organizações que iniciarem agora sua preparação terão vantagem estratégica e maior resiliência diante da próxima transformação tecnológica global. </p>
+<p>A pergunta já não é mais “se” a computação quântica impactará a segurança digital, mas  “Quando estaremos prontos?” </p>
+<div>
+<a target="contato" href="https://api.whatsapp.com/send/?phone=%2B551100000000&amp;text&amp;type=phone_number&amp;app_absent=0">
+  <img src="/uploads/whatsapp_logo_free_png_addbb33eef.webp" width="75" height="75" style="vertical-align: middle;">
+</a>
+<a target="contato" href="https://api.whatsapp.com/send/?phone=%2B551100000000&amp;text&amp;type=phone_number&amp;app_absent=0" style="color: blue; text-decoration: none;">
+  <strong>Fale com nossos especialistas</strong>
+</a>
+<span> e descubra como preparar a sua empresa para os desafios da segurança quântica.</span>
+</div>
+  </div>
+
+  
+    
+
+</article> 
+
+
+
+
+        </main>
+
+        
+<footer >    
+   <div class="row justify-content-center no-glutters">
+    <div class="col-md-4 ps-4 pe-4">
+      <div class="link-container">
+        <p class="footer-title mb-2">
+          Sobre a Waya Fortis
+        </p>
+        <ul class="list-unstyled">
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/o-que-fazemos/solucoes-cherokee/">Soluções</a></li>
+<li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/csirt/">CSIRT</a></li>
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/estatisticas-de-incidentes-brasil/">Estatística de Incidentes no Brasil</a></li>
+</ul>
+      </div>  
+      <div class="link-container">
+        <p class="footer-title mb-2">
+          Sobre o Site
+        </p>
+        <ul class="list-unstyled" >
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/politica-de-privacidade/">Políticas de Privacidade</a></li>
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/termos-de-uso/">Termos de Uso</a></li>
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/politica-de-cookies/">Políticas de Cookie</a></li>
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a href="#" data-cc="show-preferencesModal" class="footer-link">Atualizar Preferências de Cookies</a></li>          
+        </ul>
+      </div>   
+        
+    </div>
+    <div class="col-md-4 ps-4 pe-4">
+      <div class="link-container">
+        <p class="footer-title mb-2">
+          Contatos
+        </p>
+        <ul class="list-unstyled" >
+          <li class="d-flex align-items-center"><img height="10px" width="10px" loading="lazy" class="me-2" src="/static/img/map.svg" alt="Ícone site"/><a class="footer-link" href="/">wayafortis.com.br</a></li>
+          <li class="d-flex align-items-center"><img height="10px" width="10px" loading="lazy" class="me-2" src="/static/img/envelope.svg" alt="Ícone envelope"/>contato@wayafortis.com.br</li>                   
+        </ul>
+        
+      </div>  
+      <p class="mb-1 mt-4">DPO | Encarregado de Dados</p>
+      <a href="mailto:dpo@wayafortis.com.br" class="mb-2">dpo@wayafortis.com.br</a>
+    </div>    
+    <div class="col-md-4 ps-4 pe-4 d-flex justify-content-start align-items-start">
+      <div class="link-container">
+        <p class="footer-title mb-2">
+          Últimos Posts
+        </p>
+        <div class="lastPosts-container d-flex flex-column justify-content-start">
+          
+            <a class="footer-link mb-5" href="/blog/artigos/keycloak-a-solucao-completa-para-gestao-de-identidade-e-acesso">            
+              <div class="d-flex justify-content-start align-items-center">              
+                <img  class="me-2 footer-blog-img" loading="lazy" src=/uploads/thumbnail_keycloak_0587fb5d4b.png alt="Ícone Mapa"/>              
+                <div class="d-flex flex-column justify-content-center align-items-start">
+                  <p class="mb-1">Keycloak: A Solução Completa para Gestão de Identidade e Acesso</p>
+                  <p class="mb-0">By Waya Fortis</p>
+                </div>  
+              </div>            
+            </a>
+          
+            <a class="footer-link mb-5" href="/blog/artigos/ia-para-seguranca">            
+              <div class="d-flex justify-content-start align-items-center">              
+                <img  class="me-2 footer-blog-img" loading="lazy" src=/uploads/thumbnail_IA_para_Seguranca_8867f0d6e1.png alt="Ícone Mapa"/>              
+                <div class="d-flex flex-column justify-content-center align-items-start">
+                  <p class="mb-1">IA para Segurança: Como a Inteligência Artificial está transformando a proteção das empresas </p>
+                  <p class="mb-0">By Waya Fortis</p>
+                </div>  
+              </div>            
+            </a>
+          
+            <a class="footer-link mb-5" href="/blog/artigos/seguranca-para-ia">            
+              <div class="d-flex justify-content-start align-items-center">              
+                <img  class="me-2 footer-blog-img" loading="lazy" src=/uploads/thumbnail_Blog_IA_f231975fd6.png alt="Ícone Mapa"/>              
+                <div class="d-flex flex-column justify-content-center align-items-start">
+                  <p class="mb-1">Segurança para IA: Como proteger empresas e dados na era da Inteligência Artificial </p>
+                  <p class="mb-0">By Waya Fortis</p>
+                </div>  
+              </div>            
+            </a>
+          
+                                    
+        </div>
+      </div>         
+      
+    </div>
+   </div>
+   <div class="row justify-content-center align-items-center">
+    <p class="col d-flex justify-content-center align-items-center mb-0">Suas informações, acessíveis só pra você</p>
+   </div>
+</footer>
+ 
+
+        <script nonce="NGINX_CSP_NONCE"  type="text/javascript" src="/uploads/bootstrap_bundle_min_de09a4b879.js"></script>
+        <script nonce="NGINX_CSP_NONCE"  type="text/javascript" src="/static/js/portal.js"></script>
+        <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/cookieconsent-config.js"></script>
+        <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/header.js"></script>
+        
+  <script nonce="NGINX_CSP_NONCE" src="/static/js/axios.min.js"></script>        
+  <script nonce="NGINX_CSP_NONCE" src="/static/js/post_detail.js"></script>
+  <script nonce="NGINX_CSP_NONCE" type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Segurança Quântica: A corrida para blindar a criptografia na era quântica",
+    "image": ["/uploads/Blog_267ed9a578.png"],
+    "datePublished": "2026-05-28T14:29:08.123Z",
+    "dateModified": "2026-05-29T13:44:26.527Z",
+    "author": { "@type": "Organization", "name": "Waya Fortis", "url": "/" },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Waya Fortis",
+      "logo": { "@type": "ImageObject", "url": "/static/img/wayafortis-icon.svg" }
+    },
+    "description": "A computação quântica pode tornar obsoleta toda a criptografia que protege a internet hoje. O risco já começou, dados roubados agora podem ser descriptografados no futuro. Entenda o que é segurança quântica e o que sua empresa precisa fazer antes que seja tarde demais.",
+    "articleBody": "&lt;br&gt;
+####**A ameaça invisível que já começou **
+
+Durante décadas, a internet foi construída sobre um princípio considerado seguro: a dificuldade matemática de quebrar criptografias modernas. Sistemas bancários, aplicativos de mensagens, assinaturas digitais, certificados SSL, blockchain, governos e praticamente toda a economia digital dependem disso. 
+
+Hoje, um computador tradicional levaria milhares ou até milhões de anos para quebrar os algoritmos criptográficos mais utilizados no mundo, como RSA e ECC (Elliptic Curve Cryptography). Porém, esse cenário pode mudar radicalmente com a chegada dos computadores quânticos. 
+
+
+A chamada segurança quântica surge justamente para preparar empresas, governos e usuários para uma nova era em que a computação terá poder suficiente para comprometer a infraestrutura digital atual. 
+ 
+ &lt;br&gt;
+ 
+####**O que é segurança quântica? **
+ 
+
+Segurança quântica é o conjunto de tecnologias, práticas e algoritmos desenvolvidos para proteger dados contra-ataques realizados por computadores quânticos. 
+
+Ela envolve principalmente: 
+
+- Criptografia pós-quântica (Post-Quantum Cryptography – PQC): Novos algoritmos matemáticos resistentes a ataques quânticos.  
+- Distribuição Quântica de Chaves (QKD): Técnica baseada nas leis da física quântica para troca segura de chaves criptográficas.  
+- Estratégias de transição criptográfica: Migração gradual dos sistemas atuais para padrões resistentes ao futuro.  
+
+&lt;br&gt;
+
+####**Quanto tempo levaria para quebrar a criptografia hoje? **
+
+ 
+Os sistemas modernos utilizam problemas matemáticos extremamente difíceis para computadores tradicionais. 
+ 
+Por exemplo: 
+
+- Uma chave RSA-2048 levaria bilhões de anos para ser quebrada usando força bruta com tecnologia atual.  
+- Criptografia ECC, amplamente usada em celulares e fintechs, também é considerada praticamente inviolável hoje.  
+- A segurança atual depende do fato de que computadores clássicos processam informações de forma linear e limitada. 
+
+&lt;br&gt;
+
+####**O que muda com o computador quântico? **
+
+Computadores quânticos utilizam princípios da mecânica quântica, como: 
+
+- superposição;  
+- interferência;  
+- emaranhamento quântico.  
+ 
+Isso permite executar certos cálculos exponencialmente mais rápido que máquinas tradicionais. 
+
+O maior temor vem do chamado Algoritmo de Shor, criado em 1994, capaz de fatorar números gigantes rapidamente em um computador quântico suficientemente poderoso. 
+ 
+Na prática, isso significa que RSA, ECC e Diffie-Hellman podem se tornar vulneráveis, ou seja, as tecnologias que sustentam a internet moderna poderiam ser quebradas em horas ou minutos. 
+
+&lt;br&gt;
+
+####**Os computadores quânticos já conseguem fazer isso? **
+
+Ainda não. Os computadores quânticos atuais possuem limitações importantes: 
+
+- baixa estabilidade;  
+- muitos erros;  
+- poucos qubits úteis;  
+- dificuldade de escala.  
+
+Hoje, empresas como IBM, Google, Microsoft, IonQ, Rigetti e D-Wave já possuem máquinas quânticas operacionais, mas ainda insuficientes para quebrar criptografia robusta em larga escala. 
+
+Especialistas estimam que um computador quântico capaz de comprometer RSA-2048 pode levar entre: 
+
+- 10 e 20 anos;  
+- alguns cenários apontam para antes de 2035;  
+- cenários conservadores falam em 2040+.  
+
+O problema é que ninguém sabe exatamente quando ocorrerá o salto tecnológico. 
+
+&lt;br&gt;
+
+####**O perigo já existe: “Harvest Now, Decrypt Later” **
+
+Mesmo sem computadores quânticos funcionais hoje, o risco já começou. 
+
+Governos e grupos avançados podem estar adotando a estratégia chamada “Harvest Now, Decrypt Later”, ou seja: 
+
+- Roubar e armazenar dados criptografados agora;  
+- Esperar computadores quânticos maduros;  
+- Descriptografar tudo no futuro.  
+ 
+Isso é especialmente crítico para informações com longo prazo de validade: 
+
+- segredos industriais;  
+- propriedade intelectual;  
+- dados médicos;  
+- registros financeiros;  
+- documentos governamentais;  
+- comunicações diplomáticas;  
+- dados de defesa.  
+ 
+Se uma informação precisa permanecer confidencial por 10, 20 ou 30 anos, ela já está em risco. 
+
+&lt;br&gt;
+
+####**Quando a computação quântica será comercial? **
+
+Ela já começou a entrar no mercado. 
+ 
+Hoje existem serviços quânticos via nuvem oferecidos por: 
+
+- IBM Quantum;  
+- Amazon Braket;  
+- Microsoft Azure Quantum;  
+- Google Quantum AI.  
+
+Por enquanto, o uso comercial ainda é restrito a: 
+
+- pesquisa científica;  
+- otimização;  
+- química molecular;  
+- inteligência artificial;  
+- logística;  
+- finanças.  
+
+Mas a tendência é de aceleração. Os próximos 5 a 15 anos devem trazer: 
+
+- aumento massivo de qubits;  
+- redução de erros;  
+- aplicações corporativas reais;  
+- integração com IA;  
+- primeiros impactos concretos na segurança digital.  
+
+&lt;br&gt;
+
+####**O que as empresas devem fazer agora? **
+
+A maior recomendação dos especialistas é clara, iniciar imediatamente a transição criptográfica.
+ 
+A migração será longa e complexa devido a:
+
+- sistemas legados;  
+- APIs;  
+- certificados;  
+- dispositivos IoT;  
+- infraestruturas híbridas;  
+- bancos de dados históricos.  
+
+Trocar toda a base criptográfica pode levar anos e depende muito do tamanho da empresa, sistemas, integrações etc.  
+
+
+&lt;br&gt;
+
+&lt;h4&gt;&lt;strong&gt;Principais ações recomendadas:&lt;/strong&gt;&lt;/h4&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;Inventariar criptografia atual: As empresas precisam descobrir:
+    &lt;ul&gt;
+      &lt;li&gt;onde usam RSA;&lt;/li&gt;
+      &lt;li&gt;ECC;&lt;/li&gt;
+      &lt;li&gt;TLS;&lt;/li&gt;
+      &lt;li&gt;VPNs;&lt;/li&gt;
+      &lt;li&gt;certificados digitais;&lt;/li&gt;
+      &lt;li&gt;assinaturas criptográficas.&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;p&gt;Muitas organizações nem sabem exatamente onde a criptografia está implementada.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li&gt;Adotar criptografia pós-quântica
+    &lt;p&gt;O NIST (National Institute of Standards and Technology), dos EUA, já iniciou a padronização dos algoritmos pós-quânticos.&lt;/p&gt;
+    &lt;p&gt;Alguns dos principais candidatos incluem:&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;CRYSTALS-Kyber;&lt;/li&gt;
+      &lt;li&gt;CRYSTALS-Dilithium;&lt;/li&gt;
+      &lt;li&gt;SPHINCS+;&lt;/li&gt;
+      &lt;li&gt;Falcon.&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;p&gt;Esses algoritmos foram desenvolvidos para resistir a ataques quânticos.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li&gt;Criar arquitetura &quot;crypto-agile&quot;
+    &lt;p&gt;Sistemas modernos precisam permitir troca rápida de algoritmos criptográficos.&lt;/p&gt;
+    &lt;p&gt;Isso evita ficar preso a tecnologias obsoletas no futuro.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li&gt;Atualizar políticas de segurança
+    &lt;p&gt;As áreas de Tecnologia, Segurança da Informação, Compliance, Privacidade, Governança e Gestão de Riscos precisam incluir ameaças quânticas em seus planejamentos.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li&gt;Monitorar regulamentações globais
+    &lt;p&gt;Governos já começaram movimentos formais. Os EUA, União Europeia e China estão investindo bilhões em:&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;segurança pós-quântica;&lt;/li&gt;
+      &lt;li&gt;soberania tecnológica;&lt;/li&gt;
+      &lt;li&gt;defesa cibernética.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;br&gt;
+
+&lt;h4&gt;&lt;strong&gt;A evolução da criptografia&lt;/strong&gt;&lt;/h4&gt;
+
+&lt;p&gt;A história da criptografia sempre foi uma corrida entre proteção e quebra de códigos.&lt;/p&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;Primeira fase: criptografia clássica
+    &lt;ul&gt;
+      &lt;li&gt;cifras simples;&lt;/li&gt;
+      &lt;li&gt;máquinas como Enigma;&lt;/li&gt;
+      &lt;li&gt;códigos militares.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+
+  &lt;li&gt;Segunda fase: criptografia computacional
+    &lt;p&gt;Com a internet surgiram:&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;RSA;&lt;/li&gt;
+      &lt;li&gt;AES;&lt;/li&gt;
+      &lt;li&gt;TLS;&lt;/li&gt;
+      &lt;li&gt;HTTPS;&lt;/li&gt;
+      &lt;li&gt;certificados digitais.&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;p&gt;Essa fase sustentou o crescimento do comércio eletrônico e da economia digital.&lt;/p&gt;
+  &lt;/li&gt;
+
+  &lt;li&gt;Terceira fase: criptografia pós-quântica
+    &lt;p&gt;Agora entramos em uma nova era:&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;algoritmos resistentes à computação quântica;&lt;/li&gt;
+      &lt;li&gt;autenticação avançada;&lt;/li&gt;
+      &lt;li&gt;segurança baseada em física quântica;&lt;/li&gt;
+      &lt;li&gt;novos protocolos de internet.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/li&gt;
+&lt;/ol&gt;  
+ 
+ &lt;br&gt;
+
+####**Ferramentas e sistemas já estão evoluindo **
+
+Grandes empresas de tecnologia já iniciaram a migração. 
+
+**Google:** Já testa conexões híbridas pós-quânticas no Chrome. 
+
+**Microsoft: ** Integra algoritmos pós-quânticos em soluções corporativas e Azure. 
+
+**Cloudflare:** Implementa TLS pós-quântico experimental. 
+
+**Apple:** Começou a adicionar proteção pós-quântica em componentes do iMessage. 
+
+**IBM:** Investe fortemente em segurança quântica empresarial. 
+
+ 
+&lt;br&gt;
+
+####**O futuro da segurança digital **
+
+A computação quântica representa um dos maiores saltos tecnológicos da história, sendo comparada à chegada da internet ou da inteligência artificial. 
+ 
+Ela poderá revolucionar: 
+
+- medicina;  
+- descoberta de materiais;  
+- IA;  
+- logística;  
+- energia;  
+- finanças.  
+
+Mas também pode tornar obsoleta boa parte da segurança digital atual. 
+
+A corrida já começou... As organizações que iniciarem agora sua preparação terão vantagem estratégica e maior resiliência diante da próxima transformação tecnológica global. 
+ 
+
+A pergunta já não é mais “se” a computação quântica impactará a segurança digital, mas  “Quando estaremos prontos?” 
+
+ 
+ &lt;div&gt;
+&lt;a target=&quot;contato&quot; href=&quot;https://api.whatsapp.com/send/?phone=%2B551100000000&amp;text&amp;type=phone_number&amp;app_absent=0&quot;&gt;
+  &lt;img src=&quot;/uploads/whatsapp_logo_free_png_addbb33eef.webp&quot;
+       width=&quot;75&quot;
+       height=&quot;75&quot;
+       style=&quot;vertical-align: middle;&quot;&gt;
+&lt;/a&gt;
+&lt;a target=&quot;contato&quot;
+   href=&quot;https://api.whatsapp.com/send/?phone=%2B551100000000&amp;text&amp;type=phone_number&amp;app_absent=0&quot;
+   style=&quot;color: blue; text-decoration: none;&quot;&gt;
+  &lt;strong&gt;Fale com nossos especialistas&lt;/strong&gt;
+&lt;/a&gt;
+&lt;span&gt; e descubra como preparar a sua empresa para os desafios da segurança quântica.&lt;/span&gt;
+&lt;/div&gt;
+",
+    "url": "/blog/artigos/seguranca\u002Dquantica/",
+    "inLanguage": "pt-BR"
+  }
+  </script>
+
+
+    </body>
+</html>

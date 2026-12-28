@@ -1,0 +1,83 @@
+.service-features li::before {
+  content: "•";
+  font-size: 1.4em;
+
+}
+
+.service-card {
+  min-height: 350px;
+}
+
+#event-search {
+  max-width: 500px;
+  margin: 0 auto 30px;
+  padding: 10px;
+  font-size: 1.1rem;
+}
+
+#event-search.form-control {
+  height: 32px;
+  font-size: 1rem;
+  padding: 4px 8px;
+}
+
+.service-icon {
+  font-family: ui-sans-serif,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    "Noto Sans",
+    "Apple Color Emoji",
+    "Segoe UI Emoji";
+}
+
+@media (max-width: 768px) {
+  .month-container {
+    flex-direction: column;
+    /* Empilha título e lista */
+    align-items: flex-start;
+    /* Alinha à esquerda */
+    border-left: 1px solid #0B1920;
+  }
+
+  .month-title {
+    width: 100%;
+    font-size: 18px;
+    /* Maior para mobile */
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+
+  .month-container ul {
+    padding-left: 20px;
+  }
+
+  .month-container ul li {
+    margin-bottom: 5px;
+
+  }
+
+  .month-container ul li a {
+    font-size: 15px;
+    /* Aumenta um pouco o tamanho dos links */
+    line-height: 1.4;
+    word-break: break-word;
+
+  }
+
+  .event-title-container {
+    flex-direction: column;
+  }
+
+  .tags-container {
+    margin-top: 10px;
+  }
+
+  .main-content {
+    padding: 10px !important;
+  }
+}

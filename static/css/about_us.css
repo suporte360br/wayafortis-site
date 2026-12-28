@@ -1,0 +1,152 @@
+/* Avatar padrão */
+.avatar {
+    --li: #0A66C2;
+    /* cor LinkedIn */
+    --r: 999px;
+    /* raio (redondo) */
+    --t: .25s;
+    /* tempo padrão */
+    width: 96px;
+    aspect-ratio: 1;
+    border-radius: var(--r);
+    overflow: hidden;
+    display: inline-grid;
+    place-items: center;
+    position: relative;
+    transform: translateZ(0);
+    transition: transform var(--t) ease, box-shadow var(--t) ease, filter var(--t) ease;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.avatar:focus-visible {
+    outline: 3px solid var(--li);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .avatar,
+    .avatar * {
+        transition: none !important;
+    }
+}
+
+/* 1) Zoom + levantar levemente */
+.hover-zoom:hover {
+    transform: translateY(-2px) scale(1.06);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .18);
+}
+
+/* 2) Preto-e-branco → colorido */
+.hover-colorize img {
+    filter: grayscale(1) contrast(.92) saturate(.85);
+}
+
+.hover-colorize:hover img {
+    filter: none;
+}
+
+/* 3) Selo “in” do LinkedIn (surge no canto) */
+.hover-badge::after {
+    content: "in";
+    font: 700 12px/1 system-ui;
+    letter-spacing: .2px;
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    padding: .28rem .38rem;
+    background: var(--li);
+    color: #fff;
+    border-radius: 6px;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity var(--t), transform var(--t);
+}
+
+.hover-badge:hover::after {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 4) Anel/“ring” de destaque */
+.hover-ring {
+    box-shadow: 0 0 0 0 rgba(10, 102, 194, 0);
+}
+
+.hover-ring:hover {
+    box-shadow: 0 0 0 4px rgba(10, 102, 194, .25), 0 6px 20px rgba(0, 0, 0, .15);
+}
+
+/* 5) “Shine” (faixa de brilho que varre a imagem) */
+.hover-shine::before {
+    content: "";
+    position: absolute;
+    inset: -120% auto -120% -120%;
+    width: 50%;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0, rgba(255, 255, 255, .6) 50%, rgba(255, 255, 255, 0) 100%);
+    transform: rotate(25deg);
+    transition: transform .6s ease;
+}
+
+.hover-shine:hover::before {
+    transform: translateX(300%) rotate(25deg);
+}
+
+/* 6) Tilt 3D suave */
+.hover-tilt {
+    perspective: 600px;
+}
+
+.hover-tilt img {
+    transition: transform var(--t);
+}
+
+.hover-tilt:hover img {
+    transform: rotateX(8deg) rotateY(-8deg) scale(1.02);
+    transform-style: preserve-3d;
+}
+
+/* 7) Glow sutil (radial) */
+.hover-glow::after {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    border-radius: var(--r);
+    background: radial-gradient(70% 70% at 70% 30%, rgba(10, 102, 194, 0.22), rgba(10, 102, 194, 0) 60%);
+    opacity: 0;
+    filter: blur(10px);
+    transition: opacity var(--t);
+}
+
+.hover-glow:hover::after {
+    opacity: 1;
+}
+
+/* 8) Tooltip “Ver no LinkedIn” */
+.avatar[data-tip]::before {
+    content: attr(data-tip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translate(-50%, 6px);
+    background: var(--li);
+    color: #fff;
+    font: 500 12px/1.2 system-ui;
+    padding: .4rem .55rem;
+    border-radius: .5rem;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity var(--t), transform var(--t);
+}
+
+.avatar:hover::before {
+    opacity: 1;
+    transform: translate(-50%, -6px);
+}

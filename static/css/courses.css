@@ -1,0 +1,117 @@
+.month-title {
+  background-color: #0B1920;
+  color: white;
+  padding: 5px;
+  font-size: 15px;
+  margin-bottom: 0;
+  width: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.month-container {
+  padding: 10px;
+}
+
+.month-container ul {
+  list-style: none;
+  /* Remove bullets padrões */
+  padding-left: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-bottom: 0;
+}
+
+.month-container ul li::before {
+  content: "—";
+  /* Em dash (mais longo e elegante que o "-") */
+  color: #0B1920;
+  /* Verde elegante (você pode trocar o tom) */
+  font-weight: bold;
+  /* Deixa mais grosso */
+  display: inline-block;
+  width: 1em;
+  margin-right: 8px;
+}
+
+#course-search {
+  max-width: 500px;
+  margin: 0 auto 30px;
+  padding: 10px;
+  font-size: 1.1rem;
+}
+
+#course-search.form-control {
+  height: 32px;
+  font-size: 1rem;
+  padding: 4px 8px;
+}
+
+#course-search {
+  max-width: 500px;
+  margin: 0 auto 30px;
+  padding: 10px;
+  font-size: 1.1rem;
+}
+
+/* estilos mínimos para a busca (opcional; pode ir pro seu CSS) */
+.search-bar {
+  display: flex;
+  gap: .5rem;
+  align-items: center;
+  margin-block: 1.25rem;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 680px;
+  padding: .6rem .9rem;
+  border: 1px solid #d0d5dd;
+  border-radius: .6rem;
+  font-size: 1rem;
+}
+
+.search-meta {
+  font-size: .9rem;
+  color: #667085;
+}
+
+.is-hidden {
+  display: none !important;
+}
+
+.category-block.empty .month-title {
+  opacity: .6;
+}
+
+.no-results {
+  display: none;
+  padding: 1rem;
+  border: 1px dashed #d0d5dd;
+  border-radius: .6rem;
+  color: #667085;
+}
+
+.no-results.show {
+  display: block;
+}
+
+.category-container {
+  background-color: white;
+  border-radius: 8px;
+  padding: 10px;
+  max-width: 50%;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding: 10px !important;
+  }
+
+  .category-container {
+    max-width: 100%;
+    margin-left: 0 !important;
+  }
+}

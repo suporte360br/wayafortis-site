@@ -1,0 +1,7 @@
+.logo {
+    object-fit: cover;
+}
+
+.clients-container {
+    gap: 85px;
+}

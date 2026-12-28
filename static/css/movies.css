@@ -1,0 +1,31 @@
+.movie-cover{
+    width: 18rem;
+    height: 29rem;
+}
+.movie-status-aguardando{
+    color: rgb(205, 205, 5);
+}
+.movie-status-aprovado{
+    color: green;
+}
+.movie-status-reprovado{
+    color: red;
+}
+p{
+    margin-bottom: .4rem;
+}
+/* Media query para telas menores que 600px */
+@media (max-width: 600px) {
+    .movie-container {
+      flex-direction: column; /* Muda para empilhamento vertical */
+    }
+}
+
+/* Media query para telas menores que 600px */
+@media (max-width: 500px) {
+    .movie-cover{
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+}
+

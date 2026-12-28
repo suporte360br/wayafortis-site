@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+    <head>
+        
+        <meta property="og:type" content="website" />              
+        <meta property='og:locale' content='pt_BR'/>
+        <meta property='og:site_name' content='Waya Fortis'/>
+        <meta property="og:url" content="/soc/monitoramento/" />
+        <meta name="robots" content="index, follow">
+
+        
+    <meta property="og:title" content="SOC - Monitoramento - Waya Fortis" />       
+        
+
+
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">             
+        <link rel="icon" href="/favicon.ico" sizes="any" /><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <title>SOC - Monitoramento - Waya Fortis</title>        
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="author" content="Waya Fortis">        
+        
+        
+            <meta property="og:type" content="website" />
+            <meta name="description" content="Monitoramento real time de ameaças e desempenhos.">
+            <meta property="og:description" content="Monitoramento real time de ameaças e desempenhos.">
+            <meta property="og:image" content="/static/img/wayafortis-logo-branco.svg">
+        
+
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+        
+        <meta name="keywords" content="SOC, Monitoramento, Monitoramento em tempo real, Real time monitoring, Segurança da Informação, Segurança Cibernética, Ameaças cibernéticas, Detecção e resposta, CTI, Cyber Threat Intelligence, ICMA, SIEM, SOAR, Alertas proativos, Correlação de eventos, Análise de performance, Desempenho de TI, Alta disponibilidade, Continuidade operacional, Redução de downtime, MTTR, SLA, Network Operations Center, Monitoramento de infraestrutura, Monitoramento de rede, Visibilidade de ativos, Monitoramento de sistemas, Monitoramento de aplicações, Synthetic monitoring, Health check, Dashboards executivos, Drill-down, Indicadores de consumo, Indicadores de disponibilidade, Monitoramento de clouds, Cloud monitoring, AWS, Azure, GCP, Monitoramento home office, Endpoint health, CPU, Memória, Disco, Patches de segurança, Atualizações, Antivírus corporativo, Conectividade, Produtividade, Integridade de dados, Prevenção a fraudes, SOC Waya Fortis, Waya Fortis, NOC, Conectividade, ISO, ABNT NBR ISO, 20000, 27001, 27002, 27701, 22301, 31000, 38500">   
+        
+        <link nonce="a6ebe572c76e9aff43097615dde455b330bdb9a7ec134006c41d806810cf2213" rel="stylesheet" href="/static/css/raleway.css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+
+        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/vendor/bootstrap.min.css" as="style" >
+        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/vendor/bootstrap.min.css"></noscript>
+
+        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/cookieconsent.css">
+        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/cookieconsent.css"></noscript>
+
+        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/portal.css">
+        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/portal.css"></noscript>                
+        
+        
+    <link rel="stylesheet" nonce="NGINX_CSP_NONCE" href="/static/css/soc-management.css">
+    <link rel="stylesheet" nonce="NGINX_CSP_NONCE"  href="/static/css/home.css">
+
+        <link rel="stylesheet" href="/static/css/bootstrap-icons.css">
+
+
+        
+        
+    <style id="wf-sem-servidor">#search-bar,#search-backdrop,#lawSearchForm,#verbeteSearchForm,#userMenu,[aria-label="Abrir busca"]{display:none!important}</style>
+</head>
+    <body>
+
+        
+
+<header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light p-0">
+    <div class="container-fluid">
+
+      <a class="navbar-brand ms-4 ps-3" href="/">
+        <img class="header-logo" src="/static/img/wayafortis-logo.svg" alt="Logo Waya Fortis"/>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse me-5" id="navbarSupportedContent">
+
+        
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="menu-cherokee" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              A Waya Fortis
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="menu-cherokee">
+              <li><a class="dropdown-item" href="/quem-somos/">Nossa História</a></li>
+              <li><a class="dropdown-item" href="/quem-somos/#missao-e-valores">Missão, Visão e Valores</a></li>
+<li><a class="dropdown-item" href="/apresentacao-institucional/">Apresentação Institucional</a></li>
+              <li><a class="dropdown-item" href="/politica-de-privacidade/">Política de Privacidade e Proteção de Dados</a></li>
+              <li><a class="dropdown-item" href="/cartilha-codigo-de-conduta-etica-e-compliance/">Código de Conduta, Ética e Compilance</a></li>
+              <li><a class="dropdown-item" href="/politica-esg/">Política de ESG</a></li>
+              <li><a class="dropdown-item" href="/cartilha-manual-de-boas-praticas-em-home-office/">Manual de Boas Práticas em Home Office</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="menu-fazemos" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              O que fazemos
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="menu-fazemos">
+              <li><a class="dropdown-item" href="/o-que-fazemos/servicos-seguranca/">Segurança da Informação</a></li>
+              <li>
+                <a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/soc/">
+                  - Centro de Monitoramento - SOC/NOC
+                </a>                
+              </li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/seguranca-da-informacao/">- Consultoria em Segurança da Informação</a></li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/cyber-security/">- Cybersecurity</a></li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/solucoes/continuidade-de-negocios/">- Continuidade de Negócios</a></li>
+
+              <li>
+                <a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/o-que-fazemos/treinamento-e-conscientizacao/">
+                  - Treinamento e Conscientização
+                </a>                
+              </li>
+
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/ciso-as-a-service/">- Ciso as a Service</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/servicos-tecnologia/">Tecnologia da Informação</a></li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/tecnologia-da-informacao/">- Consultoria em TI</a></li>
+              <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/ti-as-a-service/">- TI as a service</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/solucoes-cherokee/">Soluções</a></li>
+              <li><a class="dropdown-item" href="/servicos/alocacao-de-recursos/">Alocação de Recursos</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/auditoria/">Auditorias</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/prevencao-a-fraudes/">Prevenção</a></li>
+              <li><a class="dropdown-item" href="/solucoes/avalia%C3%A7%C3%A3o-de-conformidade/">Avaliação de Conformidade</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownBlog" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Blog e Notícias
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdownBlog">
+              <li><a class="dropdown-item" href="/blog/artigos/">Blog</a></li>
+              <li><a class="dropdown-item" href="/cartilha-de-seguranca-para-internet/">Cartilha de Segurança para Internet</a></li>
+              <li><a class="dropdown-item" href="/dicas/seguranca">Dicas de Segurança</a></li>
+              <li><a class="dropdown-item" href="/filmes-e-series/">Filmes e Séries</a></li>
+              <li><a class="dropdown-item" href="/principais-eventos">Principais Eventos</a></li>
+              <li><a class="dropdown-item" href="/cursos-e-treinamentos">Cursos e Treinamentos</a></li>
+              <li><a class="dropdown-item" href="/glossario/">Glossário</a></li>
+              <li><a class="dropdown-item" href="/leis/">Leis</a></li>
+              <li><a class="dropdown-item" href="/referencias/">Principais Referências</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownContato" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Contato
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdownContato">
+              <li><a class="dropdown-item" href="/contato/">Fale Conosco</a></li>
+              <li><a class="dropdown-item" href="/trabalhe-conosco">Faça parte do nosso time</a></li>
+              <li><a class="dropdown-item" href="/requisicao-de-dados/">Manutenção de Dados Pessoais</a></li>
+              <li><a class="dropdown-item" href="/csirt/">Notificação de Incidente</a></li>
+            </ul>
+          </li>
+         
+
+        </ul>
+
+        <!-- Barra de busca -->
+          <form id="search-bar" class="">
+            <div class="d-flex align-items-center container-fluid p-0">
+              <input id="searchInput" class="form-control ps-0 pe-0" type="search" placeholder="Buscar em todo o site" aria-label="Search">
+              <button class="btn p-1 me-1" type="submit" aria-label="Buscar" title="Buscar">
+                <svg xmlns="http://www.w3.org/2000/svg" class="header-icon" width="21" height="21" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 
+                          3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85zm-5.242 
+                          1.656a5.5 5.5 0 1 1 0-11 
+                          5.5 5.5 0 0 1 0 11z"/>
+                </svg>
+              </button>
+              <button type="button" id="btn-close-search" class="btn p-1" aria-label="Fechar busca" title="Fechar Busca">
+                <!-- X (fechar) -->
+                <svg xmlns="http://www.w3.org/2000/svg" class="header-icon" width="21" height="21" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M2.146 2.146a.5.5 0 0 1 .708 0L8 
+                          7.293l5.146-5.147a.5.5 0 0 1 
+                          .708.708L8.707 8l5.147 
+                          5.146a.5.5 0 0 1-.708.708L8 
+                          8.707 2.854 13.854a.5.5 0 0 
+                          1-.708-.708L7.293 8 2.146 
+                          2.854a.5.5 0 0 1 0-.708z"/>
+                </svg>
+              </button>
+            </div>
+          </form>        
+
+        <!-- Ícones do cabeçalho -->
+        <div class="d-flex align-items-center ms-3" id="header-icons">          
+
+          <!-- Botão/ícone de busca (visível inicialmente) -->
+          <button id="btn-open-search" class="btn p-2" aria-label="Abrir busca" title="Abrir Busca">
+            <!-- Lupa -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="header-icon" width="21" height="21" fill="currentColor" viewBox="0 0 16 16" >
+              <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 3.85a1 
+                      1 0 0 0 1.415-1.414l-3.85-3.85zm-5.242 
+                      1.656a5.5 5.5 0 1 1 0-11 
+                      5.5 5.5 0 0 1 0 11z"/>
+            </svg>
+          </button>
+          
+          
+
+          <!-- Ícone de usuário com dropdown -->
+          <div class="dropdown ms-3">
+            <button class="btn btn-link p-2 dropdown-toggle" id="userMenu" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Portal de Colaboradores" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Área restrita">
+              <svg xmlns="http://www.w3.org/2000/svg" class="header-icon header-icon-user" width="21" height="21" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
+                <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 
+                      1 0 8zm8-7a7 7 0 0 
+                      0-5.468 11.37C3.242 11.226 
+                      5.52 10 8 10s4.757 1.225 
+                      5.468 2.37A7 7 0 0 0 8 1z"/>
+              </svg>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userMenu">
+              <li><a class="dropdown-item" href="/area-restrita/">Colaboradores</a></li>
+              <li><a class="dropdown-item" href="#">Sistemas</a></li>
+            </ul>
+          </div>
+
+          <!-- Ícone dinâmico com texto -->
+          
+          
+            <div class="d-flex justify-content-start">
+              
+              <a class="btn btn-link p-2 ms-2 me-0" data-texto="Dezembro Vermelho: Informação e prevenção contra o HIV/AIDS" aria-label="Campanha" href="/blog/artigos/dezembro-vermelho/" title="Dezembro Vermelho: Informação e prevenção contra o HIV/AIDS">
+                <img class="header-campaign-logo" src="/uploads/Logo_Vermelho_1d1b3a066c.png" width="21" height="21" alt="Logo Dezembro Vermelho: Informação e prevenção contra o HIV/AIDS"/>
+              </a>
+            
+            </div>
+            
+              
+            
+          
+            
+          
+
+        </div>
+
+      </div>
+    </div>
+  </nav>
+</header>
+
+<div id="search-backdrop" class="search-backdrop d-none"></div>
+        
+        <main>
+            
+    <div class="container-fluid ">
+        <div class="pt-5 ps-5 pe-5">
+            <h1 class="page-title">Monitoramento</h1>                                       
+            
+            <h2 class="page-title-h2 mt-4 mb-3">Monitoramento <i>real time</i> de ameaças e desempenhos</h2>
+            <p class="mb-2">Quer ter o controle de toda a sua estrutura de TI, ao mesmo tempo em que responde a incidentes com rapidez e precisão? Isso é possível com o serviço de monitoramento realizado pelo SOC da Waya Fortis: uma central que acompanha continuamente o desempenho, a eficiência e a segurança dos processos, softwares e tecnologias de sua empresa.</p>
+            <p class="mb-2">Este monitoramento reduz o tempo de inatividade dos equipamentos, prolonga sua vida útil e otimiza custos de TI, além de prevenir ataques e preservar a integridade dos dados.</p>
+            <p class="mb-3">O SOC da Waya Fortis atua nas seguintes frentes de monitoramento:</p>            
+
+             <section class="services mt-5" id="services">
+
+                <div>                   
+
+                    <div class="services-grid">
+                        <a class="service-card fade-in" href="/solucoes/icma/">
+                            <div class="d-flex align-items-center">
+                                <div class="service-icon">
+                                    <img src="/static/img/icone_icma_branco.png" width="30" alt="Ícone ICMA">
+                                </div>
+                                <h3 class="service-title ms-3">Threat Intel ICMA</h3>
+                            </div>
+                        
+                        <p class="service-description">
+                            O serviço de Inteligência Cibernética e Monitoramento de Ameaças (ou, em inglês, CTI - Cyber Threat Intelligence) aplica as melhores metodologias e processos de inteligência, utilizados por instituições governamentais e militares, para alavancar os objetivos estratégicos de detecção e resposta a incidentes da sua empresa, auxiliando equipes de Segurança da Informação e Prevenção a Fraudes.
+                        </p>
+                        </a>
+
+                        <a class="service-card fade-in no-pointer">
+                            <div class="d-flex align-items-center">
+                                <div class="service-icon">
+                                    <img src="/static/img/icone_monitoramento_cloud_branco.png" width="40" alt="Ícone Monitoramento de Clouds">
+                                </div>
+                                <h3 class="service-title ms-3">Monitoramento de Clouds</h3>
+                            </div>
+                            
+                            <p class="service-description mb-0">
+                                Quer saber como os recursos em nuvem de sua empresa são utilizados? Conte com o sistema gerencial da Waya Fortis: ele apresenta todos os indicadores de consumo e disponibilidade de forma clara e completa, em dashboards executivos em modelo drill-down. A atualização dos dados é automática e você navega pelas informações em diferentes níveis de detalhamento, para uma visão completa do que acontece em nuvem.
+                            </p>
+                            
+                        </a>
+
+                        <a class="service-card fade-in" href="/soc/monitoramento/noc">
+                            <div class="d-flex align-items-center">
+                                <div class="service-icon">
+                                    <img src="/static/img/icone_monitoramento_infra_rede_branco.png" width="30" alt="Ícone Monitoramento de Infraestrutura e Redes">
+                                </div>
+                                <h3 class="service-title ms-3">NOC – Monitoramento de Infraestrutura e Rede</h3>
+                            </div>
+                            
+                            <p class="service-description">
+                               O NOC (Network Operation Center) da Waya Fortis realiza o monitoramento contínuo e completo da infraestrutura de TI e das redes corporativas, visando assegurar alta disponibilidade, desempenho e estabilidade dos serviços críticos.
+                            </p>
+
+                            <p class="service-description">A solução oferece visibilidade completa dos ativos e conexões, com alertas proativos, análise de performance e correlação de eventos em tempo real, possibilitando a identificação e resolução rápida de falhas e indisponibilidades.</p>
+                            
+                        </a>
+
+                        <a class="service-card fade-in no-pointer">
+                            <div class="d-flex align-items-center">
+                                <div class="service-icon">
+                                    <img src="/static/img/icone_monitoramento_sistemas_aplicacoes_branco.png" width="30" alt="Ícone Monitoramento de Sistemas e Aplicações">
+                                </div>
+                                <h3 class="service-title ms-3">Monitoramento de Sistemas e Aplicações</h3>
+                            </div>
+                            
+                            <p class="service-description mb-0">
+                                O sistema de monitoramento da Waya Fortis funciona como um bot que emula diversos passos e processos reais em aplicações e analisa seus retornos de forma automática e contínua. Caso a resposta não saia de acordo com o esperado, um alerta é gerado e ações são imediatamente tomadas.
+                            </p>                    
+                        </a>
+
+                        <a class="service-card fade-in no-pointer">
+                            <div class="d-flex align-items-center">
+                                <div class="service-icon">
+                                    <img src="/static/img/icone_monitoramento_home_office_branco.png" width="40" alt="Ícone Monitoramento Home Office">
+                                </div>
+                                <h3 class="service-title ms-3">Monitoramento Home Office</h3>
+                            </div>
+                            
+                            <p class="service-description mb-0">
+                                O monitoramento de home office da Waya Fortis atua tanto na segurança e prevenção de incidentes quanto no aumento de vida útil do equipamento e na produtividade da equipe.
+                            </p>                                                       
+
+                            <ul class="service-features mt-2">
+                                <li>A saúde do computador (uso de CPU, memória, disco);</li>
+                                <li>A segurança do computador (patches disponíveis e aplicados e administração geral de antivírus);</li>
+                                <li>Indicadores de disponibilidade de aplicações e redes;</li>                          
+                                <li>A conectividade aos serviços da empresa.</li>
+                            </ul>
+                            
+                        </a>                        
+
+                    </div>
+
+                </div>
+
+            </section>            
+            
+        </div>
+
+    </div>
+
+        </main>
+
+        
+<footer >    
+   <div class="row justify-content-center no-glutters">
+    <div class="col-md-4 ps-4 pe-4">
+      <div class="link-container">
+        <p class="footer-title mb-2">
+          Sobre a Waya Fortis
+        </p>
+        <ul class="list-unstyled">
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/o-que-fazemos/solucoes-cherokee/">Soluções</a></li>
+<li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/csirt/">CSIRT</a></li>
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/estatisticas-de-incidentes-brasil/">Estatística de Incidentes no Brasil</a></li>
+</ul>
+      </div>  
+      <div class="link-container">
+        <p class="footer-title mb-2">
+          Sobre o Site
+        </p>
+        <ul class="list-unstyled" >
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/politica-de-privacidade/">Políticas de Privacidade</a></li>
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/termos-de-uso/">Termos de Uso</a></li>
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/politica-de-cookies/">Políticas de Cookie</a></li>
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a href="#" data-cc="show-preferencesModal" class="footer-link">Atualizar Preferências de Cookies</a></li>          
+        </ul>
+      </div>   
+        
+    </div>
+    <div class="col-md-4 ps-4 pe-4">
+      <div class="link-container">
+        <p class="footer-title mb-2">
+          Contatos
+        </p>
+        <ul class="list-unstyled" >
+          <li class="d-flex align-items-center"><img height="10px" width="10px" loading="lazy" class="me-2" src="/static/img/map.svg" alt="Ícone site"/><a class="footer-link" href="/">wayafortis.com.br</a></li>
+          <li class="d-flex align-items-center"><img height="10px" width="10px" loading="lazy" class="me-2" src="/static/img/envelope.svg" alt="Ícone envelope"/>contato@wayafortis.com.br</li>                   
+        </ul>
+        
+      </div>  
+      <p class="mb-1 mt-4">DPO | Encarregado de Dados</p>
+      <a href="mailto:dpo@wayafortis.com.br" class="mb-2">dpo@wayafortis.com.br</a>
+    </div>    
+    <div class="col-md-4 ps-4 pe-4 d-flex justify-content-start align-items-start">
+      <div class="link-container">
+        <p class="footer-title mb-2">
+          Últimos Posts
+        </p>
+        <div class="lastPosts-container d-flex flex-column justify-content-start">
+          
+            <a class="footer-link mb-5" href="/blog/artigos/keycloak-a-solucao-completa-para-gestao-de-identidade-e-acesso">            
+              <div class="d-flex justify-content-start align-items-center">              
+                <img  class="me-2 footer-blog-img" loading="lazy" src=/uploads/thumbnail_keycloak_0587fb5d4b.png alt="Ícone Mapa"/>              
+                <div class="d-flex flex-column justify-content-center align-items-start">
+                  <p class="mb-1">Keycloak: A Solução Completa para Gestão de Identidade e Acesso</p>
+                  <p class="mb-0">By Waya Fortis</p>
+                </div>  
+              </div>            
+            </a>
+          
+            <a class="footer-link mb-5" href="/blog/artigos/ia-para-seguranca">            
+              <div class="d-flex justify-content-start align-items-center">              
+                <img  class="me-2 footer-blog-img" loading="lazy" src=/uploads/thumbnail_IA_para_Seguranca_8867f0d6e1.png alt="Ícone Mapa"/>              
+                <div class="d-flex flex-column justify-content-center align-items-start">
+                  <p class="mb-1">IA para Segurança: Como a Inteligência Artificial está transformando a proteção das empresas </p>
+                  <p class="mb-0">By Waya Fortis</p>
+                </div>  
+              </div>            
+            </a>
+          
+            <a class="footer-link mb-5" href="/blog/artigos/seguranca-para-ia">            
+              <div class="d-flex justify-content-start align-items-center">              
+                <img  class="me-2 footer-blog-img" loading="lazy" src=/uploads/thumbnail_Blog_IA_f231975fd6.png alt="Ícone Mapa"/>              
+                <div class="d-flex flex-column justify-content-center align-items-start">
+                  <p class="mb-1">Segurança para IA: Como proteger empresas e dados na era da Inteligência Artificial </p>
+                  <p class="mb-0">By Waya Fortis</p>
+                </div>  
+              </div>            
+            </a>
+          
+                                    
+        </div>
+      </div>         
+      
+    </div>
+   </div>
+   <div class="row justify-content-center align-items-center">
+    <p class="col d-flex justify-content-center align-items-center mb-0">Suas informações, acessíveis só pra você</p>
+   </div>
+</footer>
+ 
+
+        <script nonce="NGINX_CSP_NONCE"  type="text/javascript" src="/uploads/bootstrap_bundle_min_de09a4b879.js"></script>
+        <script nonce="NGINX_CSP_NONCE"  type="text/javascript" src="/static/js/portal.js"></script>
+        <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/cookieconsent-config.js"></script>
+        <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/header.js"></script>
+        
+            <!-- Bloco para scripts específicos de cada página -->
+        
+
+    </body>
+</html>

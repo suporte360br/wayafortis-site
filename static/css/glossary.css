@@ -1,0 +1,163 @@
+html, body {
+height: 100%;
+margin: 0; /* Remover margens padrão */
+background-color: #efefef;
+font-size: .9rem;
+}
+.overflow-255 {
+max-width: 255ch;
+overflow: hidden;
+text-overflow: ellipsis;
+white-space: nowrap;
+display: -webkit-box;
+    -webkit-line-clamp: 1; /* Número de linhas que você quer mostrar */
+    -webkit-box-orient: vertical;
+}
+.card-title {
+color: #0a702d;
+text-align: start;
+overflow: hidden; /* Impede que o texto ultrapasse os limites da div */
+white-space: nowrap; /* Garante que o texto permaneça em uma linha */
+}
+
+.card-text {
+text-align: left;
+}
+
+
+
+.card-hover:hover {
+border: 1px solid;
+cursor: pointer;
+}
+
+.card-detailed {
+box-shadow: 0px 0px 8px 2px #000000;
+
+}
+
+.card:not(:last-child) {
+    margin-right: auto;
+}
+
+.none {
+display: none;
+}
+
+.detailed-container{
+height: 100vh;
+}
+
+.modal-dialog{
+margin-top: 83px;
+
+}
+
+.modal-header{
+border: none;
+margin-bottom: 0;
+}
+
+.modal-body{
+border: none;  
+padding-top: 0;
+}
+
+.tags-container{
+display: block;
+}
+
+.link-list{
+font-size: .8rem;
+}
+
+.text-justify{
+text-align: left;
+}
+
+.card{
+    width: 17rem;
+}
+
+.card-aprovado{
+    border-color: #0a702d;
+}
+
+.card-aprovado:hover{
+    border-color: #0a702d !important;
+}
+
+.card-aguardando{
+    border-color: yellow;
+}
+
+.card-aguardando:hover{
+    border-color: yellow !important;    
+}
+
+.card-reprovado{
+    border-color: red;
+}
+
+.card-reprovado:hover{
+    border-color: red !important;
+}
+
+.card-hover-admin:hover {    
+    border: 2px solid;
+    cursor: pointer;
+}
+
+.show{
+    display: block;
+}
+
+.link-list {
+    flex-wrap: wrap;
+    word-break: break-word;
+}
+
+.active > .page-link, .page-link.active{
+    color: white;
+  background-color: #0B1920;
+  border-color: #0B1920;
+}
+
+.page-link{
+    color: #0B1920;
+}
+
+.verbeteSearch-Button{
+    width: 250px;
+}
+
+.verbet-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start; /* Alinha à esquerda por padrão */
+    gap: 25px;
+}
+
+/* Estilos para responsividade em telas menores */
+@media (max-width: 767px) {
+    .pageNumber-selector-col{
+      margin-bottom: 2rem;
+    }
+    .pageNumber-selector-col{
+        text-align: center;
+       
+    }
+    .number-selector{
+        margin-left: 0 !important;
+    }
+}
+
+@media (max-width: 766px) {    
+    
+    .verbet-container{
+        justify-content: center;
+    }
+    .card{
+        width: 20rem;
+    }
+}

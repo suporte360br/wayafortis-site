@@ -1,0 +1,105 @@
+.laws-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(600px, 1fr));
+    gap: 2rem;
+}
+
+.law-card {
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.law-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+}
+
+.law-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 10px;
+    right: 10px;
+    height: 4px;
+    background: linear-gradient(90deg, #0e2a36, #00a884, #008F72);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.law-card:hover::before {
+    transform: scaleX(1);
+}
+
+.law-card img {
+    max-width: 200px;
+    object-fit: cover;
+    height: 100%;
+}
+
+.law-card-body {
+    padding: 1rem 1rem 1rem 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    flex: 1;
+}
+
+.law-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.modal-body {
+    height: 80vh;
+}
+
+.border-yellow {
+    border-left: 5px solid #ffc107;
+}
+
+.border-green {
+    border-left: 5px solid #28a745;
+}
+
+.border-red {
+    border-left: 5px solid #dc3545;
+}
+
+p {
+    margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+    .laws-container {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 0 1rem;
+    }
+
+    .law-card {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .law-card img {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+
+    .law-card-body {
+        padding: 1rem;
+    }
+}
