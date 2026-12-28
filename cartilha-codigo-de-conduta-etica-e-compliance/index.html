@@ -86,7 +86,7 @@
               <li><a class="dropdown-item" href="/quem-somos/#missao-e-valores">Missão, Visão e Valores</a></li>
 <li><a class="dropdown-item" href="/apresentacao-institucional/">Apresentação Institucional</a></li>
               <li><a class="dropdown-item" href="/politica-de-privacidade/">Política de Privacidade e Proteção de Dados</a></li>
-              <li><a class="dropdown-item" href="/cartilha-codigo-de-conduta-etica-e-compliance/">Código de Conduta, Ética e Compilance</a></li>
+              <li><a class="dropdown-item" href="/cartilha-codigo-de-conduta-etica-e-compliance/">Código de Conduta, Ética e Compliance</a></li>
               <li><a class="dropdown-item" href="/politica-esg/">Política de ESG</a></li>
               <li><a class="dropdown-item" href="/cartilha-manual-de-boas-praticas-em-home-office/">Manual de Boas Práticas em Home Office</a></li>
             </ul>
@@ -239,48 +239,108 @@
 <div id="search-backdrop" class="search-backdrop d-none"></div>
         
         <main>
-            
-  <div class="pdf-wrap">
-    <div id="pdf-skeleton" class="pdf-skeleton" aria-hidden="true"></div>
-
-    <!-- Lazy real: src só é atribuído quando entra em viewport -->
-    <iframe
-      id="pdf-container"
-      title="Cartilha Código de Conduta Ética e Compliance - Waya Fortis"
-      allowfullscreen
-      loading="lazy"
-      src="about:blank"
-      aria-describedby="pdf-help"
-      data-src="/static/pdfjs/web/viewer.html?file=/static/pdf/Cartilha_Codigo-de-conduta-etica-e-compliance_v2.0.pdf#zoom=page-width&disableAutoFetch=true&disableStream=false">
-    </iframe>
-
-    <p id="pdf-help" class="visually-hidden">
-      Use as setas do teclado para navegar; Ctrl/Cmd + ou - para zoom.
-    </p>
-
-    <div id="pdf-error" class="pdf-error" role="alert">
-      <p><strong>Não foi possível carregar o PDF.</strong></p>
-      <p>Tente abrir em uma nova aba:</p>
-      <p>
-        <a id="pdf-direct-link"
-           href="/static/pdfjs/web/viewer.html?file=/static/pdf/Cartilha_Codigo-de-conduta-etica-e-compliance_v2.0.pdf#zoom=page-width&disableAutoFetch=true&disableStream=false"
-           target="_blank" rel="noopener">Abrir o PDF</a>
-      </p>
-    </div>
-
-    <noscript>
-      <iframe
-        style="width:100%;min-height:80vh;border:0"
-        src="/static/pdfjs/web/viewer.html?file=/static/pdf/Cartilha_Codigo-de-conduta-etica-e-compliance_v2.0.pdf#zoom=page-width&disableAutoFetch=true&disableStream=false"
-        title="Cartilha Código de Conduta Ética e Compliance - Waya Fortis"
-        allowfullscreen>
-      </iframe>
-    </noscript>
-  </div>
-
-  <script nonce="NGINX_CSP_NONCE" type="text/javascript" src="/static/js/pdf.js"></script>
-
-        </main>
+<style>
+.wfsl{max-width:1100px;margin:0 auto;padding:32px 20px;color:#0B1920}
+.wfsl h1{font-weight:800;font-size:clamp(1.5rem,3.5vw,2.2rem)}
+.wfsl .palco{background:#fff;border:1px solid #e3e7eb;border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(11,25,32,.1);display:flex;flex-direction:column}
+.wfsl .s{padding:36px 44px;height:min(68vh,600px);min-height:420px;overflow:auto;border-top:6px solid #008F72}
+.wfsl .js .s{display:none}.wfsl .js .s.on{display:block}
+.wfsl h2{font-size:clamp(1.25rem,2.8vw,1.8rem);font-weight:800;margin-bottom:18px}
+.wfsl h3{font-size:1.05rem;font-weight:700;color:#00735c;margin-top:8px}
+.wfsl li{margin-bottom:8px}
+.wfsl blockquote{border-left:4px solid #008F72;background:#f4f6f8;padding:12px 18px;border-radius:0 10px 10px 0}
+.wfsl .duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.wfsl .js .s.capa.on{display:flex}
+.wfsl .capa{background:radial-gradient(circle at 85% 15%,rgba(0,143,114,.55),transparent 55%),#0B1920;color:#fff;flex-direction:column;justify-content:center;align-items:flex-start}
+.wfsl .capa img{width:240px;max-width:70%;margin-bottom:28px}
+.wfsl .capa p{color:#dbe3e8}
+.wfsl .capa h2{color:#fff;font-size:clamp(1.8rem,5vw,3rem);max-width:16ch}
+.wfsl .indice{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:4px 18px}
+.wfsl .indice button{border:0;background:none;text-align:left;padding:4px 0;color:#0B1920;font-size:.92rem}
+.wfsl .indice button:hover{color:#008F72;text-decoration:underline}
+.wfsl .barra{display:flex;align-items:center;gap:10px;background:#0B1920;color:#fff;padding:12px 18px}
+.wfsl .barra button{border:0;border-radius:999px;padding:8px 18px;font-weight:700;background:#fff;color:#0B1920}
+.wfsl .barra button:disabled{opacity:.4}
+.wfsl .barra span{margin:0 auto;font-weight:700}
+.wfsl .prog{height:4px;background:#e3e7eb}.wfsl .prog i{display:block;height:100%;background:#008F72;width:0;transition:width .25s}
+.wfsl .palco:fullscreen{border-radius:0}.wfsl .palco:fullscreen .s{height:auto;flex:1;font-size:1.25rem;padding:6vh 8vw}
+@media (max-width:600px){.wfsl .s{padding:22px 18px;height:70vh}.wfsl .barra button{padding:7px 12px}}
+</style>
+<div class="wfsl">
+<h1>Código de Conduta, Ética e Compliance</h1>
+<p>Use as setas do teclado ou os botões para avançar.</p>
+<div class="palco">
+<div class="slides">
+<section class="s capa"><img src="/static/img/wayafortis-logo-branco.svg" alt="Waya Fortis"><h2>Código de Conduta, Ética e Compliance</h2><p>Versão 1.0 · dezembro de 2026</p></section>
+<section class="s"><h2>Índice</h2><div class="indice"><button type="button" data-ir="2">1. Introdução: ética na Waya Fortis</button><button type="button" data-ir="3">2. Objetivos deste Código</button><button type="button" data-ir="4">3. O que esperamos do colaborador</button><button type="button" data-ir="5">3. Conduta no ambiente de trabalho</button><button type="button" data-ir="6">3. O que esperamos do gestor</button><button type="button" data-ir="7">3. Quando há violação</button><button type="button" data-ir="8">4. Parceiros e fornecedores</button><button type="button" data-ir="9">5. Contratação de fornecedores</button><button type="button" data-ir="10">6 e 7. Conflitos de interesse e parentesco</button><button type="button" data-ir="11">8. Brindes e presentes: ao oferecer</button><button type="button" data-ir="12">8. Brindes e presentes: ao receber</button><button type="button" data-ir="13">9. Preconceito, discriminação e assédio</button><button type="button" data-ir="14">9. Atitudes que caracterizam assédio moral</button><button type="button" data-ir="15">9. O que não é assédio moral</button><button type="button" data-ir="16">9. Assédio sexual e importunação</button><button type="button" data-ir="17">9. O que fazer em caso de assédio</button><button type="button" data-ir="18">10. Fraude, corrupção e suborno</button><button type="button" data-ir="19">10. É terminantemente proibido</button><button type="button" data-ir="20">11 e 12. Lavagem de dinheiro e ativos</button><button type="button" data-ir="21">13. Confidencialidade e uso da informação</button><button type="button" data-ir="22">14. Propriedade intelectual</button><button type="button" data-ir="23">15. Comunicações oficiais</button><button type="button" data-ir="24">15. Mídias sociais</button><button type="button" data-ir="25">16. Canais de denúncia</button><button type="button" data-ir="26">Declaração de ciência e aderência</button></div></section>
+<section class="s"><h2>1. Introdução: ética na Waya Fortis</h2><p>Em uma empresa que atua com segurança, ética, responsabilidade e transparência precisam ser parte natural da atividade.</p><p>Cuidamos de detalhes que passam despercebidos em outros segmentos. Cada desvio é tratado com atenção, no nosso papel de prever e prevenir impactos nos nossos negócios e nos de nossos clientes.</p><p>Confidencialidade, integridade, respeito às leis e aos bons costumes são princípios dos quais não abrimos mão.</p></section>
+<section class="s"><h2>2. Objetivos deste Código</h2><p>Temos valores que orientam atitudes e decisões, acompanhados de normas claras para o dia a dia e para as relações de trabalho.</p><p>Este Código apresenta esses valores e regras a sócios, colaboradores, prestadores de serviço, clientes, fornecedores e parceiros, sem margem para dupla interpretação. Mostra também como agir para prevenir suborno, favorecimentos indevidos, lavagem de dinheiro e outras formas de corrupção.</p><p>Deve ser lido com atenção e seguido rigorosamente. Violações serão tratadas com medidas disciplinares conforme a gravidade, sem necessidade de aviso prévio.</p></section>
+<section class="s"><h2>3. O que esperamos do colaborador</h2><div class="duas"><div><ul><li><b>Respeite o próximo</b>, dentro e fora da empresa</li><li><b>Ouça o cliente</b> e coloque-se no lugar dele</li><li><b>Faça mais e melhor sempre</b>, aceitando novos desafios</li><li><b>Decida com rapidez</b>: agilidade e coragem para riscos calculados</li><li><b>Trabalhe coletivamente</b>, ensinando e aprendendo</li></ul></div><div><ul><li><b>Respeite opiniões diversas</b>: não toleramos discriminação ou hostilidade</li><li><b>Participe dos treinamentos</b> e atividades da empresa</li><li><b>Cumpra leis, normas e regulamentos</b> vigentes</li></ul></div></div></section>
+<section class="s"><h2>3. Conduta no ambiente de trabalho</h2><ul><li>Não trabalhe sob efeito de álcool ou drogas: além do risco à saúde, afetam a segurança, a produtividade e a imagem da empresa</li><li>Não consuma bebidas alcoólicas em excesso em eventos corporativos</li><li>Não guarde nem porte qualquer tipo de arma, em nossas dependências ou em atividades externas ligadas à empresa</li></ul></section>
+<section class="s"><h2>3. O que esperamos do gestor</h2><div class="duas"><div><ul><li><b>Prepare profissionais para o futuro</b>: este é o grande objetivo da gestão</li><li><b>Observe as próprias atitudes</b>: o exemplo é a comunicação mais eficaz</li><li><b>Use a autoridade sem abusar dela</b></li><li><b>Mantenha um relacionamento construtivo</b> e disponível com a equipe</li></ul></div><div><ul><li><b>Reconheça</b> quem se destaca ou supera expectativas</li><li><b>Mantenha a equipe informada</b> sobre estratégias, objetivos e responsabilidades</li></ul></div></div></section>
+<section class="s"><h2>3. Quando há violação</h2><p>Em caso de violação deste Código ou de outras normas internas, o gestor deve:</p><ol><li>Informar sempre a diretoria, principalmente quando houver má-fé.</li><li>Começar pelo diálogo, com franqueza e respeito, reforçando a conduta esperada.</li><li>Se for preciso punir, fazê-lo em particular, sem ofender a dignidade da pessoa.</li></ol></section>
+<section class="s"><h2>4. Parceiros e fornecedores</h2><p>Toda tratativa com terceiros se pauta por ética, respeito, transparência e imparcialidade, buscando relações duradouras. Evite ações ou comentários que coloquem em risco a imagem ou os negócios da empresa.</p><h3>Quatro diretrizes</h3><ol><li>Certifique-se de que as informações transmitidas estejam corretas.</li><li>Garanta que a troca comercial seja justa.</li><li>Formalize as contratações e mantenha os registros atualizados.</li><li>Não solicite nem aprove ato proibido por lei ou por este Código.</li></ol></section>
+<section class="s"><h2>5. Contratação de fornecedores</h2><p>Qualquer colaborador pode sugerir fornecedores, desde que:</p><ul><li>não use sua posição para influenciar ou determinar a escolha</li><li>não indique fornecedores com os quais tenha vínculos ou interesses pessoais, inclusive empresas em que familiares tenham interesse ou participação</li></ul><p>É vedado contratar nossos colaboradores como autônomos ou como sócios de empresa contratada.</p></section>
+<section class="s"><h2>6 e 7. Conflitos de interesse e parentesco</h2><div class="duas"><div><h3>Conflitos de interesse</h3><p>As decisões profissionais devem visar os interesses da Waya Fortis. Há conflito quando motivos particulares podem interferir nas suas ações e prejudicar a empresa.</p><p>Na dúvida, fale com seu gestor ou com os executivos.</p></div><div><h3>Parentesco e relacionamento afetivo</h3><p>A contratação de parentes e de pessoas com vínculo afetivo é permitida, desde que não haja subordinação direta ou indireta.</p><p>Se você tem relacionamento próximo com colega ou candidato, comunique formalmente ao DHO.</p></div></div></section>
+<section class="s"><h2>8. Brindes e presentes: ao oferecer</h2><p>A prática é comum no mercado, mas exige cuidado.</p><ul><li>Nunca ofereça brindes, presentes ou descontos em nome da empresa visando vantagem ou favorecimento próprio</li><li>Não ofereça benefícios para influenciar cliente ou parceiro a decidir contra os próprios interesses</li><li>O que for oferecido não deve ultrapassar <b>US$ 100,00</b></li></ul></section>
+<section class="s"><h2>8. Brindes e presentes: ao receber</h2><ul><li>Você pode receber brindes, presentes e prêmios de clientes, fornecedores e parceiros, mas informe sempre ao DHO pelo e-mail <a href="mailto:contato@wayafortis.com.br">contato@wayafortis.com.br</a></li><li>Acima de <b>US$ 100,00</b>, o DHO avalia o risco de suborno ou corrupção e pode pedir a devolução</li><li>Convites para eventos, treinamentos ou congressos exigem aprovação prévia do gestor direto</li><li>Recuse se der a entender que você pode ser ou está sendo influenciado</li><li>Não aceite brindes ou presentes durante processos de concorrência</li></ul></section>
+<section class="s"><h2>9. Preconceito, discriminação e assédio</h2><p>Recrutamento, promoção e avaliação são transparentes e proíbem discriminação por gênero, raça, condição física, religião, orientação sexual, entre outros.</p><p>Não admitimos preconceito ou segregação. Valorizamos a diversidade de pensamento e relações baseadas em igualdade, justiça, respeito e dignidade.</p><h3>Assédio moral</h3><p>É a violência que expõe a pessoa a situações humilhantes e constrangedoras, de forma repetitiva e prolongada, no trabalho. Pode ocorrer por palavras, atos, gestos ou escritos e afeta a integridade, a carreira, a saúde e as relações de quem sofre.</p></section>
+<section class="s"><h2>9. Atitudes que caracterizam assédio moral</h2><div class="duas"><div><ul><li>Impedir a pessoa de se manifestar, ironizar ou contestar tudo sem justificativa</li><li>Retirar equipamentos ou acessos essenciais</li><li>Sobrecarregar ou impor metas impossíveis</li><li>Retirar o trabalho habitual, provocando sensação de inutilidade</li><li>Não instruir, esconder informações ou prejudicar o trabalho</li><li>Vigiar em excesso, como controlar idas ao banheiro</li></ul></div><div><ul><li>Impor condições diferentes das dos colegas</li><li>Ignorar, excluir ou evitar a comunicação direta</li><li>Gritar, xingar, humilhar ou dar apelidos constrangedores</li><li>Impor brincadeiras ofensivas ou vexatórias</li><li>Acusar de erros inexistentes, ameaçar ou forçar a demissão</li><li>Instigar colegas a controlar uns aos outros</li></ul></div></div></section>
+<section class="s"><h2>9. O que não é assédio moral</h2><ul><li><b>Exigências profissionais:</b> cobrar eficiência e metas, criticar e avaliar o trabalho</li><li><b>Aumento de volume:</b> horas extras nos limites da lei, salvo se usadas para punir ou desqualificar alguém</li><li><b>Controles tecnológicos:</b> como ponto eletrônico para gerir frequência</li><li><b>Más condições de trabalho:</b> salvo se a pessoa for colocada em condição inferior para desmerecê-la</li></ul></section>
+<section class="s"><h2>9. Assédio sexual e importunação</h2><p>Assédio sexual é a conduta de natureza sexual, por gestos, palavras ou outros meios, proposta contra a vontade, que constrange e viola a liberdade sexual.</p><blockquote>“Constranger alguém com o intuito de obter vantagem ou favorecimento sexual, prevalecendo-se o agente da sua condição de superior hierárquico ou ascendência inerentes ao exercício de emprego, cargo ou função.” (art. 216-A do Código Penal)</blockquote><p>Importunação sexual é praticar ato libidinoso sem o consentimento da vítima, como apalpar um colega. Ambos são crimes.</p></section>
+<section class="s"><h2>9. O que fazer em caso de assédio</h2><div class="duas"><div><h3>Se você sofre</h3><ul><li>Reúna provas, como e-mails e mensagens</li><li>Anote data, hora, local e testemunhas</li><li>Busque apoio de colegas que presenciaram ou passaram pelo mesmo</li><li>Comunique ao setor responsável, ao superior do assediador ou ao Compliance</li></ul></div><div><h3>Se você presencia</h3><ul><li>Ofereça apoio à vítima</li><li>Disponibilize-se como testemunha</li></ul><p>Todo caso deve ser reportado ao Compliance (<a href="mailto:contato@wayafortis.com.br">contato@wayafortis.com.br</a>) e será apurado com rigor e sigilo.</p></div></div></section>
+<section class="s"><h2>10. Fraude, corrupção e suborno</h2><ul><li><b>Fraude:</b> ato enganoso para obter ganhos, prejudicar alguém ou descumprir um dever, como falsificar documentos</li><li><b>Corrupção:</b> oferecer vantagem, monetária ou não, para receber favorecimento</li><li><b>Suborno:</b> pagamento ou vantagem indevida para acelerar um processo ou influenciar uma decisão</li></ul><p>São transgressões inadmissíveis, qualquer que seja a posição de quem as pratique.</p></section>
+<section class="s"><h2>10. É terminantemente proibido</h2><ul><li>Oferecer ou receber benefícios para conquistar vantagem indevida</li><li>Manipular, acobertar ou falsificar dados e declarações</li><li>Encobrir ou relevar condutas ilegais de colaboradores, fornecedores ou parceiros</li><li>Usar informação privilegiada, mesmo “dicas” informais, em qualquer negócio</li></ul><p>Estas normas valem em qualquer atividade relacionada à Waya Fortis.</p></section>
+<section class="s"><h2>11 e 12. Lavagem de dinheiro e ativos</h2><div class="duas"><div><h3>Prevenção à lavagem de dinheiro</h3><p>É ocultar a origem de ganhos ilícitos para que pareçam lícitos. É crime, com pena de 3 a 10 anos de reclusão e multa. Não é admitida, e qualquer suspeita será levada aos órgãos competentes.</p></div><div><h3>Proteção dos ativos corporativos</h3><p>Equipamentos, sistemas, e-mail, informações e dados são da empresa e de uso profissional. Proteja-os contra perda, furto, roubo ou uso indevido.</p><p>A empresa pode monitorar e auditar o uso desses recursos sem autorização prévia do usuário.</p></div></div></section>
+<section class="s"><h2>13. Confidencialidade e uso da informação</h2><ul><li>Informação não pública é interna: não a divulgue nem use para vantagem pessoal ou exposição de terceiros</li><li>Proteja o que possa ser útil a concorrentes ou prejudicar a empresa ou clientes</li><li>Cuide dos dados sob sua responsabilidade</li><li>Não comente assuntos estratégicos ou confidenciais em ambientes públicos</li><li>Acesse sistemas só em ambiente seguro e nunca compartilhe usuário e senha</li><li>Transmita por canais oficiais, use apenas para a função e armazene em repositórios oficiais</li></ul></section>
+<section class="s"><h2>14. Propriedade intelectual</h2><p>Pertencem à Waya Fortis e devem ser protegidos:</p><div class="duas"><div><ul><li>Inovações internas</li><li>Segredos comerciais e de negócios</li><li>Direitos autorais e pesquisas</li><li>Estratégias e planos de produtos</li><li>Registros, processos e normas</li></ul></div><div><ul><li>Bancos de dados de clientes e fornecedores</li><li>Dados de colaboradores, inclusive salários e saúde</li><li>Informações financeiras e de preços não públicas</li></ul></div></div><p>O uso não autorizado pode levar a sanções disciplinares e ações judiciais. Exigimos o mesmo respeito à propriedade intelectual de outras empresas.</p></section>
+<section class="s"><h2>15. Comunicações oficiais</h2><p>Só os sócios, ou quem eles indicarem, falam em nome da empresa. Pedidos de imprensa, autoridades ou terceiros devem ser encaminhados imediatamente a eles.</p><p>Com autorização formal:</p><ul><li>Nunca divulgue informações sigilosas</li><li>Nunca cite nem fale em nome de clientes</li><li>Apresente apenas informações verdadeiras, precisas e claras</li><li>Evite exageros, suposições ou comentários ofensivos</li></ul></section>
+<section class="s"><h2>15. Mídias sociais</h2><p>Mesmo fora do trabalho, seu nome continua ligado à empresa. Não publique conteúdo que:</p><div class="duas"><div><ul><li>possa ser lido como opinião ou posição da empresa</li><li>cause prejuízo financeiro ou de imagem</li><li>deprecie a empresa, colegas, parceiros ou concorrentes</li></ul></div><div><ul><li>demonstre preconceito ou contrarie nossos valores</li><li>traga informações estratégicas ou sigilosas</li><li>incentive atividades ilegais</li><li>infrinja licenças, direitos autorais, marcas ou patentes</li></ul></div></div></section>
+<section class="s"><h2>16. Canais de denúncia</h2><p>Para denunciar violações ou tirar dúvidas sobre uma conduta:</p><ul><li>E-mail: <a href="mailto:contato@wayafortis.com.br">contato@wayafortis.com.br</a></li><li>Pessoalmente ao DHO, ao seu gestor ou a um dos executivos</li></ul><p>As mensagens são tratadas com confidencialidade, e quem denuncia não sofre represália. O Comitê de Compliance se reúne sempre que necessário para avaliar as denúncias.</p></section>
+<section class="s"><h2>Declaração de ciência e aderência</h2><p>Cada colaborador declara que:</p><ol><li>Recebeu, leu e compreendeu este Código em sua totalidade.</li><li>Compromete-se a observar e acatar suas normas e princípios.</li><li>Não está nem esteve envolvido em situações contrárias a eles.</li><li>Está ciente das sanções em caso de descumprimento.</li><li>Reportará imediatamente qualquer desvio de conduta de que tiver conhecimento.</li></ol></section>
+</div>
+<div class="prog"><i></i></div>
+<div class="barra">
+<button type="button" data-p="-1">← Anterior</button>
+<span aria-live="polite"></span>
+<button type="button" data-tela>Tela cheia</button>
+<button type="button" data-p="1">Próximo →</button>
+</div>
+</div>
+</div>
+<script>
+(function () {
+  var raiz = document.querySelector('.wfsl'), caixa = raiz.querySelector('.slides'), s = caixa.querySelectorAll('.s'), n = 0;
+  var voltar = raiz.querySelector('[data-p="-1"]'), avancar = raiz.querySelector('[data-p="1"]');
+  caixa.classList.add('js');
+  function ir(i) {
+    n = Math.max(0, Math.min(s.length - 1, i));
+    s.forEach(function (e, k) { e.classList.toggle('on', k === n); });
+    s[n].scrollTop = 0;
+    raiz.querySelector('.barra span').textContent = (n + 1) + ' / ' + s.length;
+    raiz.querySelector('.prog i').style.width = ((n + 1) / s.length * 100) + '%';
+    voltar.disabled = n === 0; avancar.disabled = n === s.length - 1;
+  }
+  voltar.addEventListener('click', function () { ir(n - 1); });
+  avancar.addEventListener('click', function () { ir(n + 1); });
+  raiz.querySelectorAll('[data-ir]').forEach(function (b) { b.addEventListener('click', function () { ir(+b.dataset.ir); }); });
+  raiz.querySelector('[data-tela]').addEventListener('click', function () {
+    if (document.fullscreenElement) document.exitFullscreen(); else raiz.querySelector('.palco').requestFullscreen();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight' || e.key === 'PageDown') ir(n + 1);
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') ir(n - 1);
+  });
+  var x = null;
+  caixa.addEventListener('touchstart', function (e) { x = e.touches[0].clientX; }, { passive: true });
+  caixa.addEventListener('touchend', function (e) {
+    var d = e.changedTouches[0].clientX - x;
+    if (Math.abs(d) > 60) ir(n + (d < 0 ? 1 : -1));
+  }, { passive: true });
+  ir(0);
+})();
+</script>
+</main>
 
         
 <footer >    
