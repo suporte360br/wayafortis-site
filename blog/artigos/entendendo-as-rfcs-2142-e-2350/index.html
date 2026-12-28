@@ -2,11 +2,14 @@
 
 <html lang="pt-br">
     <head>
-        
-        <meta property="og:type" content="website" />              
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<meta property="og:type" content="website" />              
         <meta property='og:locale' content='pt_BR'/>
         <meta property='og:site_name' content='Waya Fortis'/>
-        <meta property="og:url" content="/blog/artigos/entendendo-as-rfcs-2142-e-2350/" />
+        <meta property="og:url" content="https://wayafortis.com.br/blog/artigos/entendendo-as-rfcs-2142-e-2350/" />
         <meta name="robots" content="index, follow">
 
         
@@ -14,14 +17,12 @@
   <meta property="og:image" content="https://wayafortis.com.br/static/img/blog/entendendo-as-rfcs-2142-e-2350.png" />
   <meta property="article:published_time" content="2024-08-07T16:57:12.389Z">
   <meta property="article:author" content="Waya Fortis">
-  <meta name="description" content="A Internet é uma infraestrutura global complexa que requer padrões e práticas consistentes para funcionar de maneira eficiente e segura. Dois desses padrões, fundamentais para a comunicação organizacional e a gestão de incidentes de segurança, são as RFCs 2142 e 2350. Vamos explorar o que cada uma delas aborda e sua importância.
-">
+  <meta name="description" content="A Internet é uma infraestrutura global complexa que requer padrões e práticas consistentes para funcionar de maneira eficiente e segura. Dois desses padrões…">
   <meta property="og:description" content="A Internet é uma infraestrutura global complexa que requer padrões e práticas consistentes para funcionar de maneira eficiente e segura. Dois desses padrões, fundamentais para a comunicação organizacional e a gestão de incidentes de segurança, são as RFCs 2142 e 2350. Vamos explorar o que cada uma delas aborda e sua importância.
 ">    
 
 
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">             
+<meta http-equiv="X-UA-Compatible" content="IE=edge">             
         <link rel="icon" href="/favicon.ico" sizes="any" /><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <title>Entendendo as RFCs 2142 e 2350</title>        
         <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -34,23 +35,21 @@
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="628">
         
-        <meta name="keywords" content="Waya Fortis, Waya Fortis, Waya Fortis, Cyber, Cybersecurity, Cybersegurança, Information Security, Segurança da informação, Security Consulting Consultoria, Cyber Defense, Defesa Cibernética, Cloud Security, Segurança em Cloud, Security Operations Center, SOC, Continuidade de negócios, Privacidade, Prevenção, Data Protection, Threat Intel, Threat Intelligence, threat hunting, Endpoint Security, , Service Desk,, IT Security, Segurança em Tecnologia, Tecnologia, TI, Gestão de Vulnerabilidades, Penetration Test, Pentest, Teste de Intrusão, Teste de Penetração, Security Compliance, Risk Management, Gestão de Risco, CSIRT, Gestão de Incidentes de Segurança, Security Incident Response, Incident Response, NOC, Phishing Protection, Security Awareness, Programa de conscientização, Pílulas de segurança, Firewall Protection, Identity and Access Management, Gestão de Acessos, Encryption Services, Secure Web Gateway, Zero Trust, ZTNA, Zero Trust Network Access, Audit, Auditoria,  Avaliação de Conformidade, Assessment, Compliance, Managed Security Services, Cybersecurity Solutions, Cyber Risk Assessment, Security Monitoring, Monitoramento de segurança, ICMA, Inteligência Cibernetica e Monitoramento de Ameaças, Keycloak, GLPI, Orange Testing, Simulação de Phishing, Portal de segurança, matérias de segurança, IAM, IDM, ITSM SIEM, Microsoft 365, Cofre de senhas, SSO, E-learning segurança, DLP, Data Loss Prevention, Engenharia social, Malware, Phishing, Vishing, Smishing, golpe, fraude, RFC 2142, RFC 2350, DMARC, DKIM e SPF">   
-        
-        <link nonce="a6ebe572c76e9aff43097615dde455b330bdb9a7ec134006c41d806810cf2213" rel="stylesheet" href="/static/css/raleway.css">
+<link nonce="a6ebe572c76e9aff43097615dde455b330bdb9a7ec134006c41d806810cf2213" rel="stylesheet" href="/static/css/raleway.css">
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
 
-        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/vendor/bootstrap.min.css" as="style" >
-        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/vendor/bootstrap.min.css"></noscript>
+        <link rel="stylesheet" href="/static/css/vendor/bootstrap.min.css" as="style" >
+        <noscript><link rel="stylesheet" href="/static/css/vendor/bootstrap.min.css"></noscript>
 
-        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/cookieconsent.css">
-        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/cookieconsent.css"></noscript>
+        <link rel="stylesheet" href="/static/css/cookieconsent.css">
+        <noscript><link rel="stylesheet" href="/static/css/cookieconsent.css"></noscript>
 
-        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/portal.css?v=20261228g">
-        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/portal.css?v=20261228g"></noscript>                
+        <link rel="stylesheet" href="/static/css/portal.css?v=20261228g">
+        <noscript><link rel="stylesheet" href="/static/css/portal.css?v=20261228g"></noscript>                
         
         
-  <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/post-modern.css">
+  <link rel="stylesheet" href="/static/css/post-modern.css">
 
         <link rel="stylesheet" href="/static/css/bootstrap-icons.css">
 
@@ -60,6 +59,8 @@
     <style id="wf-sem-servidor">#search-bar,#search-backdrop,#lawSearchForm,#verbeteSearchForm,#userMenu,[aria-label="Abrir busca"]{display:none!important}</style>
 <link rel="stylesheet" href="/static/css/wf.css?v=4">
 <link rel="canonical" href="https://wayafortis.com.br/blog/artigos/entendendo-as-rfcs-2142-e-2350/">
+<script type="application/ld+json" data-wf>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://wayafortis.com.br/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://wayafortis.com.br/blog/artigos/"},{"@type":"ListItem","position":3,"name":"Entendendo as RFCs 2142 e 2350","item":"https://wayafortis.com.br/blog/artigos/entendendo-as-rfcs-2142-e-2350/"}]}</script>
+<script type="application/ld+json" data-wf>{"@context":"https://schema.org","@type":"BlogPosting","headline":"Entendendo as RFCs 2142 e 2350","description":"A Internet é uma infraestrutura global complexa que requer padrões e práticas consistentes para funcionar de maneira eficiente e segura. Dois desses padrões…","image":"https://wayafortis.com.br/static/img/blog/entendendo-as-rfcs-2142-e-2350.png","datePublished":"2024-08-07T16:57:12.389Z","mainEntityOfPage":"https://wayafortis.com.br/blog/artigos/entendendo-as-rfcs-2142-e-2350/","author":{"@type":"Organization","name":"Waya Fortis","url":"https://wayafortis.com.br/","logo":"https://wayafortis.com.br/apple-touch-icon.png"},"publisher":{"@type":"Organization","name":"Waya Fortis","url":"https://wayafortis.com.br/","logo":"https://wayafortis.com.br/apple-touch-icon.png"}}</script>
 </head>
     <body>
 
@@ -323,73 +324,12 @@
 </footer>
  
 
-        <script nonce="NGINX_CSP_NONCE"  type="text/javascript" src="/uploads/bootstrap_bundle_min_de09a4b879.js"></script>
-        <script nonce="NGINX_CSP_NONCE"  type="text/javascript" src="/static/js/portal.js"></script>
-        <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/cookieconsent-config.js"></script>
-        <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/header.js"></script>
+        <script  type="text/javascript" src="/uploads/bootstrap_bundle_min_de09a4b879.js"></script>
+        <script  type="text/javascript" src="/static/js/portal.js"></script>
+        <script type="module" src="/static/js/cookieconsent-config.js"></script>
+        <script type="module" src="/static/js/header.js"></script>
         
-  <script nonce="NGINX_CSP_NONCE" src="/static/js/axios.min.js"></script>        
-  <script nonce="NGINX_CSP_NONCE" src="/static/js/post_detail.js"></script>
-  <script nonce="NGINX_CSP_NONCE" type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "Entendendo as RFCs 2142 e 2350",
-    "image": ["/uploads/RFC_e53da939d5.png"],
-    "datePublished": "2024-08-07T15:04:34.329Z",
-    "dateModified": "2024-09-04T13:30:09.316Z",
-    "author": { "@type": "Organization", "name": "Waya Fortis", "url": "/" },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Waya Fortis",
-      "logo": { "@type": "ImageObject", "url": "/static/img/wayafortis-icon.svg" }
-    },
-    "description": "A Internet é uma infraestrutura global complexa que requer padrões e práticas consistentes para funcionar de maneira eficiente e segura. Dois desses padrões, fundamentais para a comunicação organizacional e a gestão de incidentes de segurança, são as RFCs 2142 e 2350. Vamos explorar o que cada uma delas aborda e sua importância.
-",
-    "articleBody": "**RFC 2142: Padrões para Nomes de Caixa Postal**
-
-Publicada em maio de 1997, especifica padrões para os nomes de caixas postais, ou endereços de e-mail, que as organizações devem usar para garantir uma comunicação eficiente e clara. Este padrão foi criado para padronizar os endereços de e-mail de contato para diferentes funções dentro de uma organização, facilitando a comunicação entre entidades e ajudando a resolver problemas de maneira mais rápida e organizada.
-
-- **info@**: Usado para consultas gerais de informações.
-- **abuse@**: Endereço para denúncias de abuso de rede, como spam ou comportamento malicioso.
-- **noc@**: Network Operations Center, para questões relacionadas à operação da rede.
-- **security@**: Endereço para comunicações de segurança, como notificações de vulnerabilidades.
-- **postmaster@**: Usado para questões relacionadas ao serviço de e-mail.
-- **hostmaster@**: Responsável por questões de nomes de domínio e DNS.
-- **webmaster@**: Contato para questões relacionadas a websites.
-
-Esses endereços padrões ajudam a garantir que as mensagens sejam direcionadas aos departamentos corretos dentro de uma organização, melhorando a eficiência na resolução de problemas e na comunicação.
-
-
-**RFC 2350: Especificações para a Divulgação de Informações sobre Equipes de Resposta a Incidentes de Segurança**
-
-Publicada em junho de 1998, define como as equipes de resposta a incidentes de segurança (CSIRTs - Computer Security Incident Response Teams) devem divulgar informações sobre suas capacidades, serviços e pontos de contato. Este padrão visa aumentar a transparência e a eficiência na comunicação e coordenação durante incidentes de segurança
-
-Recomenda ainda que as equipes de resposta a incidentes publiquem um documento contendo as seguintes informações:
-
-1.	**Informações de Contato**: Detalhes sobre como entrar em contato com a equipe, incluindo números de telefone, endereços de e-mail e horários de operação.
-2.	**Descrição da Equipe**: Informações sobre a missão, âmbito de atuação e responsabilidades da equipe.
-3.	**Serviços Oferecidos**: Descrição dos serviços que a equipe oferece, como análise de incidentes, assessoria em segurança e suporte na recuperação de incidentes.
-4.	**Políticas e Procedimentos**: Informações sobre as políticas de manejo de incidentes, confidencialidade e divulgação de informações.
-5.	**Publicações e Reportes**: Detalhes sobre relatórios periódicos e outras publicações que a equipe disponibiliza.
-
-Ao fornecer essas informações de forma clara e acessível, os CSIRTs ajudam a construir confiança com as partes interessadas e garantem uma resposta mais rápida e coordenada a incidentes de segurança.
-
-**Importância das RFCs 2142 e 2350**
-
-A adoção dos padrões estabelecidos nas RFCs 2142 e 2350 é crucial para a eficiência operacional e a segurança na Internet. A RFC 2142 garante que as comunicações sejam encaminhadas corretamente dentro das organizações, enquanto a RFC 2350 promove a transparência e a colaboração eficaz na gestão de incidentes de segurança. Juntos, eles contribuem para uma Internet mais organizada e segura, facilitando a resolução de problemas e a mitigação de riscos.
-
-Para organizações que desejam melhorar suas práticas de comunicação e gestão de segurança, a implementação das diretrizes dessas RFCs é um passo essencial. Esses padrões não só ajudam na conformidade com as melhores práticas internacionais, mas também fortalecem a postura de segurança e a confiança dos usuários e parceiros.
-
-**Conclusão**
-
-RFC 2142 e RFC 2350 são pilares fundamentais para a organização e a segurança na Internet. Enquanto o primeiro padroniza endereços de e-mail para facilitar a comunicação, o segundo garante que as equipes de resposta a incidentes sejam transparentes e eficientes em sua atuação. Adotar esses padrões é essencial para qualquer organização que deseja manter uma comunicação clara e uma postura de segurança robusta na era digital.
-",
-    "url": "/blog/artigos/entendendo\u002Das\u002Drfcs\u002D2142\u002De\u002D2350/",
-    "inLanguage": "pt-BR"
-  }
-  </script>
-
-
-    </body>
+  <script src="/static/js/axios.min.js"></script>        
+  <script src="/static/js/post_detail.js"></script>
+</body>
 </html>

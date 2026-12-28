@@ -2,11 +2,14 @@
 
 <html lang="pt-br">
     <head>
-        
-        <meta property="og:type" content="website" />              
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<meta property="og:type" content="website" />              
         <meta property='og:locale' content='pt_BR'/>
         <meta property='og:site_name' content='Waya Fortis'/>
-        <meta property="og:url" content="/blog/artigos/csirt-computer-security-incidente-response-team/" />
+        <meta property="og:url" content="https://wayafortis.com.br/blog/artigos/csirt-computer-security-incidente-response-team/" />
         <meta name="robots" content="index, follow">
 
         
@@ -14,12 +17,11 @@
   <meta property="og:image" content="https://wayafortis.com.br/static/img/blog/csirt-computer-security-incidente-response-team.png" />
   <meta property="article:published_time" content="2024-08-09T13:10:05.897Z">
   <meta property="article:author" content="Waya Fortis">
-  <meta name="description" content="Em um cenário digital cada vez mais ameaçado por ataques cibernéticos e violações de dados, a proteção das informações e a resposta rápida a incidentes de segurança são fundamentais para qualquer organização. Nesse contexto, o CSIRT (Computer Security Incident Response Team) emerge como uma equipe crucial para a manutenção da integridade e segurança dos sistemas de informação">
+  <meta name="description" content="Em um cenário digital cada vez mais ameaçado por ataques cibernéticos e violações de dados, a proteção das informações e a resposta rápida a incidentes de…">
   <meta property="og:description" content="Em um cenário digital cada vez mais ameaçado por ataques cibernéticos e violações de dados, a proteção das informações e a resposta rápida a incidentes de segurança são fundamentais para qualquer organização. Nesse contexto, o CSIRT (Computer Security Incident Response Team) emerge como uma equipe crucial para a manutenção da integridade e segurança dos sistemas de informação">    
 
 
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">             
+<meta http-equiv="X-UA-Compatible" content="IE=edge">             
         <link rel="icon" href="/favicon.ico" sizes="any" /><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <title>CSIRT: Computer Security Incidente Response Team</title>        
         <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,23 +34,21 @@
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="628">
         
-        <meta name="keywords" content="Waya Fortis, Waya Fortis, Waya Fortis, Cyber, Cybersecurity, Cybersegurança, Information Security, Segurança da informação, Security Consulting Consultoria, Cyber Defense, Defesa Cibernética, Cloud Security, Segurança em Cloud, Security Operations Center, SOC, Continuidade de negócios, Privacidade, Prevenção, Data Protection, Threat Intel, Threat Intelligence, threat hunting, Endpoint Security, , Service Desk,, IT Security, Segurança em Tecnologia, Tecnologia, TI, Gestão de Vulnerabilidades, Penetration Test, Pentest, Teste de Intrusão, Teste de Penetração, Security Compliance, Risk Management, Gestão de Risco, CSIRT, Gestão de Incidentes de Segurança, Security Incident Response, Incident Response, NOC, Phishing Protection, Security Awareness, Programa de conscientização, Pílulas de segurança, Firewall Protection, Identity and Access Management, Gestão de Acessos, Encryption Services, Secure Web Gateway, Zero Trust, ZTNA, Zero Trust Network Access, Audit, Auditoria,  Avaliação de Conformidade, Assessment, Compliance, Managed Security Services, Cybersecurity Solutions, Cyber Risk Assessment, Security Monitoring, Monitoramento de segurança, ICMA, Inteligência Cibernetica e Monitoramento de Ameaças, Keycloak, GLPI, Orange Testing, Simulação de Phishing, Portal de segurança, matérias de segurança, IAM, IDM, ITSM SIEM, Microsoft 365, Cofre de senhas, SSO, E-learning segurança, DLP, Data Loss Prevention, Engenharia social, Malware, Phishing, Vishing, Smishing, golpe, fraude, RFC 2142, RFC 2350, DMARC, DKIM e SPF">   
-        
-        <link nonce="a6ebe572c76e9aff43097615dde455b330bdb9a7ec134006c41d806810cf2213" rel="stylesheet" href="/static/css/raleway.css">
+<link nonce="a6ebe572c76e9aff43097615dde455b330bdb9a7ec134006c41d806810cf2213" rel="stylesheet" href="/static/css/raleway.css">
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
 
-        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/vendor/bootstrap.min.css" as="style" >
-        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/vendor/bootstrap.min.css"></noscript>
+        <link rel="stylesheet" href="/static/css/vendor/bootstrap.min.css" as="style" >
+        <noscript><link rel="stylesheet" href="/static/css/vendor/bootstrap.min.css"></noscript>
 
-        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/cookieconsent.css">
-        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/cookieconsent.css"></noscript>
+        <link rel="stylesheet" href="/static/css/cookieconsent.css">
+        <noscript><link rel="stylesheet" href="/static/css/cookieconsent.css"></noscript>
 
-        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/portal.css?v=20261228g">
-        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/portal.css?v=20261228g"></noscript>                
+        <link rel="stylesheet" href="/static/css/portal.css?v=20261228g">
+        <noscript><link rel="stylesheet" href="/static/css/portal.css?v=20261228g"></noscript>                
         
         
-  <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/post-modern.css">
+  <link rel="stylesheet" href="/static/css/post-modern.css">
 
         <link rel="stylesheet" href="/static/css/bootstrap-icons.css">
 
@@ -58,6 +58,8 @@
     <style id="wf-sem-servidor">#search-bar,#search-backdrop,#lawSearchForm,#verbeteSearchForm,#userMenu,[aria-label="Abrir busca"]{display:none!important}</style>
 <link rel="stylesheet" href="/static/css/wf.css?v=4">
 <link rel="canonical" href="https://wayafortis.com.br/blog/artigos/csirt-computer-security-incidente-response-team/">
+<script type="application/ld+json" data-wf>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://wayafortis.com.br/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://wayafortis.com.br/blog/artigos/"},{"@type":"ListItem","position":3,"name":"CSIRT: Computer Security Incidente Response Team","item":"https://wayafortis.com.br/blog/artigos/csirt-computer-security-incidente-response-team/"}]}</script>
+<script type="application/ld+json" data-wf>{"@context":"https://schema.org","@type":"BlogPosting","headline":"CSIRT: Computer Security Incidente Response Team","description":"Em um cenário digital cada vez mais ameaçado por ataques cibernéticos e violações de dados, a proteção das informações e a resposta rápida a incidentes de…","image":"https://wayafortis.com.br/static/img/blog/csirt-computer-security-incidente-response-team.png","datePublished":"2024-08-09T13:10:05.897Z","mainEntityOfPage":"https://wayafortis.com.br/blog/artigos/csirt-computer-security-incidente-response-team/","author":{"@type":"Organization","name":"Waya Fortis","url":"https://wayafortis.com.br/","logo":"https://wayafortis.com.br/apple-touch-icon.png"},"publisher":{"@type":"Organization","name":"Waya Fortis","url":"https://wayafortis.com.br/","logo":"https://wayafortis.com.br/apple-touch-icon.png"}}</script>
 </head>
     <body>
 
@@ -316,62 +318,12 @@ Essas equipes são compostas por profissionais qualificados que utilizam uma com
 </footer>
  
 
-        <script nonce="NGINX_CSP_NONCE"  type="text/javascript" src="/uploads/bootstrap_bundle_min_de09a4b879.js"></script>
-        <script nonce="NGINX_CSP_NONCE"  type="text/javascript" src="/static/js/portal.js"></script>
-        <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/cookieconsent-config.js"></script>
-        <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/header.js"></script>
+        <script  type="text/javascript" src="/uploads/bootstrap_bundle_min_de09a4b879.js"></script>
+        <script  type="text/javascript" src="/static/js/portal.js"></script>
+        <script type="module" src="/static/js/cookieconsent-config.js"></script>
+        <script type="module" src="/static/js/header.js"></script>
         
-  <script nonce="NGINX_CSP_NONCE" src="/static/js/axios.min.js"></script>        
-  <script nonce="NGINX_CSP_NONCE" src="/static/js/post_detail.js"></script>
-  <script nonce="NGINX_CSP_NONCE" type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "CSIRT: Computer Security Incidente Response Team",
-    "image": ["/uploads/CSIRT_30152a1d87.png"],
-    "datePublished": "2024-08-09T12:45:15.979Z",
-    "dateModified": "2025-04-04T20:51:37.192Z",
-    "author": { "@type": "Organization", "name": "Waya Fortis", "url": "/" },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Waya Fortis",
-      "logo": { "@type": "ImageObject", "url": "/static/img/wayafortis-icon.svg" }
-    },
-    "description": "Em um cenário digital cada vez mais ameaçado por ataques cibernéticos e violações de dados, a proteção das informações e a resposta rápida a incidentes de segurança são fundamentais para qualquer organização. Nesse contexto, o CSIRT (Computer Security Incident Response Team) emerge como uma equipe crucial para a manutenção da integridade e segurança dos sistemas de informação",
-    "articleBody": "**O que é o CSIRT?**
-
-O CSIRT, ou Equipe de Resposta a Incidentes de Segurança Computacional, é um grupo especializado que tem como principal objetivo identificar, analisar e responder a incidentes de segurança cibernética. 
-Essas equipes são compostas por profissionais qualificados que utilizam uma combinação de conhecimentos técnicos e estratégicos para proteger a infraestrutura de TI de uma organização.
-
-**Principais Responsabilidades do CSIRT:**
-
-1. **Detecção de Incidentes**: Monitoramento constante das redes e sistemas para identificar atividades suspeitas ou anômalas que possam indicar um incidente de segurança.
-2. **Análise de Incidentes**: Investigação detalhada de incidentes para determinar a origem, impacto e método de ataque utilizado.
-3. **Resposta a Incidentes**: Ação rápida para conter e mitigar os efeitos de um incidente, minimizando danos e restaurando a normalidade das operações.
-4. **Recuperação**: Coordenação dos esforços para restaurar sistemas e dados afetados, garantindo que a organização retorne à sua operação normal com segurança.
-5. **Prevenção**: Implementação de medidas proativas para evitar futuros incidentes, incluindo a atualização de políticas de segurança, treinamentos e melhorias na infraestrutura.
-6. **Comunicação**: Manter todas as partes interessadas informadas durante um incidente e fornecer relatórios detalhados após a resolução.
-
-**Importância do CSIRT para as Organizações**
-
-Com o aumento da complexidade e sofisticação dos ataques cibernéticos, a existência de um CSIRT se torna essencial para qualquer organização que deseja proteger seus ativos digitais e a confiança de seus clientes. Entre os principais benefícios de ter um CSIRT, destacam-se:
-
-- **Resposta Rápida e Eficaz**: A capacidade de reagir rapidamente a incidentes minimiza o impacto e os danos potenciais.
-- **Redução de Custos**: A prevenção e rápida resolução de incidentes podem evitar perdas financeiras significativas associadas a violações de dados.
-- **Cumprimento de Regulamentações**: A atuação do CSIRT ajuda a garantir que a organização esteja em conformidade com leis e regulamentos de segurança da informação.
-- **Proteção da Reputação**: Manter a confiança dos clientes e parceiros ao demonstrar um compromisso sério com a segurança cibernética.
-
-**Conclusão**
-
-Em um ambiente digital onde ameaças cibernéticas são uma realidade constante, o papel do CSIRT se destaca como essencial para a proteção e resiliência das organizações. Com uma equipe dedicada a monitorar, responder e prevenir incidentes de segurança, as empresas podem operar com maior confiança, sabendo que estão preparadas para enfrentar os desafios da segurança cibernética.
-
-A implementação de um CSIRT é um passo estratégico que demonstra o compromisso de uma organização com a proteção de seus ativos e a segurança de seus dados. É um investimento que, certamente, trará retornos significativos em termos de segurança, conformidade e confiança.
-",
-    "url": "/blog/artigos/csirt\u002Dcomputer\u002Dsecurity\u002Dincidente\u002Dresponse\u002Dteam/",
-    "inLanguage": "pt-BR"
-  }
-  </script>
-
-
-    </body>
+  <script src="/static/js/axios.min.js"></script>        
+  <script src="/static/js/post_detail.js"></script>
+</body>
 </html>

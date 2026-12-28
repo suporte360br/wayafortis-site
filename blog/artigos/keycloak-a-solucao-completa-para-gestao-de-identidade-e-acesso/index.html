@@ -2,11 +2,14 @@
 
 <html lang="pt-br">
     <head>
-        
-        <meta property="og:type" content="website" />              
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<meta property="og:type" content="website" />              
         <meta property='og:locale' content='pt_BR'/>
         <meta property='og:site_name' content='Waya Fortis'/>
-        <meta property="og:url" content="/blog/artigos/keycloak-a-solucao-completa-para-gestao-de-identidade-e-acesso/" />
+        <meta property="og:url" content="https://wayafortis.com.br/blog/artigos/keycloak-a-solucao-completa-para-gestao-de-identidade-e-acesso/" />
         <meta name="robots" content="index, follow">
 
         
@@ -14,12 +17,11 @@
   <meta property="og:image" content="https://wayafortis.com.br/static/img/blog/keycloak-a-solucao-completa-para-gestao-de-identidade-e-acesso.png" />
   <meta property="article:published_time" content="2024-08-09T13:11:02.468Z">
   <meta property="article:author" content="Waya Fortis">
-  <meta name="description" content="No cenário atual, em que as empresas operam com múltiplos sistemas, usuários remotos, aplicações em nuvem e um volume crescente de ameaças cibernéticas, controlar acessos tornou-se um dos principais desafios de segurança e governança corporativa. ">
+  <meta name="description" content="No cenário atual, em que as empresas operam com múltiplos sistemas, usuários remotos, aplicações em nuvem e um volume crescente de ameaças cibernéticas…">
   <meta property="og:description" content="No cenário atual, em que as empresas operam com múltiplos sistemas, usuários remotos, aplicações em nuvem e um volume crescente de ameaças cibernéticas, controlar acessos tornou-se um dos principais desafios de segurança e governança corporativa. ">    
 
 
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">             
+<meta http-equiv="X-UA-Compatible" content="IE=edge">             
         <link rel="icon" href="/favicon.ico" sizes="any" /><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <title>Keycloak: A Solução Completa para Gestão de Identidade e Acesso</title>        
         <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,23 +34,21 @@
         <meta property="og:image:width" content="1200">
         <meta property="og:image:height" content="628">
         
-        <meta name="keywords" content="Waya Fortis, Waya Fortis, Waya Fortis, Cyber, Cybersecurity, Cybersegurança, Information Security, Segurança da informação, Security Consulting Consultoria, Cyber Defense, Defesa Cibernética, Cloud Security, Segurança em Cloud, Security Operations Center, SOC, Continuidade de negócios, Privacidade, Prevenção, Data Protection, Threat Intel, Threat Intelligence, threat hunting, Endpoint Security, , Service Desk,, IT Security, Segurança em Tecnologia, Tecnologia, TI, Gestão de Vulnerabilidades, Penetration Test, Pentest, Teste de Intrusão, Teste de Penetração, Security Compliance, Risk Management, Gestão de Risco, CSIRT, Gestão de Incidentes de Segurança, Security Incident Response, Incident Response, NOC, Phishing Protection, Security Awareness, Programa de conscientização, Pílulas de segurança, Firewall Protection, Identity and Access Management, Gestão de Acessos, Encryption Services, Secure Web Gateway, Zero Trust, ZTNA, Zero Trust Network Access, Audit, Auditoria,  Avaliação de Conformidade, Assessment, Compliance, Managed Security Services, Cybersecurity Solutions, Cyber Risk Assessment, Security Monitoring, Monitoramento de segurança, ICMA, Inteligência Cibernetica e Monitoramento de Ameaças, Keycloak, GLPI, Orange Testing, Simulação de Phishing, Portal de segurança, matérias de segurança, IAM, IDM, ITSM SIEM, Microsoft 365, Cofre de senhas, SSO, E-learning segurança, DLP, Data Loss Prevention, Engenharia social, Malware, Phishing, Vishing, Smishing, golpe, fraude, RFC 2142, RFC 2350, DMARC, DKIM e SPF">   
-        
-        <link nonce="a6ebe572c76e9aff43097615dde455b330bdb9a7ec134006c41d806810cf2213" rel="stylesheet" href="/static/css/raleway.css">
+<link nonce="a6ebe572c76e9aff43097615dde455b330bdb9a7ec134006c41d806810cf2213" rel="stylesheet" href="/static/css/raleway.css">
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
 
-        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/vendor/bootstrap.min.css" as="style" >
-        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/vendor/bootstrap.min.css"></noscript>
+        <link rel="stylesheet" href="/static/css/vendor/bootstrap.min.css" as="style" >
+        <noscript><link rel="stylesheet" href="/static/css/vendor/bootstrap.min.css"></noscript>
 
-        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/cookieconsent.css">
-        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/cookieconsent.css"></noscript>
+        <link rel="stylesheet" href="/static/css/cookieconsent.css">
+        <noscript><link rel="stylesheet" href="/static/css/cookieconsent.css"></noscript>
 
-        <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/portal.css?v=20261228g">
-        <noscript><link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/portal.css?v=20261228g"></noscript>                
+        <link rel="stylesheet" href="/static/css/portal.css?v=20261228g">
+        <noscript><link rel="stylesheet" href="/static/css/portal.css?v=20261228g"></noscript>                
         
         
-  <link nonce="NGINX_CSP_NONCE" rel="stylesheet" href="/static/css/post-modern.css">
+  <link rel="stylesheet" href="/static/css/post-modern.css">
 
         <link rel="stylesheet" href="/static/css/bootstrap-icons.css">
 
@@ -58,6 +58,8 @@
     <style id="wf-sem-servidor">#search-bar,#search-backdrop,#lawSearchForm,#verbeteSearchForm,#userMenu,[aria-label="Abrir busca"]{display:none!important}</style>
 <link rel="stylesheet" href="/static/css/wf.css?v=4">
 <link rel="canonical" href="https://wayafortis.com.br/blog/artigos/keycloak-a-solucao-completa-para-gestao-de-identidade-e-acesso/">
+<script type="application/ld+json" data-wf>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://wayafortis.com.br/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://wayafortis.com.br/blog/artigos/"},{"@type":"ListItem","position":3,"name":"Keycloak: A Solução Completa para Gestão de Identidade e Acesso","item":"https://wayafortis.com.br/blog/artigos/keycloak-a-solucao-completa-para-gestao-de-identidade-e-acesso/"}]}</script>
+<script type="application/ld+json" data-wf>{"@context":"https://schema.org","@type":"BlogPosting","headline":"Keycloak: A Solução Completa para Gestão de Identidade e Acesso","description":"No cenário atual, em que as empresas operam com múltiplos sistemas, usuários remotos, aplicações em nuvem e um volume crescente de ameaças cibernéticas…","image":"https://wayafortis.com.br/static/img/blog/keycloak-a-solucao-completa-para-gestao-de-identidade-e-acesso.png","datePublished":"2024-08-09T13:11:02.468Z","mainEntityOfPage":"https://wayafortis.com.br/blog/artigos/keycloak-a-solucao-completa-para-gestao-de-identidade-e-acesso/","author":{"@type":"Organization","name":"Waya Fortis","url":"https://wayafortis.com.br/","logo":"https://wayafortis.com.br/apple-touch-icon.png"},"publisher":{"@type":"Organization","name":"Waya Fortis","url":"https://wayafortis.com.br/","logo":"https://wayafortis.com.br/apple-touch-icon.png"}}</script>
 </head>
     <body>
 
@@ -368,133 +370,12 @@ Ao adotar o Keycloak como plataforma central de IAM, sua organização: </p>
 </footer>
  
 
-        <script nonce="NGINX_CSP_NONCE"  type="text/javascript" src="/uploads/bootstrap_bundle_min_de09a4b879.js"></script>
-        <script nonce="NGINX_CSP_NONCE"  type="text/javascript" src="/static/js/portal.js"></script>
-        <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/cookieconsent-config.js"></script>
-        <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/header.js"></script>
+        <script  type="text/javascript" src="/uploads/bootstrap_bundle_min_de09a4b879.js"></script>
+        <script  type="text/javascript" src="/static/js/portal.js"></script>
+        <script type="module" src="/static/js/cookieconsent-config.js"></script>
+        <script type="module" src="/static/js/header.js"></script>
         
-  <script nonce="NGINX_CSP_NONCE" src="/static/js/axios.min.js"></script>        
-  <script nonce="NGINX_CSP_NONCE" src="/static/js/post_detail.js"></script>
-  <script nonce="NGINX_CSP_NONCE" type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "Keycloak: A Solução Completa para Gestão de Identidade e Acesso",
-    "image": ["/uploads/keycloak_0587fb5d4b.png"],
-    "datePublished": "2024-08-09T12:14:59.767Z",
-    "dateModified": "2026-06-09T19:53:31.891Z",
-    "author": { "@type": "Organization", "name": "Waya Fortis", "url": "/" },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Waya Fortis",
-      "logo": { "@type": "ImageObject", "url": "/static/img/wayafortis-icon.svg" }
-    },
-    "description": "No cenário atual, em que as empresas operam com múltiplos sistemas, usuários remotos, aplicações em nuvem e um volume crescente de ameaças cibernéticas, controlar acessos tornou-se um dos principais desafios de segurança e governança corporativa. ",
-    "articleBody": "Sem uma solução de IAM (Identity and Access Management), as organizações perdem visibilidade e controle sobre quem acessa seus sistemas e informações, aumentando o risco de: 
-
-- Vazamento de dados e ataques cibernéticos 
-- Acessos indevidos ou desatualizados 
-- Falhas operacionais por permissões excessivas ou mal configuradas 
-- Problemas de governança e compliance 
-- Custos internos elevados com a gestão manual de usuários e permissões 
-
-Alguns sintomas típicos desse cenário são: 
-
-- Usuários com acessos que não condizem mais com suas funções 
-- Senhas fracas e dificuldade em proteger contas críticas 
-- Múltiplos logins e senhas para cada sistema, reduzindo produtividade 
-- Processos manuais e pouco auditáveis para concessão e revogação de acessos 
-- Falta de integração e padronização entre sistemas de autenticação 
-
-Se na sua empresa ainda existem sistemas com acessos descentralizados, cada um com seu próprio cadastro de usuários e senhas, isso é um claro sinal de que a gestão de identidade e acesso precisa ser modernizada. 
-
-&lt;br&gt;
-
-#### **Solução: Keycloak como plataforma central de IAM, SSO e MFA **
-
-Keycloak é uma solução de código aberto para gerenciamento de identidade e acesso, que permite autenticar e autorizar usuários em aplicações web, APIs e serviços corporativos de forma centralizada. Desenvolvido pela Red Hat, o Keycloak simplifica a implementação de Single Sign-On (SSO), permitindo que os usuários se autentiquem uma única vez e acessem múltiplos sistemas sem a necessidade de novos logins. 
-
-
-
-
-**Principais Funcionalidades do Keycloak**:
-
-  1.	**Single Sign-On (SSO)**: Usuários acessam diversas aplicações com um único login, reduzindo fricção e incidentes relacionados a senha. 
-  2.	**Autenticação com múltiplos métodos**: Suporte a senha, OTP (One-Time Password), autenticação via e-mail, redes sociais e integração com provedores de identidade externos, viabilizando autenticação multifator (MFA). 
-  3.	**Autorização e controle de acesso**: Gestão de papéis, permissões e regras de acesso a recursos específicos dentro das aplicações, aplicando o princípio do menor privilégio e melhorando a governança de acessos. 
-  4.	**Administração centralizada**: Console administrativo para gerenciar usuários, grupos, papéis, políticas de autenticação e integrações, tudo em um único ponto de controle. 
-  5.	**Integração Facilitada**: Suporte a protocolos como OAuth2, OpenID Connect e SAML, além de integração com diretórios corporativos (LDAP/Active Directory), o que facilita a adoção em ambientes heterogêneos. 
-
-Ao centralizar autenticação, SSO, múltiplo fator de autenticação e controle de acesso no Keycloak, as empresas reduzem riscos de segurança, simplificam auditorias, aumentam a produtividade dos usuários e elevam a maturidade em Segurança da Informação e Governança de Acessos.
-
-&lt;br&gt;
-#### **Como a Waya Fortis potencializa o uso de Keycloak? **
-
-Implementar Keycloak em ambiente corporativo vai muito além de instalar a ferramenta. É necessário considerar arquitetura, segurança, alta disponibilidade, integração com sistemas legados e operação contínua. 
-
-A Waya Fortis apoia organizações em todo o ciclo de vida da solução de IAM com Keycloak, desde o desenho até a sustentação. 
-
-&lt;br&gt;
-
-####**Nossos serviços com Keycloak **
-
-- **Implantação completa:** Planejamento e implementação do Keycloak alinhados ao contexto da sua infraestrutura (on-premises, cloud ou híbrido), com configuração de realms, clients, papéis, fluxos de autenticação e integrações. 
-- **Integração com Active Directory e LDAP:** Conexão com diretórios corporativos para refletir o ciclo de vida de contas (criação, alteração, desativação) nos acessos às aplicações. 
-- ** Configuração de MFA e SSO**: Desenho de políticas de autenticação, ativação de autenticação multifator e implementação de Single Sign-On entre aplicações, com experiência de login unificada. 
-- **Hardening e segurança**: Ajustes de segurança, revisão de configurações, aplicação de boas práticas, suporte a requisitos de compliance e governança de acessos. 
-- **Migração de soluções legadas**: Substituição de mecanismos antigos de autenticação/autorização pelo Keycloak, com planejamento para minimizar impactos e indisponibilidades. 
-- **Sustentação contínua e suporte**: Monitoramento, atualizações de versão, resolução de incidentes e suporte técnico especializado para manter a plataforma estável, segura e performática ao longo do tempo. 
-
-Ao escolher a Waya Fortis, sua empresa conta com especialistas experientes em projetos de Identity &amp; Access Management (IAM) e em ambientes corporativos complexos, garantindo que o Keycloak seja implementado e operado de forma segura, escalável e aderente às necessidades do negócio. 
-
-&lt;br&gt;
- 
-####**Recomendação  **
-
-Modernizar a gestão de identidade e acesso não é mais opcional: é um pilar essencial de segurança, governança e produtividade. 
-Ao adotar o Keycloak como plataforma central de IAM, sua organização: 
-
-- Centraliza a autenticação e simplifica o acesso dos usuários 
-- Reduz riscos de vazamento de dados e acessos indevidos 
-- Facilita o atendimento a auditorias e requisitos regulatórios 
-- Aumenta a produtividade por meio de SSO e menos senhas para gerenciar 
-- Eleva a maturidade em Segurança da Informação e Governança de Acessos 
-
-&lt;br&gt;
-
-####**Sua empresa possui desafios para controlar acessos e autenticações? **
-
-A Waya Fortis ajuda organizações a implementar soluções modernas de IAM com segurança, escalabilidade e integração corporativa, utilizando Keycloak para: 
-
-- Single Sign-On (SSO) 
-- Autenticação multifator (MFA) 
-- Gestão centralizada de acessos 
-- Integração LDAP/AD 
-- Governança e compliance em acessos 
-
-Pronto para implementar o Keycloak com segurança e alta disponibilidade no seu ambiente? 
-
-&lt;div&gt;
-&lt;a target=&quot;contato&quot; href=&quot;https://api.whatsapp.com/send/?phone=%2B551100000000&amp;text&amp;type=phone_number&amp;app_absent=0&quot;&gt;
-  &lt;img src=&quot;/uploads/whatsapp_logo_free_png_addbb33eef.webp&quot;
-       width=&quot;75&quot;
-       height=&quot;75&quot;
-       style=&quot;vertical-align: middle;&quot;&gt;
-&lt;/a&gt;
-&lt;a target=&quot;contato&quot;
-   href=&quot;https://api.whatsapp.com/send/?phone=%2B551100000000&amp;text&amp;type=phone_number&amp;app_absent=0&quot;
-   style=&quot;color: blue; text-decoration: none;&quot;&gt;
-  &lt;strong&gt;Fale com nossos especialistas&lt;/strong&gt;
-&lt;/a&gt;
-&lt;span&gt; e solicite um diagnóstico do seu ambiente para desenhar a melhor estratégia de IAM para a sua empresa.&lt;/span&gt;
-&lt;/div&gt;
-
-",
-    "url": "/blog/artigos/keycloak\u002Da\u002Dsolucao\u002Dcompleta\u002Dpara\u002Dgestao\u002Dde\u002Didentidade\u002De\u002Dacesso/",
-    "inLanguage": "pt-BR"
-  }
-  </script>
-
-
-    </body>
+  <script src="/static/js/axios.min.js"></script>        
+  <script src="/static/js/post_detail.js"></script>
+</body>
 </html>

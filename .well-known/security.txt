@@ -1,0 +1,4 @@
+Contact: https://wayafortis.com.br/csirt/
+Expires: 2027-12-01T00:00:00Z
+Preferred-Languages: pt, en
+Canonical: https://wayafortis.com.br/.well-known/security.txt
