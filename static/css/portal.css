@@ -973,3 +973,17 @@ hr {
       rgba(11, 25, 32, .32) 60%,
       rgba(11, 25, 32, .62) 100%);
 }
+
+/* wf-menu: menu superior */
+header .navbar{background:rgba(255,255,255,.92)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #e8ecef;box-shadow:0 6px 24px rgba(11,25,32,.06);padding:8px 0!important}
+header .navbar-nav{gap:4px}
+header .navbar-nav .nav-link{color:#0B1920!important;font-weight:600;font-size:.95rem;border-radius:999px;padding:8px 16px!important;transition:background .2s,color .2s}
+header .navbar-nav .nav-link:hover,header .navbar-nav .nav-link.show{background:#e6f5f1;color:#00735c!important}
+header .navbar-nav .dropdown-toggle::after{border:0;width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);vertical-align:3px;margin-left:8px}
+header .navbar-nav .dropdown-menu{border:1px solid #e8ecef;border-radius:16px;padding:10px;margin-top:12px;min-width:260px;box-shadow:0 18px 44px rgba(11,25,32,.14)}
+header .navbar-nav .dropdown-item{border-radius:10px;padding:9px 14px;font-size:.93rem;color:#0B1920;white-space:normal}
+header .navbar-nav .dropdown-item:hover,header .navbar-nav .dropdown-item:focus,header .navbar-nav .dropdown-item:active{background:#e6f5f1;color:#00735c}
+header .navbar-toggler{border:0;margin-right:12px}
+header .wf-cta{display:inline-block;background:#0B1920;color:#fff;font-weight:700;font-size:.92rem;border-radius:999px;padding:10px 22px;text-decoration:none;white-space:nowrap;transition:background .2s}
+header .wf-cta:hover{background:#008F72;color:#fff}
+@media (max-width:991px){header .navbar-nav .dropdown-menu{box-shadow:none;margin:4px 0 8px}header .wf-cta{margin:6px 0 10px}}
