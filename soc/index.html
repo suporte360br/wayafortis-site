@@ -238,69 +238,56 @@
 <div id="search-backdrop" class="search-backdrop d-none"></div>
         
         <main>
-            
-    <div class="container-fluid ">
-        <!-- Services Section -->
-        <section class="services pt-5 ps-5 pe-5" id="services">
-            <div>
-                <div class="section-header fade-in mb-5">
-                    <h1 class="page-title">SOC</h1>
-                    <h2 class="page-title-h2 mt-4">Security Operation Center | Centro de Operações de Segurança</h2>
-            <p class="mb-1">O Centro de Operações de Segurança, também chamado de SOC (do inglês Security Operation Center), é uma central de inteligência remota desenvolvida para proteger seus dados 24 horas por dia, 7 dias por semana. Com ele, seus sistemas são acompanhados continuamente para detectar qualquer acesso ou atividade suspeita e agir rapidamente ao menor sinal de violação da segurança, evitando a propagação do ataque e mitigando possíveis danos.</p>
-            <p class="mb-1">Em seu SOC, a Waya Fortis conta com uma equipe extremamente profissional e especializada, aliada a equipamentos de ponta, garantindo sua excelência na gestão e no monitoramento de todo o ambiente de TI de seus clientes.</p>
-            <p class="mb-3">Confira, a seguir, os serviços oferecidos pelo SOC e fale com a Waya Fortis para conhecer a solução ideal para sua empresa.</p>
-                </div>
-
-                <div class="services-grid">
-                    <a class="service-card fade-in" href="/solucoes/siem/">
-                        <div class="d-flex align-items-center">
-                                <div class="service-icon">
-                                    <img src="/static/img/wazuh.png" width="30" alt="Logo Nessus">
-                                </div>
-                                <h3 class="service-title ms-3">SIEM - Wazuh</h3>
-                            </div>
-                    
-                    <p class="service-description">
-                        É uma ferramenta que combina o gerenciamento de eventos de segurança (SEM - Security Event Management) e o gerenciamento de informações de segurança (SIM - Security Information Management).
-                    </p>
-                    
-                    </a>
-
-                    <a class="service-card fade-in" href="/soc/gestao/">
-                        <div class="d-flex align-items-center">
-                                <div class="service-icon">
-                                    <img src="/static/img/icone_soc_gestao_branco.png" width="40" alt="Ícone SOC Gestão">
-                                </div>
-                                <h3 class="service-title ms-3">Gestão</h3>
-                            </div>
-                       
-                        <p class="service-description">
-                        Criar processos, controlar atividades e manter os sistemas atualizados são as ferramentas do SOC da Waya Fortis para gerir com qualidade o ambiente de TI de sua empresa.
-                        </p>
-                        
-                    </a>
-
-                    <a class="service-card fade-in" href="/soc/monitoramento/">
-                        <div class="d-flex align-items-center">
-                                <div class="service-icon">
-                                    <img src="/static/img/logo_monitoramento_branco.png" width="40" alt="Logo Monitoramento Waya Fortis">
-                                </div>
-                                <h3 class="service-title ms-3">Monitoramento</h3>
-                            </div>
-                       
-                        <p class="service-description">Quer ter o controle de toda a sua estrutura de TI, ao mesmo tempo em que responde a incidentes com rapidez e precisão? Isso é possível com o serviço de monitoramento realizado pelo SOC da Waya Fortis: uma central que acompanha continuamente o desempenho, a eficiência e a segurança dos processos, softwares e tecnologias de sua empresa.</p>
-                        
-                    </a>                    
-
-                
-                </div>
-            </div>
-        </section> 
-        
-
-    </div>
-
-        </main>
+<style>
+.wfc{color:#0B1920;background:#f5f7f9}
+.wfc .dentro{max-width:1100px;margin:0 auto;padding:0 24px}
+.wfc .topo{background:radial-gradient(circle at 85% 15%,rgba(0,143,114,.55),transparent 55%),#0B1920;color:#fff;padding:72px 0}
+.wfc h1{font-weight:800;font-size:clamp(2rem,5vw,3.2rem);color:#fff;max-width:18ch}
+.wfc .topo p{color:#dbe3e8;font-size:1.1rem;max-width:60ch}
+.wfc .selo{display:inline-block;border:1px solid #35d0ad;color:#35d0ad;border-radius:999px;padding:5px 16px;font-weight:700;font-size:.85rem;margin-bottom:18px}
+.wfc .bt{display:inline-block;border-radius:999px;padding:13px 28px;margin:12px 10px 0 0;font-weight:700;text-decoration:none;background:#008F72;border:2px solid #008F72;color:#fff}
+.wfc .bt:hover{background:#00735c;color:#fff}.wfc .bt.vazado{background:transparent;border-color:#BFC5CC}
+.wfc .bloco{padding:56px 0}.wfc .bloco.claro{background:#fff}
+.wfc h2{font-weight:800;font-size:clamp(1.5rem,3.2vw,2.1rem);margin-bottom:12px}
+.wfc .sub{color:#4a565e;max-width:75ch;margin-bottom:28px}
+.wfc .fluxo{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;counter-reset:f}
+.wfc .fluxo div{border-top:4px solid #008F72;padding-top:14px;counter-increment:f}
+.wfc .fluxo div:before{content:"0" counter(f);color:#008F72;font-weight:800;font-size:1.5rem}
+.wfc h3{font-size:1.15rem;font-weight:800;margin-top:6px}
+.wfc .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.wfc .c{display:flex;flex-direction:column;background:#fff;border:1px solid #e3e7eb;border-radius:16px;padding:24px;text-decoration:none;color:#0B1920;transition:transform .2s,box-shadow .2s}
+.wfc .c:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(11,25,32,.12);border-color:#008F72;color:#0B1920}
+.wfc .ic{height:76px;width:100%;border-radius:12px;background:linear-gradient(135deg,#008F72,#0B1920);display:flex;align-items:center;justify-content:center;margin-bottom:16px;padding:14px}
+.wfc .ic.claro{background:#eef2f4}.wfc .ic img{max-height:100%;max-width:70%}
+.wfc .c p{color:#4a565e;flex:1}.wfc .c b{color:#00735c}
+.wfc .chamada{background:linear-gradient(120deg,#00735c,#0B1920);color:#fff;text-align:center;padding:56px 0}
+.wfc .chamada h2{color:#fff}.wfc .chamada .bt{background:#fff;border-color:#fff;color:#0B1920}
+</style>
+<div class="wfc">
+<section class="topo"><div class="dentro">
+<span class="selo">24 horas por dia, 7 dias por semana</span>
+<h1>Centro de Operações de Segurança (SOC)</h1>
+<p>Uma central de inteligência remota que acompanha seus sistemas continuamente, detecta acessos e atividades suspeitas e age ao menor sinal de violação.</p>
+<a class="bt" href="mailto:contato@wayafortis.com.br?subject=SOC">Fale com a equipe</a><a class="bt vazado" href="#servicos-soc">Ver os serviços</a>
+</div></section>
+<section class="bloco claro"><div class="dentro">
+<h2>Como o SOC age</h2>
+<p class="sub">Equipe especializada e equipamentos adequados para gerir e monitorar o ambiente de TI de cada cliente.</p>
+<div class="fluxo">
+<div><h3>Monitorar</h3><p>Sistemas acompanhados o tempo todo.</p></div>
+<div><h3>Detectar</h3><p>Acessos e comportamentos suspeitos identificados cedo.</p></div>
+<div><h3>Responder</h3><p>Ação rápida para evitar a propagação do ataque.</p></div>
+<div><h3>Mitigar</h3><p>Redução dos possíveis danos e melhoria das defesas.</p></div>
+</div>
+</div></section>
+<section class="bloco" id="servicos-soc"><div class="dentro">
+<h2>Serviços do SOC</h2>
+<p class="sub">Escolha um serviço para conhecer os detalhes.</p>
+<div class="grade"><a class="c" href="/solucoes/siem/"><span class="ic claro"><img src="/static/img/wazuh.png" alt=""></span><h3>SIEM com Wazuh</h3><p>Reúne o gerenciamento de eventos (SEM) e de informações de segurança (SIM) para correlacionar o que acontece no ambiente.</p><b>Saiba mais →</b></a><a class="c" href="/soc/gestao/"><span class="ic"><img src="/static/img/icone_soc_gestao_branco.png" alt=""></span><h3>Gestão</h3><p>Processos, controle de atividades e sistemas atualizados para administrar o ambiente de TI com qualidade.</p><b>Saiba mais →</b></a><a class="c" href="/soc/monitoramento/"><span class="ic"><img src="/static/img/logo_monitoramento_branco.png" alt=""></span><h3>Monitoramento</h3><p>Acompanhamento contínuo do desempenho, da eficiência e da segurança de processos, softwares e tecnologias.</p><b>Saiba mais →</b></a></div>
+</div></section>
+<section class="chamada"><div class="dentro"><h2>Qual solução serve para a sua empresa?</h2><p>Conte como é o seu ambiente e o que mais preocupa hoje.</p><a class="bt" href="mailto:contato@wayafortis.com.br?subject=SOC">contato@wayafortis.com.br</a></div></section>
+</div>
+</main>
 
         
 <footer >    
