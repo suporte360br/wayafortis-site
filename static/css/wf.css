@@ -39,3 +39,4 @@ a.cartao:hover{box-shadow:0 14px 30px rgba(11,25,32,.12);color:var(--wf-navy)}
 .wfb .post-cover{display:block;width:100%;margin-bottom:24px}
 .wfb .etiquetas{margin-top:24px}
 .wfb .etiquetas .badge{background:var(--wf-verde)!important;text-decoration:none;margin-right:6px}
+main .chamada p,main .topo p{color:#e3eaee}

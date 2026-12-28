@@ -10,34 +10,34 @@
     width: 50px;
 } 
 .bg-verde1{
-background-color: rgba(0, 161, 58);    
+background-color: rgb(0, 129, 46);    
 }
 .bg-azul4{
-background-color: rgba(5, 136, 164);    
+background-color: rgb(3, 122, 147);    
 }
 .bg-azul1{
-background-color: rgba(41, 50, 128);    
+background-color: rgb(41, 50, 128);    
 }
 .bg-azul3{
-background-color: rgba(51, 111, 181);    
+background-color: rgb(51, 111, 181);    
 }
 .bg-verde2{
-background-color: rgba(8, 169, 140);    
+background-color: rgb(3, 129, 107);    
 }
 .bg-laranja2{
-background-color: rgba(236, 105, 74);    
+background-color: rgb(190, 84, 58);    
 }
 .bg-laranja1{
-background-color: rgba(242, 145, 0);    
+background-color: rgb(166, 98, 0);    
 }
 .bg-vermelho{
-background-color: rgba(213, 61, 39);    
+background-color: rgb(213, 61, 39);    
 }
 .bg-rosa{
-background-color: rgba(181, 15, 128);    
+background-color: rgb(181, 15, 128);    
 }
 .bg-roxo{
-background-color: rgba(100, 36, 130);    
+background-color: rgb(100, 36, 130);    
 }
 .bg-cinza{
     background-color: #8D8D8D;    
