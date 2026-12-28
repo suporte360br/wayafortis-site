@@ -239,23 +239,35 @@
 <div id="search-backdrop" class="search-backdrop d-none"></div>
         
         <main>
-            
-    <div class = "container-fluid">
-        <div class="ps-5 pe-5 pt-5">
-            <h1 class="page-title mb-5">Dicas de Segurança:</h1>
-            
-            
-            <div class="accordion border-bottom-0" id="accordionExample">
-
-                
-            </div>             
-            
-        </div> 
-        
-        
-    </div>
-
-        </main>
+<style>
+.wfd{color:#0B1920;background:#f5f7f9}
+.wfd .topo{background:radial-gradient(circle at 85% 15%,rgba(0,143,114,.55),transparent 55%),#0B1920;color:#fff;padding:56px 24px}
+.wfd .topo>div,.wfd .corpo{max-width:900px;margin:0 auto}
+.wfd h1{font-weight:800;font-size:clamp(2rem,5vw,3rem);color:#fff}
+.wfd .topo p{color:#dbe3e8;margin:0}
+.wfd .corpo{padding:28px 24px 56px}
+.wfd .atalhos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.wfd .atalhos a{background:#e6f5f1;color:#00735c;border-radius:999px;padding:7px 16px;font-weight:700;text-decoration:none}
+.wfd section{margin-bottom:34px;scroll-margin-top:110px}
+.wfd h2{font-weight:800;font-size:1.45rem;border-left:5px solid #008F72;padding-left:12px;margin-bottom:6px}
+.wfd .resumo{color:#4a565e}
+.wfd details{background:#fff;border:1px solid #e3e7eb;border-radius:12px;padding:14px 20px;margin-bottom:10px}
+.wfd details[open]{border-color:#008F72}
+.wfd summary{font-weight:700;cursor:pointer}
+.wfd details>div{padding-top:10px}.wfd li{margin-bottom:6px}.wfd details p,.wfd details ul{margin-bottom:0}
+</style>
+<div class="wfd">
+<div class="topo"><div><h1>Dicas de Segurança</h1><p>Hábitos simples que protegem você, sua família e a empresa onde trabalha.</p></div></div>
+<div class="corpo">
+<nav class="atalhos" aria-label="Temas"><a href="#discricao">Seja discreto, online e em público</a><a href="#senhas">Proteja senhas e acessos</a><a href="#golpes">Pense antes de clicar ou responder</a><a href="#equipamentos">Proteja equipamentos e informações</a><a href="#incidente">Caiu em um golpe?</a></nav>
+<section id="discricao"><h2>Seja discreto, online e em público</h2><p class="resumo">Cuidado com o que você publica, fala perto de outras pessoas ou informa por telefone.</p><details><summary>Redes sociais</summary><div><ul><li>Pense antes de publicar rotina, localização, documentos e fotos de crianças</li><li>Limite quem vê sua foto e suas informações a pessoas conhecidas</li></ul></div></details><details><summary>Telefone e contato pessoal</summary><div><ul><li>Não forneça dados a quem você não consegue identificar; em caso de dúvida, encerre e procure a empresa pelo canal oficial</li><li>Instituições financeiras não ligam pedindo senha ou token</li><li>Se perguntarem por um parente ou colega, não informe nada: anote o contato e repasse o recado</li></ul></div></details></section>
+<section id="senhas"><h2>Proteja senhas e acessos</h2><p class="resumo">Uma senha diferente para cada conta e uma segunda etapa de verificação.</p><details><summary>Senhas fortes</summary><div><ul><li>Prefira senhas longas, com 12 caracteres ou mais; uma frase fácil de lembrar e difícil de adivinhar funciona bem</li><li>Nunca repita a mesma senha em serviços diferentes</li><li>Troque as senhas padrão de roteadores e outros equipamentos</li></ul></div></details><details><summary>Duplo fator e chaves de acesso</summary><div><ul><li>Ative o duplo fator sempre que possível, de preferência por aplicativo autenticador em vez de SMS</li><li>Onde houver chave de acesso (passkey), use-a: ela reduz o risco de phishing</li><li>Nunca repasse códigos de verificação, mesmo a quem diz ser do suporte</li></ul></div></details><details><summary>Gerenciador de senhas</summary><div><ul><li>Não anote senhas em papel, mensagens ou bloco de notas</li><li>Use um gerenciador de senhas e proteja-o com uma senha forte e duplo fator</li></ul></div></details><details><summary>WhatsApp</summary><div><ul><li>Ative em Configurações &gt; Conta &gt; Confirmação em duas etapas</li><li>Restrinja a foto em Configurações &gt; Privacidade &gt; Foto do perfil &gt; Meus contatos</li></ul></div></details><details><summary>E-mail pessoal e corporativo</summary><div><p>Não use o e-mail do trabalho em sites de compras ou listas de assinatura. Para isso, tenha um e-mail pessoal.</p></div></details></section>
+<section id="golpes"><h2>Pense antes de clicar ou responder</h2><p class="resumo">Urgência e oferta boa demais são as iscas preferidas dos golpistas.</p><details><summary>Conhece o remetente?</summary><div><ul><li>Passe o mouse sobre o nome de quem enviou e confira o endereço completo</li><li>Veja se o domínio está escrito corretamente e combina com a pessoa ou empresa</li></ul></div></details><details><summary>Pedem clique, download ou dados?</summary><div><ul><li>Desconfie de links, anexos e códigos QR inesperados</li><li>Digite o endereço do site você mesmo em vez de clicar</li><li>Pedido de dinheiro por mensagem: confirme por ligação antes de pagar</li></ul></div></details><details><summary>É urgente?</summary><div><p>Mensagens fraudulentas pressionam por ação rápida: um prêmio que vai expirar, uma vantagem exclusiva ou um problema na sua conta. Pare e confirme.</p></div></details></section>
+<section id="equipamentos"><h2>Proteja equipamentos e informações</h2><p class="resumo">Atualizações em dia e o celular preparado para perda ou roubo.</p><details><summary>Atualizações</summary><div><p>Mantenha celulares, computadores e aplicativos atualizados, com atualização automática sempre que possível.</p></div></details><details><summary>Navegação segura</summary><div><ul><li>HTTPS protege a conexão, mas não garante que o site seja verdadeiro: confira o endereço</li><li>Evite acessar banco ou enviar dados sensíveis em redes Wi-Fi públicas</li><li>Baixe aplicativos só das lojas oficiais</li></ul></div></details><details><summary>Celular</summary><div><ul><li>Ative bloqueio automático, biometria e a função de localizar o aparelho</li><li>Em caso de roubo, bloqueie e apague à distância, avise o banco e a operadora e registre boletim de ocorrência</li><li>Cadastre o aparelho no Celular Seguro, do governo federal</li></ul></div></details></section>
+<section id="incidente"><h2>Caiu em um golpe?</h2><p class="resumo">Agir rápido reduz o prejuízo.</p><details><summary>O que fazer</summary><div><ul><li>Troque as senhas, começando pelo e-mail, e encerre as sessões abertas</li><li>Avise o banco imediatamente; em golpe com Pix, peça o Mecanismo Especial de Devolução (MED)</li><li>Guarde mensagens, comprovantes e telas</li><li>Registre boletim de ocorrência e avise seus contatos</li><li>Se for no trabalho, comunique a equipe de segurança na hora</li></ul></div></details></section>
+</div>
+</div>
+</main>
 
         
 <footer >    
