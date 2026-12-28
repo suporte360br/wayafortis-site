@@ -239,48 +239,111 @@
 <div id="search-backdrop" class="search-backdrop d-none"></div>
         
         <main>
-            
-  <div class="pdf-wrap">
-    <div id="pdf-skeleton" class="pdf-skeleton" aria-hidden="true"></div>
-
-    <!-- Lazy real: src só é atribuído quando entra em viewport -->
-    <iframe
-      id="pdf-container"
-      title="Cartilha Manual de Boas Práticas em Home Office - Waya Fortis"
-      allowfullscreen
-      loading="lazy"
-      src="about:blank"
-      aria-describedby="pdf-help"
-      data-src="/static/pdfjs/web/viewer.html?file=/static/pdf/Cartilha_Manual%20de%20Boas%20Pr%C3%A1ticas%20em%20Home%20Office_v2.0.pdf#zoom=page-width&disableAutoFetch=true&disableStream=false">
-    </iframe>
-
-    <p id="pdf-help" class="visually-hidden">
-      Use as setas do teclado para navegar; Ctrl/Cmd + ou - para zoom.
-    </p>
-
-    <div id="pdf-error" class="pdf-error" role="alert">
-      <p><strong>Não foi possível carregar o PDF.</strong></p>
-      <p>Tente abrir em uma nova aba:</p>
-      <p>
-        <a id="pdf-direct-link"
-           href="/static/pdfjs/web/viewer.html?file=/static/pdf/Cartilha_Manual%20de%20Boas%20Pr%C3%A1ticas%20em%20Home%20Office_v2.0.pdf#zoom=page-width&disableAutoFetch=true&disableStream=false"
-           target="_blank" rel="noopener">Abrir o PDF</a>
-      </p>
-    </div>
-
-    <noscript>
-      <iframe
-        style="width:100%;min-height:80vh;border:0"
-        src="/static/pdfjs/web/viewer.html?file=/static/pdf/Cartilha_Manual%20de%20Boas%20Pr%C3%A1ticas%20em%20Home%20Office_v2.0.pdf#zoom=page-width&disableAutoFetch=true&disableStream=false"
-        title="Cartilha Manual de Boas Práticas em Home Office - Waya Fortis"
-        allowfullscreen>
-      </iframe>
-    </noscript>
-  </div>
-
-  <script nonce="NGINX_CSP_NONCE" type="text/javascript" src="/static/js/pdf.js"></script>
-
-        </main>
+<style>
+.wfsl{max-width:1100px;margin:0 auto;padding:32px 20px;color:#0B1920}
+.wfsl h1{font-weight:800;font-size:clamp(1.5rem,3.5vw,2.2rem)}
+.wfsl .palco{background:#fff;border:1px solid #e3e7eb;border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(11,25,32,.1);display:flex;flex-direction:column}
+.wfsl .s{padding:36px 44px;height:min(68vh,600px);min-height:420px;overflow:auto;border-top:6px solid #008F72}
+.wfsl .js .s{display:none}.wfsl .js .s.on{display:block}
+.wfsl h2{font-size:clamp(1.25rem,2.8vw,1.8rem);font-weight:800;margin-bottom:18px}
+.wfsl h3{font-size:1.05rem;font-weight:700;color:#00735c;margin-top:8px}
+.wfsl li{margin-bottom:8px}
+.wfsl blockquote{border-left:4px solid #008F72;background:#f4f6f8;padding:12px 18px;border-radius:0 10px 10px 0}
+.wfsl .duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.wfsl .js .s.capa.on{display:flex}
+.wfsl .capa{background:radial-gradient(circle at 85% 15%,rgba(0,143,114,.55),transparent 55%),#0B1920;color:#fff;flex-direction:column;justify-content:center;align-items:flex-start}
+.wfsl .capa img{width:240px;max-width:70%;margin-bottom:28px}
+.wfsl .capa p{color:#dbe3e8}
+.wfsl .capa h2{color:#fff;font-size:clamp(1.8rem,5vw,3rem);max-width:16ch}
+.wfsl .indice{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:4px 18px}
+.wfsl .indice button{border:0;background:none;text-align:left;padding:4px 0;color:#0B1920;font-size:.92rem}
+.wfsl .indice button:hover{color:#008F72;text-decoration:underline}
+.wfsl .barra{display:flex;align-items:center;gap:10px;background:#0B1920;color:#fff;padding:12px 18px}
+.wfsl .barra button{border:0;border-radius:999px;padding:8px 18px;font-weight:700;background:#fff;color:#0B1920}
+.wfsl .barra button:disabled{opacity:.4}
+.wfsl .barra span{margin:0 auto;font-weight:700}
+.wfsl .prog{height:4px;background:#e3e7eb}.wfsl .prog i{display:block;height:100%;background:#008F72;width:0;transition:width .25s}
+.wfsl .palco.cheia{position:fixed;top:0;left:0;right:0;bottom:0;height:100dvh;z-index:100000;border-radius:0;border:0}
+.wfsl .palco.cheia .slides{flex:1;min-height:0;display:flex;flex-direction:column}
+.wfsl .palco.cheia .s{flex:1;height:auto;min-height:0;font-size:clamp(1.05rem,2.6vh,1.8rem);padding:5vh max(6vw,calc((100% - 1300px)/2))}
+.wfsl .palco.cheia .js .s.on{display:flex;flex-direction:column;justify-content:safe center;align-items:stretch}
+.wfsl .palco.cheia .js .s.capa.on{align-items:flex-start}
+.wfsl .palco.cheia .s>*{flex-shrink:0}
+.wfsl .palco.cheia h2{font-size:clamp(1.8rem,5vh,3.2rem)}
+.wfsl .palco.cheia .capa h2{font-size:clamp(2.2rem,8vh,5rem)}
+.wfsl .palco.cheia .capa img{width:min(36vw,420px)}
+.wfsl .palco.cheia h3{font-size:1.15em}
+.wfsl .palco.cheia .indice button{font-size:.8em}
+@media (max-width:600px){.wfsl .s{padding:22px 18px;height:70vh}.wfsl .barra button{padding:7px 12px}}
+</style>
+<div class="wfsl">
+<h1>Boas Práticas em Home Office</h1>
+<p>Use as setas do teclado ou os botões para avançar.</p>
+<div class="palco">
+<div class="slides">
+<section class="s capa"><img src="/static/img/wayafortis-logo-branco.svg" alt="Waya Fortis"><h2>Manual de Boas Práticas em Home Office</h2><p>Versão 1.0 · dezembro de 2026</p></section>
+<section class="s"><h2>Introdução</h2><p>Trabalhar de casa pede organização para manter a produtividade, a proximidade com colegas e clientes e o equilíbrio entre a vida pessoal e a profissional.</p><p>Este manual reúne aprendizados, orientações práticas e dicas para uma boa experiência em home office. Em caso de dúvidas ou sugestões, fale com seu líder.</p></section>
+<section class="s"><h2>Mantenha uma rotina</h2><ul><li>Defina horário para começar e terminar a jornada e preserve os momentos de descanso</li><li>Respeite os horários dos colegas e evite pedidos fora do expediente: a comunicação pode ser assíncrona</li><li>Faça listas diárias com prioridades e prazos e evite redes sociais no expediente</li></ul></section>
+<section class="s"><h2>Cuide de você na rotina</h2><ul><li>Vista-se de forma confortável, mas apresentável: isso ajuda a mente a mudar o foco</li><li>Deixe uma garrafa de água por perto e alimente-se de forma saudável</li><li>Sempre que possível, pratique um exercício físico</li></ul></section>
+<section class="s"><h2>Prepare o ambiente</h2><ul><li>Mantenha o local limpo e organizado, com boa iluminação, temperatura adequada e silêncio</li><li>Deixe sobre a mesa só o que a atividade exige</li><li>Cuide da postura: mesa na altura certa e, de preferência, cadeira regulável</li><li>Mantenha a tela na altura dos olhos; se preciso, use suporte para notebook ou teclado e apoio para os pés</li></ul></section>
+<section class="s"><h2>Atenção às reuniões: organização</h2><ul><li>Avalie se a reunião é necessária ou se uma mensagem resolve</li><li>Deixe claro o assunto, a pauta e o papel de cada pessoa</li><li>Respeite os horários: não se atrase nem estenda além do marcado</li><li>Ative a câmera sempre que puder; se precisar deixá-la desligada, justifique</li></ul></section>
+<section class="s"><h2>Atenção às reuniões: apresentação</h2><ul><li>Sua imagem é a imagem da Waya Fortis, principalmente com pessoas externas</li><li>Vista-se como em uma reunião presencial e evite peças informais, puídas ou desbotadas</li><li>Conforto não é sinônimo de desleixo</li><li>Avise quem mora com você e, se necessário, procure um local isolado</li></ul></section>
+<section class="s"><h2>Mantenha contato com colegas e gestores</h2><ul><li>Fale diariamente com colegas e clientes, de preferência por vídeo</li><li>Ouça com atenção, compartilhe progressos, tire dúvidas e alinhe próximos passos</li><li>Diga “bom dia” e “tudo bem?”, mesmo com pressa</li><li>Marque um café virtual para conversar sobre outros assuntos</li><li>Tenha empatia: ofereça ajuda e peça quando o desânimo aparecer</li></ul></section>
+<section class="s"><h2>Pausas são necessárias</h2><ul><li>Faça paradas ao longo do dia para renovar as energias</li><li>Pare uma hora para almoçar, longe da tela</li><li>A cada 60 a 90 minutos, alongue-se, faça um lanche ou uma caminhada curta</li></ul></section>
+<section class="s"><h2>Não baixe a guarda com a segurança</h2><ul><li>Use senhas fortes e mantenha-as em sigilo</li><li>Use somente redes Wi-Fi seguras</li><li>Use o notebook fornecido pela empresa e não instale aplicativos não homologados</li><li>Não abra arquivos nem clique em links de fontes desconhecidas sem verificar</li><li>Reinicie o equipamento toda semana para instalar as atualizações de segurança</li></ul></section>
+<section class="s"><h2>Conte com seu líder</h2><p>Converse abertamente com seu líder sempre que sentir necessidade. Ele está à disposição para ajudar e apoiar.</p><p>Dúvidas e sugestões: <a href="mailto:contato@wayafortis.com.br">contato@wayafortis.com.br</a></p></section>
+</div>
+<div class="prog"><i></i></div>
+<div class="barra">
+<button type="button" data-p="-1">← Anterior</button>
+<span aria-live="polite"></span>
+<button type="button" data-tela>Tela cheia</button>
+<button type="button" data-p="1">Próximo →</button>
+</div>
+</div>
+</div>
+<script>
+(function () {
+  var raiz = document.querySelector('.wfsl'), caixa = raiz.querySelector('.slides'), s = caixa.querySelectorAll('.s'), n = 0;
+  var voltar = raiz.querySelector('[data-p="-1"]'), avancar = raiz.querySelector('[data-p="1"]');
+  caixa.classList.add('js');
+  function ir(i) {
+    n = Math.max(0, Math.min(s.length - 1, i));
+    s.forEach(function (e, k) { e.classList.toggle('on', k === n); });
+    s[n].scrollTop = 0;
+    raiz.querySelector('.barra span').textContent = (n + 1) + ' / ' + s.length;
+    raiz.querySelector('.prog i').style.width = ((n + 1) / s.length * 100) + '%';
+    voltar.disabled = n === 0; avancar.disabled = n === s.length - 1;
+  }
+  voltar.addEventListener('click', function () { ir(n - 1); });
+  avancar.addEventListener('click', function () { ir(n + 1); });
+  raiz.querySelectorAll('[data-ir]').forEach(function (b) { b.addEventListener('click', function () { ir(+b.dataset.ir); }); });
+  var palco = raiz.querySelector('.palco'), tela = raiz.querySelector('[data-tela]');
+  function cheia(sim) {
+    palco.classList.toggle('cheia', sim);
+    document.documentElement.style.overflow = sim ? 'hidden' : '';
+    tela.textContent = sim ? 'Sair da tela cheia' : 'Tela cheia';
+    // além de cobrir a janela, pede a tela cheia do navegador, quando ele permite
+    if (sim && palco.requestFullscreen) palco.requestFullscreen().catch(function () {});
+    if (!sim && document.fullscreenElement) document.exitFullscreen();
+  }
+  tela.addEventListener('click', function () { cheia(!palco.classList.contains('cheia')); });
+  document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement) cheia(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') cheia(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight' || e.key === 'PageDown') ir(n + 1);
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') ir(n - 1);
+  });
+  var x = null;
+  caixa.addEventListener('touchstart', function (e) { x = e.touches[0].clientX; }, { passive: true });
+  caixa.addEventListener('touchend', function (e) {
+    var d = e.changedTouches[0].clientX - x;
+    if (Math.abs(d) > 60) ir(n + (d < 0 ? 1 : -1));
+  }, { passive: true });
+  ir(0);
+})();
+</script>
+</main>
 
         
 <footer >    
