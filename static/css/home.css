@@ -255,3 +255,8 @@
   .carousel-title { font-size: 1.9rem; }
   .carousel-item .link-btn-carousel { font-size: .78rem; padding: .5rem .9rem !important; }
 }
+
+/* Título limitado ao miolo do banner, sem passar sobre os desenhos */
+.carousel-item .carousel-title { font-size: clamp(1.5rem, 2.8vw, 3rem); max-width: 40%; margin-left: auto; margin-right: auto; line-height: 1.15; }
+@media (max-width: 992px) { .carousel-item .carousel-title { font-size: 1.8rem; max-width: 56%; } }
+@media (max-width: 576px) { .carousel-item .carousel-title { font-size: 1.35rem; max-width: 88%; } }
