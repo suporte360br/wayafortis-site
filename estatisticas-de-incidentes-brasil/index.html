@@ -23,8 +23,8 @@
         
         
             <meta property="og:type" content="website" />
-            <meta name="description" content="Bem-vindo ao site da Waya Fortis! Explore nossa página inicial para descobrir nossos produtos e serviços.">
-            <meta property="og:description" content="Bem-vindo ao site da Waya Fortis! Explore nossa página inicial para descobrir nossos produtos e serviços.">
+            <meta name="description" content="Notificações de incidentes recebidas pelo CERT.br, o grupo de resposta a incidentes para a internet no país.">
+            <meta property="og:description" content="Notificações de incidentes recebidas pelo CERT.br, o grupo de resposta a incidentes para a internet no país.">
             <meta property="og:image" content="/static/img/wayafortis-logo-branco.svg">
         
 
@@ -55,6 +55,8 @@
         
         
     <style id="wf-sem-servidor">#search-bar,#search-backdrop,#lawSearchForm,#verbeteSearchForm,#userMenu,[aria-label="Abrir busca"]{display:none!important}</style>
+<link rel="canonical" href="https://wayafortis.com.br/estatisticas-de-incidentes-brasil/">
+<link rel="stylesheet" href="/static/css/wf.css?v=3">
 </head>
     <body>
 
@@ -78,10 +80,10 @@
         <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
 
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="menu-cherokee" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <a class="nav-link dropdown-toggle" href="#" id="menu-solucoes" role="button" data-bs-toggle="dropdown" aria-expanded="false">
               A Waya Fortis
             </a>
-            <ul class="dropdown-menu" aria-labelledby="menu-cherokee">
+            <ul class="dropdown-menu" aria-labelledby="menu-solucoes">
               <li><a class="dropdown-item" href="/quem-somos/">Nossa História</a></li>
               <li><a class="dropdown-item" href="/quem-somos/#missao-e-valores">Missão, Visão e Valores</a></li>
 <li><a class="dropdown-item" href="/apresentacao-institucional/">Apresentação Institucional</a></li>
@@ -117,7 +119,7 @@
               <li><a class="dropdown-item" href="/o-que-fazemos/servicos-tecnologia/">Tecnologia da Informação</a></li>
               <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/tecnologia-da-informacao/">- Consultoria em TI</a></li>
               <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/ti-as-a-service/">- TI as a service</a></li>
-              <li><a class="dropdown-item" href="/o-que-fazemos/solucoes-cherokee/">Soluções</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/solucoes/">Soluções</a></li>
               <li><a class="dropdown-item" href="/servicos/alocacao-de-recursos/">Alocação de Recursos</a></li>
               <li><a class="dropdown-item" href="/o-que-fazemos/auditoria/">Auditorias</a></li>
               <li><a class="dropdown-item" href="/o-que-fazemos/prevencao-a-fraudes/">Prevenção</a></li>
@@ -240,33 +242,33 @@
         
         <main>
 <style>
-.wfi{color:#0B1920;background:#f5f7f9}
-.wfi .topo{background:radial-gradient(circle at 85% 15%,rgba(0,143,114,.55),transparent 55%),#0B1920;color:#fff;padding:56px 24px}
+.wfi{color:var(--wf-navy);background:#f5f7f9}
+.wfi .topo{background:radial-gradient(circle at 85% 15%,rgba(0,143,114,.55),transparent 55%),var(--wf-navy);color:#fff;padding:56px 24px}
 .wfi .topo>div,.wfi .corpo{max-width:1100px;margin:0 auto}
 .wfi h1{font-weight:800;font-size:clamp(1.9rem,4.6vw,2.8rem);color:#fff}
 .wfi .topo p{color:#dbe3e8;margin:0;max-width:70ch}
 .wfi .corpo{padding:28px 24px 56px}
 .wfi .anos{display:flex;gap:8px;margin-bottom:20px}
-.wfi .anos button{border:1px solid #008F72;background:#fff;color:#00735c;border-radius:999px;padding:7px 22px;font-weight:700}
-.wfi .anos button[aria-pressed=true]{background:#008F72;color:#fff}
-.wfi .total{background:#0B1920;color:#fff;border-radius:16px;padding:24px 28px;margin-bottom:18px}
-.wfi .total b{display:block;font-size:clamp(2.4rem,7vw,4rem);line-height:1.1;color:#35d0ad}
+.wfi .anos button{border:1px solid var(--wf-verde);background:#fff;color:var(--wf-verde-escuro);border-radius:999px;padding:7px 22px;font-weight:700}
+.wfi .anos button[aria-pressed=true]{background:var(--wf-verde);color:#fff}
+.wfi .total{background:var(--wf-navy);color:#fff;border-radius:16px;padding:24px 28px;margin-bottom:18px}
+.wfi .total b{display:block;font-size:clamp(2.4rem,7vw,4rem);line-height:1.1;color:var(--wf-menta)}
 .wfi .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
 .wfi .c{background:#fff;border:1px solid #e3e7eb;border-radius:16px;padding:20px 22px}
-.wfi .c h2{font-size:1rem;font-weight:800;text-transform:uppercase;color:#00735c;margin:0}
+.wfi .c h2{font-size:1rem;font-weight:800;text-transform:uppercase;color:var(--wf-verde-escuro);margin:0}
 .wfi .c strong{display:block;font-size:2.1rem;font-weight:800}
-.wfi .barra{display:block;height:8px;border-radius:8px;background:#e6f5f1;overflow:hidden}
-.wfi .barra i{display:block;height:100%;background:#008F72}
+.wfi .barra{display:block;height:8px;border-radius:8px;background:var(--wf-claro);overflow:hidden}
+.wfi .barra i{display:block;height:100%;background:var(--wf-verde)}
 .wfi .c em{display:block;font-style:normal;font-size:.85rem;color:#4a565e;margin-top:6px}
 .wfi .c p{font-size:.9rem;color:#4a565e;margin:10px 0 0}
 .wfi h3{font-weight:800;font-size:1.5rem;margin:44px 0 14px}
 .wfi .destaques{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.wfi .destaques div{background:#e6f5f1;border-radius:14px;padding:18px 22px}
-.wfi .destaques b{display:block;font-size:1.7rem;color:#00735c}
+.wfi .destaques div{background:var(--wf-claro);border-radius:14px;padding:18px 22px}
+.wfi .destaques b{display:block;font-size:1.7rem;color:var(--wf-verde-escuro)}
 .wfi .hist{background:#fff;border:1px solid #e3e7eb;border-radius:16px;padding:20px 22px}
 .wfi .l{display:grid;grid-template-columns:3.2em 1fr 6em;gap:10px;align-items:center;margin:7px 0;font-size:.9rem}
 .wfi .l i{display:block;height:14px;border-radius:8px;background:#BFC5CC}
-.wfi .l.atual i{background:#008F72}
+.wfi .l.atual i{background:var(--wf-verde)}
 .wfi .l span:last-child{text-align:right;font-weight:700}
 .wfi .fonte{font-size:.88rem;color:#4a565e;margin-top:24px}
 </style>
@@ -340,7 +342,7 @@
           Sobre a Waya Fortis
         </p>
         <ul class="list-unstyled">
-          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/o-que-fazemos/solucoes-cherokee/">Soluções</a></li>
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/o-que-fazemos/solucoes/">Soluções</a></li>
 <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/csirt/">CSIRT</a></li>
           <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/estatisticas-de-incidentes-brasil/">Estatística de Incidentes no Brasil</a></li>
 </ul>

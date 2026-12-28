@@ -1,8 +1,9 @@
+:root{--wf-navy:#0B1920;--wf-verde:#008F72;--wf-verde-escuro:#00735c;--wf-menta:#35d0ad;--wf-claro:#e6f5f1}
 /* Estilo comum das páginas Waya Fortis */
-.wf{color:#0B1920;background:#f5f7f9}
+.wf{color:var(--wf-navy);background:#f5f7f9}
 .wf .dentro{max-width:1100px;margin:0 auto;padding:0 24px}
-.wf .topo{background:radial-gradient(circle at 85% 15%,rgba(0,143,114,.55),transparent 55%),#0B1920;color:#fff;padding:60px 0}
-.wf .topo small{display:block;color:#35d0ad;font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-bottom:8px}
+.wf .topo{background:radial-gradient(circle at 85% 15%,rgba(0,143,114,.55),transparent 55%),var(--wf-navy);color:#fff;padding:60px 0}
+.wf .topo small{display:block;color:var(--wf-menta);font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-bottom:8px}
 .wf h1{font-weight:800;font-size:clamp(1.9rem,4.6vw,2.9rem);color:#fff;max-width:24ch}
 .wf .topo p{color:#dbe3e8;font-size:1.08rem;max-width:68ch;margin-bottom:0}
 .wf .bloco{padding:44px 0}
@@ -10,16 +11,16 @@
 .wf h2{font-weight:800;font-size:clamp(1.35rem,2.8vw,1.85rem);margin-bottom:18px}
 .wf h3{font-size:1.05rem;font-weight:800}
 .wf .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
-.wf .cartao{display:block;background:#fff;border:1px solid #e3e7eb;border-top:5px solid #008F72;border-radius:14px;padding:18px 20px;color:#0B1920;text-decoration:none}
-a.cartao:hover{box-shadow:0 14px 30px rgba(11,25,32,.12);color:#0B1920}
+.wf .cartao{display:block;background:#fff;border:1px solid #e3e7eb;border-top:5px solid var(--wf-verde);border-radius:14px;padding:18px 20px;color:var(--wf-navy);text-decoration:none}
+a.cartao:hover{box-shadow:0 14px 30px rgba(11,25,32,.12);color:var(--wf-navy)}
 .wf .cartao p:last-child{margin-bottom:0;color:#4a565e;font-size:.94rem}
 .wf .lista{columns:2 320px;column-gap:40px;padding-left:1.1rem}
 .wf .lista li{margin-bottom:10px;break-inside:avoid}
-.wf .bt{display:inline-block;border-radius:999px;padding:12px 28px;font-weight:700;text-decoration:none;background:#008F72;border:2px solid #008F72;color:#fff}
-.wf .bt:hover{background:#00735c;color:#fff}
-.wf .chamada{background:linear-gradient(120deg,#00735c,#0B1920);color:#fff;text-align:center;padding:52px 0}
+.wf .bt{display:inline-block;border-radius:999px;padding:12px 28px;font-weight:700;text-decoration:none;background:var(--wf-verde);border:2px solid var(--wf-verde);color:#fff}
+.wf .bt:hover{background:var(--wf-verde-escuro);color:#fff}
+.wf .chamada{background:linear-gradient(120deg,var(--wf-verde-escuro),var(--wf-navy));color:#fff;text-align:center;padding:52px 0}
 .wf .chamada h2{color:#fff}
-.wf .chamada .bt{background:#fff;border-color:#fff;color:#0B1920}
+.wf .chamada .bt{background:#fff;border-color:#fff;color:var(--wf-navy)}
 .wf .caixa{background:#fff;border:1px solid #e3e7eb;border-radius:16px;padding:28px}
 .wf .campos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-bottom:14px}
 .wf label{font-weight:700;font-size:.9rem;display:block}
@@ -27,4 +28,14 @@ a.cartao:hover{box-shadow:0 14px 30px rgba(11,25,32,.12);color:#0B1920}
 .wf .nota{font-size:.87rem;color:#4a565e}
 .wf .prosa{background:#fff;border:1px solid #e3e7eb;border-radius:16px;padding:32px;max-width:860px;margin:0 auto;overflow-wrap:anywhere}
 .wf .prosa img{max-width:100%;height:auto;border-radius:10px}
-.wf .prosa h1,.wf .prosa h2,.wf .prosa h3{color:#0B1920;max-width:none;font-size:1.3rem;margin-top:24px}
+.wf .prosa h1,.wf .prosa h2,.wf .prosa h3{color:var(--wf-navy);max-width:none;font-size:1.3rem;margin-top:24px}
+/* blog */
+.wfb .posts-container{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;max-width:1150px;margin:0 auto;padding:0 24px!important}
+.wfb .posts-container .card{width:auto;max-width:none;margin:0;border:1px solid #e3e7eb;border-radius:14px;overflow:hidden;text-decoration:none;color:var(--wf-navy)}
+.wfb .posts-container .card:hover{box-shadow:0 14px 30px rgba(11,25,32,.14)}
+.wfb .posts-container .card-img-top{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover}
+.wfb .posts-container .card h2{font-size:1.02rem;font-weight:800;height:auto;max-height:none;overflow:visible;display:block}
+.wfb .posts-container .card,.wfb .posts-container .card-body{height:auto;max-height:none;min-height:0}
+.wfb .post-cover{display:block;width:100%;margin-bottom:24px}
+.wfb .etiquetas{margin-top:24px}
+.wfb .etiquetas .badge{background:var(--wf-verde)!important;text-decoration:none;margin-right:6px}

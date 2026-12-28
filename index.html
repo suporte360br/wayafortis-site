@@ -20,8 +20,8 @@
         
         
             <meta property="og:type" content="website" />
-            <meta name="description" content="Bem-vindo ao site da Waya Fortis! Explore nossa página inicial para descobrir nossos produtos e serviços.">
-            <meta property="og:description" content="Bem-vindo ao site da Waya Fortis! Explore nossa página inicial para descobrir nossos produtos e serviços.">
+            <meta name="description" content="Cibersegurança, privacidade, continuidade e tecnologia para empresas que precisam saber o que protegem, de quem e como reagir.">
+            <meta property="og:description" content="Cibersegurança, privacidade, continuidade e tecnologia para empresas que precisam saber o que protegem, de quem e como reagir.">
             <meta property="og:image" content="/static/img/wayafortis-logo-branco.svg">
         
 
@@ -52,6 +52,8 @@
         
         
     <style id="wf-sem-servidor">#search-bar,#search-backdrop,#lawSearchForm,#verbeteSearchForm,#userMenu,[aria-label="Abrir busca"]{display:none!important}</style>
+<link rel="canonical" href="https://wayafortis.com.br/">
+<link rel="stylesheet" href="/static/css/wf.css?v=3">
 </head>
     <body>
 
@@ -75,10 +77,10 @@
         <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
 
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" id="menu-cherokee" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <a class="nav-link dropdown-toggle" href="#" id="menu-solucoes" role="button" data-bs-toggle="dropdown" aria-expanded="false">
               A Waya Fortis
             </a>
-            <ul class="dropdown-menu" aria-labelledby="menu-cherokee">
+            <ul class="dropdown-menu" aria-labelledby="menu-solucoes">
               <li><a class="dropdown-item" href="/quem-somos/">Nossa História</a></li>
               <li><a class="dropdown-item" href="/quem-somos/#missao-e-valores">Missão, Visão e Valores</a></li>
 <li><a class="dropdown-item" href="/apresentacao-institucional/">Apresentação Institucional</a></li>
@@ -114,7 +116,7 @@
               <li><a class="dropdown-item" href="/o-que-fazemos/servicos-tecnologia/">Tecnologia da Informação</a></li>
               <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/tecnologia-da-informacao/">- Consultoria em TI</a></li>
               <li><a class="dropdown-item ms-2 visually-hidden" aria-hidden="true" href="/servicos/ti-as-a-service/">- TI as a service</a></li>
-              <li><a class="dropdown-item" href="/o-que-fazemos/solucoes-cherokee/">Soluções</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/solucoes/">Soluções</a></li>
               <li><a class="dropdown-item" href="/servicos/alocacao-de-recursos/">Alocação de Recursos</a></li>
               <li><a class="dropdown-item" href="/o-que-fazemos/auditoria/">Auditorias</a></li>
               <li><a class="dropdown-item" href="/o-que-fazemos/prevencao-a-fraudes/">Prevenção</a></li>
@@ -237,45 +239,45 @@
         
         <main>
 <style>
-.wfh{color:#0B1920}
+.wfh{color:var(--wf-navy)}
 .wfh .dentro{max-width:1180px;margin:0 auto;padding:0 24px}
-.wfh .hero{background:radial-gradient(circle at 82% 20%,rgba(0,143,114,.55),transparent 55%),#0B1920;color:#fff;padding:80px 0 0;overflow:hidden}
+.wfh .hero{background:radial-gradient(circle at 82% 20%,rgba(0,143,114,.55),transparent 55%),var(--wf-navy);color:#fff;padding:80px 0 0;overflow:hidden}
 .wfh .hero .linha{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center}
 .wfh h1{font-weight:800;font-size:clamp(2.2rem,5.2vw,3.9rem);line-height:1.1;color:#fff;margin-bottom:20px}
-.wfh h1 em{font-style:normal;color:#35d0ad}
+.wfh h1 em{font-style:normal;color:var(--wf-menta)}
 .wfh .hero p{color:#dbe3e8;font-size:1.15rem;max-width:52ch}
 .wfh .botoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.wfh .bt{border-radius:999px;padding:13px 28px;font-weight:700;text-decoration:none;border:2px solid #008F72;background:#008F72;color:#fff}
-.wfh .bt:hover{background:#00735c;color:#fff}
+.wfh .bt{border-radius:999px;padding:13px 28px;font-weight:700;text-decoration:none;border:2px solid var(--wf-verde);background:var(--wf-verde);color:#fff}
+.wfh .bt:hover{background:var(--wf-verde-escuro);color:#fff}
 .wfh .bt.vazado{background:transparent;border-color:#BFC5CC}
 .wfh .lobo{width:100%;max-width:330px;justify-self:center;opacity:.95}
 .wfh .destaques{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.14);margin-top:64px;border-top:1px solid rgba(255,255,255,.14)}
-.wfh .destaques a{background:#0B1920;padding:22px;text-decoration:none;color:#fff;transition:background .2s}
-.wfh .destaques a:hover{background:#00735c}
+.wfh .destaques a{background:var(--wf-navy);padding:22px;text-decoration:none;color:#fff;transition:background .2s}
+.wfh .destaques a:hover{background:var(--wf-verde-escuro)}
 .wfh .destaques b{display:block;font-size:1.05rem}.wfh .destaques span{color:#BFC5CC;font-size:.9rem}
 .wfh .bloco{padding:72px 0}
 .wfh .bloco.claro{background:#fff}
 .wfh h2{font-weight:800;font-size:clamp(1.6rem,3.4vw,2.3rem);margin-bottom:10px}
 .wfh .sub{color:#4a565e;max-width:72ch;margin-bottom:32px}
 .wfh .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
-.wfh .card-s,.wfh .card-p{display:flex;flex-direction:column;background:#fff;border:1px solid #e3e7eb;border-radius:16px;text-decoration:none;color:#0B1920;transition:transform .2s,box-shadow .2s}
+.wfh .card-s,.wfh .card-p{display:flex;flex-direction:column;background:#fff;border:1px solid #e3e7eb;border-radius:16px;text-decoration:none;color:var(--wf-navy);transition:transform .2s,box-shadow .2s}
 .wfh .card-s{padding:24px}
-.wfh .card-s:hover,.wfh .card-p:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(11,25,32,.12);border-color:#008F72}
-.wfh .card-s i{width:58px;height:58px;border-radius:14px;background:linear-gradient(135deg,#008F72,#0B1920);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.wfh .card-s:hover,.wfh .card-p:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(11,25,32,.12);border-color:var(--wf-verde)}
+.wfh .card-s i{width:58px;height:58px;border-radius:14px;background:linear-gradient(135deg,var(--wf-verde),var(--wf-navy));display:flex;align-items:center;justify-content:center;margin-bottom:16px}
 .wfh .card-s i img{width:38px;height:38px;object-fit:contain}
 .wfh .card-s h3,.wfh .card-p h3{font-size:1.1rem;font-weight:800}
 .wfh .card-s p{color:#4a565e;font-size:.93rem;flex:1}
-.wfh .card-s b,.wfh .card-p b{color:#00735c;font-size:.9rem}
-.wfh .card-s.convite{background:#0B1920;color:#fff;justify-content:center}.wfh .card-s.convite p{color:#dbe3e8;flex:0}.wfh .card-s.convite b{color:#35d0ad}
+.wfh .card-s b,.wfh .card-p b{color:var(--wf-verde-escuro);font-size:.9rem}
+.wfh .card-s.convite{background:var(--wf-navy);color:#fff;justify-content:center}.wfh .card-s.convite p{color:#dbe3e8;flex:0}.wfh .card-s.convite b{color:var(--wf-menta)}
 .wfh .passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;counter-reset:p}
-.wfh .passos div{border-top:4px solid #008F72;padding-top:16px;counter-increment:p}
-.wfh .passos div:before{content:"0" counter(p);font-weight:800;color:#008F72;font-size:1.6rem}
+.wfh .passos div{border-top:4px solid var(--wf-verde);padding-top:16px;counter-increment:p}
+.wfh .passos div:before{content:"0" counter(p);font-weight:800;color:var(--wf-verde);font-size:1.6rem}
 .wfh .passos h3{font-size:1.15rem;font-weight:800;margin-top:6px}
 .wfh .card-p{overflow:hidden}.wfh .card-p img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .wfh .card-p h3{padding:16px 18px 0;flex:1}.wfh .card-p b{padding:0 18px 18px}
-.wfh .chamada{background:linear-gradient(120deg,#00735c,#0B1920);color:#fff;text-align:center;padding:64px 0}
+.wfh .chamada{background:linear-gradient(120deg,var(--wf-verde-escuro),var(--wf-navy));color:#fff;text-align:center;padding:64px 0}
 .wfh .chamada h2{color:#fff}.wfh .chamada p{color:#dbe3e8}
-.wfh .chamada .bt{background:#fff;border-color:#fff;color:#0B1920;display:inline-block;margin-top:14px}
+.wfh .chamada .bt{background:#fff;border-color:#fff;color:var(--wf-navy);display:inline-block;margin-top:14px}
 @media (max-width:860px){.wfh .destaques{grid-template-columns:repeat(2,1fr)}.wfh .hero{padding-top:48px}.wfh .hero .linha{grid-template-columns:1fr}.wfh .lobo{display:none}.wfh .bloco{padding:48px 0}}
 </style>
 <div class="wfh">
@@ -294,7 +296,7 @@
 <div class="dentro">
 <h2>Serviços</h2>
 <p class="sub">Tecnologia, segurança da informação, privacidade, gestão de riscos e continuidade de negócios, para operações mais seguras, resilientes e em conformidade.</p>
-<div class="grade"><a class="card-s" href="/o-que-fazemos/servicos-seguranca/"><i><img src="/static/img/icone_si_branco.png" alt=""></i><h3>Segurança da Informação</h3><p>CISO as a Service, SOC, consultoria, cibersegurança, continuidade e conscientização.</p><b>Saiba mais →</b></a><a class="card-s" href="/o-que-fazemos/servicos-tecnologia/"><i><img src="/static/img/icone_tecnologia_informacao_branco.png" alt=""></i><h3>Tecnologia da Informação</h3><p>Consultoria em TI e TI como serviço, da infraestrutura à manutenção.</p><b>Saiba mais →</b></a><a class="card-s" href="/o-que-fazemos/solucoes-cherokee/"><i><img src="/static/img/icone_solucoes_branco.png" alt=""></i><h3>Soluções</h3><p>Plataformas em modelo SaaS para melhorar controles e conscientizar equipes.</p><b>Saiba mais →</b></a><a class="card-s" href="/o-que-fazemos/auditoria/"><i><img src="/static/img/icone_auditoria_branco.png" alt=""></i><h3>Auditorias</h3><p>Tecnologia, segurança, privacidade e contingência avaliadas com evidências.</p><b>Saiba mais →</b></a><a class="card-s" href="/o-que-fazemos/prevencao-a-fraudes/"><i><img src="/static/img/icone_prevencao_branco.png" alt=""></i><h3>Prevenção a Fraudes</h3><p>Controles para evitar atos enganosos, vantagem indevida e prejuízos.</p><b>Saiba mais →</b></a><a class="card-s" href="/o-que-fazemos/avaliacao-conformidade/"><i><img src="/static/img/icone_conformidade_2.png" alt=""></i><h3>Avaliação de Conformidade</h3><p>Aderência e maturidade frente a leis, normas e frameworks.</p><b>Saiba mais →</b></a><a class="card-s" href="/servicos/alocacao-de-recursos/"><i><img src="/static/img/icone_alocacao_branco.png" alt=""></i><h3>Alocação de Recursos</h3><p>Profissionais e outsourcing para você focar no que é estratégico.</p><b>Saiba mais →</b></a><a class="card-s convite" href="mailto:contato@wayafortis.com.br"><h3>Não sabe por onde começar?</h3><p>Conte o seu cenário e indicamos o primeiro passo.</p><b>Escrever para a equipe →</b></a></div>
+<div class="grade"><a class="card-s" href="/o-que-fazemos/servicos-seguranca/"><i><img src="/static/img/icone_si_branco.png" alt=""></i><h3>Segurança da Informação</h3><p>CISO as a Service, SOC, consultoria, cibersegurança, continuidade e conscientização.</p><b>Saiba mais →</b></a><a class="card-s" href="/o-que-fazemos/servicos-tecnologia/"><i><img src="/static/img/icone_tecnologia_informacao_branco.png" alt=""></i><h3>Tecnologia da Informação</h3><p>Consultoria em TI e TI como serviço, da infraestrutura à manutenção.</p><b>Saiba mais →</b></a><a class="card-s" href="/o-que-fazemos/solucoes/"><i><img src="/static/img/icone_solucoes_branco.png" alt=""></i><h3>Soluções</h3><p>Plataformas em modelo SaaS para melhorar controles e conscientizar equipes.</p><b>Saiba mais →</b></a><a class="card-s" href="/o-que-fazemos/auditoria/"><i><img src="/static/img/icone_auditoria_branco.png" alt=""></i><h3>Auditorias</h3><p>Tecnologia, segurança, privacidade e contingência avaliadas com evidências.</p><b>Saiba mais →</b></a><a class="card-s" href="/o-que-fazemos/prevencao-a-fraudes/"><i><img src="/static/img/icone_prevencao_branco.png" alt=""></i><h3>Prevenção a Fraudes</h3><p>Controles para evitar atos enganosos, vantagem indevida e prejuízos.</p><b>Saiba mais →</b></a><a class="card-s" href="/o-que-fazemos/avaliacao-conformidade/"><i><img src="/static/img/icone_conformidade_2.png" alt=""></i><h3>Avaliação de Conformidade</h3><p>Aderência e maturidade frente a leis, normas e frameworks.</p><b>Saiba mais →</b></a><a class="card-s" href="/servicos/alocacao-de-recursos/"><i><img src="/static/img/icone_alocacao_branco.png" alt=""></i><h3>Alocação de Recursos</h3><p>Profissionais e outsourcing para você focar no que é estratégico.</p><b>Saiba mais →</b></a><a class="card-s convite" href="mailto:contato@wayafortis.com.br"><h3>Não sabe por onde começar?</h3><p>Conte o seu cenário e indicamos o primeiro passo.</p><b>Escrever para a equipe →</b></a></div>
 </div>
 </section>
 <section class="bloco claro">
@@ -327,7 +329,7 @@
           Sobre a Waya Fortis
         </p>
         <ul class="list-unstyled">
-          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/o-que-fazemos/solucoes-cherokee/">Soluções</a></li>
+          <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/o-que-fazemos/solucoes/">Soluções</a></li>
 <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/csirt/">CSIRT</a></li>
           <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/estatisticas-de-incidentes-brasil/">Estatística de Incidentes no Brasil</a></li>
 </ul>
