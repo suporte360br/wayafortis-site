@@ -239,13 +239,71 @@
 <div id="search-backdrop" class="search-backdrop d-none"></div>
         
         <main>
-            
-    <div class="container-fluid " id='root'>
-        
-
-    </div>
-
-        </main>
+<style>
+.wfs{color:#0B1920;background:#f5f7f9}
+.wfs .dentro{max-width:1100px;margin:0 auto;padding:0 24px}
+.wfs .topo{background:radial-gradient(circle at 85% 15%,rgba(0,143,114,.55),transparent 55%),#0B1920;color:#fff;padding:64px 0}
+.wfs h1{font-weight:800;font-size:clamp(2rem,5vw,3rem);color:#fff}
+.wfs .topo p{color:#dbe3e8;max-width:65ch;font-size:1.08rem}
+.wfs .bt{display:inline-block;border-radius:999px;padding:12px 28px;font-weight:700;text-decoration:none;background:#008F72;border:2px solid #008F72;color:#fff}
+.wfs .bt:hover{background:#00735c;color:#fff}
+.wfs .bloco{padding:48px 0}
+.wfs h2{font-weight:800;font-size:clamp(1.4rem,3vw,2rem);margin-bottom:18px}
+.wfs .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.wfs .grade div{background:#fff;border:1px solid #e3e7eb;border-top:5px solid #008F72;border-radius:14px;padding:18px 20px}
+.wfs h3{font-size:1.05rem;font-weight:800}
+.wfs .caixa{background:#fff;border:1px solid #e3e7eb;border-radius:16px;padding:28px;scroll-margin-top:110px}
+.wfs .campos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.wfs label{font-weight:700;font-size:.9rem;display:block}
+.wfs input[type=text],.wfs input[type=email],.wfs select,.wfs textarea{width:100%;border:1px solid #cfd5da;border-radius:10px;padding:10px 12px;margin-top:4px;font-weight:400}
+.wfs fieldset{margin:18px 0}.wfs legend{font-size:.9rem;font-weight:700}
+.wfs .tipos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:6px 18px}
+.wfs .tipos label{font-weight:400}
+.wfs .nota{font-size:.87rem;color:#4a565e}
+.wfs #wfs-aviso{color:#a12622;font-weight:700}
+</style>
+<div class="wfs">
+<section class="topo"><div class="dentro">
+<h1>CSIRT Waya Fortis</h1>
+<p>Equipe de resposta a incidentes de segurança da informação. Viu algo suspeito que envolva a Waya Fortis, seus clientes ou parceiros? Avise.</p>
+<a class="bt" href="#notificar">Notificar um incidente</a>
+</div></section>
+<section class="bloco"><div class="dentro">
+<h2>Missão</h2>
+<div class="grade"><div><h3>Preventiva</h3><p class="mb-0">Proteger a infraestrutura de tecnologia e os ativos de informação da Waya Fortis.</p></div><div><h3>Reativa</h3><p class="mb-0">Detectar, analisar e responder a incidentes de segurança da informação com eficácia e eficiência.</p></div><div><h3>Conscientização</h3><p class="mb-0">Orientar colaboradores, CSIRTs de clientes e a comunidade em geral.</p></div><div><h3>Contribuição</h3><p class="mb-0">Colaborar com a estatística nacional, reportando os incidentes ao CERT.br.</p></div></div>
+</div></section>
+<section class="dentro pb-5"><div class="caixa" id="notificar">
+<h2>Notificação de incidente</h2>
+<p class="nota">Ao clicar em “Preparar e-mail”, o seu aplicativo de e-mail abre com a mensagem pronta para <a href="mailto:contato@wayafortis.com.br">contato@wayafortis.com.br</a>. Revise, anexe as evidências, se houver, e envie. Não inclua senhas.</p>
+<form id="wfs-form">
+<div class="campos">
+<label>Nome *<input type="text" name="nome" required></label>
+<label>Empresa<input type="text" name="empresa"></label>
+<label>E-mail *<input type="email" name="email" required></label>
+<label>Perfil *<select name="perfil"><option>Cliente</option><option>Fornecedor</option><option>Parceiro</option><option>Órgão governamental</option><option>Público geral</option></select></label>
+</div>
+<fieldset><legend>Tipos de incidente *</legend><div class="tipos"><label><input type="checkbox" name="tipo" value="Ataque (DDoS e outros)"> Ataque (DDoS e outros)</label><label><input type="checkbox" name="tipo" value="Engenharia social (phishing, malware e outros)"> Engenharia social (phishing, malware e outros)</label><label><input type="checkbox" name="tipo" value="Privacidade (vazamento ou exposição de dados)"> Privacidade (vazamento ou exposição de dados)</label><label><input type="checkbox" name="tipo" value="Vulnerabilidade ou falha de configuração"> Vulnerabilidade ou falha de configuração</label><label><input type="checkbox" name="tipo" value="Violação de política ou processo"> Violação de política ou processo</label><label><input type="checkbox" name="tipo" value="Acesso não autorizado ou erro humano"> Acesso não autorizado ou erro humano</label><label><input type="checkbox" name="tipo" value="Segurança física"> Segurança física</label><label><input type="checkbox" name="tipo" value="Fraude"> Fraude</label><label><input type="checkbox" name="tipo" value="Incidente com colaboradores, parceiros ou clientes"> Incidente com colaboradores, parceiros ou clientes</label><label><input type="checkbox" name="tipo" value="Outros"> Outros</label></div></fieldset>
+<label>O que aconteceu, quando e como falar com você<textarea name="detalhes" rows="5" maxlength="1500"></textarea></label>
+<p id="wfs-aviso" role="alert" hidden>Marque pelo menos um tipo de incidente.</p>
+<p class="nota mt-3">Os dados informados são usados para tratar o incidente, conforme a <a href="/politica-de-privacidade/">política de privacidade</a>.</p>
+<button type="submit" class="bt">Preparar e-mail</button>
+</form>
+</div></section>
+</div>
+<script>
+(function () {
+  var form = document.getElementById('wfs-form');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = new FormData(form), tipos = d.getAll('tipo');
+    document.getElementById('wfs-aviso').hidden = tipos.length > 0;
+    if (!tipos.length) return;
+    var corpo = ['Nome: ' + d.get('nome'), 'Empresa: ' + d.get('empresa'), 'E-mail: ' + d.get('email'), 'Perfil: ' + d.get('perfil'), 'Tipos: ' + tipos.join('; '), '', d.get('detalhes')].join('\r\n');
+    location.href = 'mailto:contato@wayafortis.com.br?subject=' + encodeURIComponent('[CSIRT] Notificação de incidente') + '&body=' + encodeURIComponent(corpo);
+  });
+})();
+</script>
+</main>
 
         
 <footer >    
@@ -303,7 +361,7 @@
         <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/cookieconsent-config.js"></script>
         <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/header.js"></script>
         
-  <script nonce="NGINX_CSP_NONCE" type="module" crossorigin src="/static/js/csirt.js"></script>
+  
 
 
     </body>
