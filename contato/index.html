@@ -55,6 +55,7 @@
         
         
     <style id="wf-sem-servidor">#search-bar,#search-backdrop,#lawSearchForm,#verbeteSearchForm,#userMenu,[aria-label="Abrir busca"]{display:none!important}</style>
+<link rel="stylesheet" href="/static/css/wf.css?v=1">
 </head>
     <body>
 
@@ -213,7 +214,7 @@
               </svg>
             </button>
             <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userMenu">
-              <li><a class="dropdown-item" href="/area-restrita/">Colaboradores</a></li>
+              
               <li><a class="dropdown-item" href="#">Sistemas</a></li>
             </ul>
           </div>
@@ -238,11 +239,15 @@
 
 <div id="search-backdrop" class="search-backdrop d-none"></div>
         
-        <main>
-            
-  <div id="root"></div>
-
-        </main>
+        <main><div class="wf">
+<section class="topo"><div class="dentro"><small>Contato</small><h1>Vamos conversar</h1><p>Agende uma reunião e conheça o que a Waya Fortis pode fazer pela sua empresa.</p></div></section>
+<section class="bloco"><div class="dentro"><form class="caixa" data-assunto="[Contato] Pedido pelo site">
+<div class="campos"><label>Nome *<input type="text" name="nome" data-rotulo="Nome" required></label><label>Celular *<input type="tel" name="celular" data-rotulo="Celular" required placeholder="xx xxxxx-xxxx"></label><label>E-mail *<input type="email" name="email" data-rotulo="E-mail" required></label><label>Empresa<input type="text" name="empresa" data-rotulo="Empresa"></label></div>
+<label class="mb-3">Mensagem<textarea name="mensagem" data-rotulo="Mensagem" rows="6"></textarea></label>
+<button type="submit" class="bt">Enviar mensagem</button>
+<p class="nota mt-3 mb-0">Usamos os dados apenas para responder, conforme a <a href="/politica-de-privacidade/">Política de Privacidade</a>. O envio é feito pelo seu programa de e-mail; se preferir, escreva direto para <a href="mailto:contato@wayafortis.com.br">contato@wayafortis.com.br</a>.</p><p role="status" class="fw-bold mt-2 mb-0"></p>
+</form></div></section>
+</div></main>
 
         
 <footer >    
@@ -300,8 +305,9 @@
         <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/cookieconsent-config.js"></script>
         <script nonce="NGINX_CSP_NONCE" type="module" src="/static/js/header.js"></script>
         
-  <script nonce="NGINX_CSP_NONCE" type="module" crossorigin src="/static/js/contactus.js"></script>
+  
 
 
-    </body>
+    <script src="/static/js/wf-form.js" defer></script>
+</body>
 </html>

@@ -16,14 +16,13 @@
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">             
         <link rel="icon" href="/favicon.ico" sizes="any" /><link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-        <title>Apresentação Zero Trust - Waya Fortis</title>        
+        <title>Zero Trust (ZTNA) - Waya Fortis</title>        
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="author" content="Waya Fortis">        
         
         
             <meta property="og:type" content="website" />
-            <meta name="description" content="Zero Trust: a segurança corporativa repensada. Nenhum acesso é confiável por padrão, cada usuário e dispositivo é verificado continuamente. Proteja seus dados agora!
-">
+            <meta name="description" content="Nenhum usuário, dispositivo ou aplicação é confiável por padrão: cada acesso é verificado pelo contexto e liberado só para o necessário.">
             <meta property="og:description" content="Zero Trust: a segurança corporativa repensada. Nenhum acesso é confiável por padrão, cada usuário e dispositivo é verificado continuamente. Proteja seus dados agora!
 ">
             <meta property="og:image" content="/static/img/wayafortis-logo-branco.svg">
@@ -57,6 +56,7 @@
         
         
     <style id="wf-sem-servidor">#search-bar,#search-backdrop,#lawSearchForm,#verbeteSearchForm,#userMenu,[aria-label="Abrir busca"]{display:none!important}</style>
+<link rel="stylesheet" href="/static/css/wf.css?v=1">
 </head>
     <body>
 
@@ -215,7 +215,7 @@
               </svg>
             </button>
             <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userMenu">
-              <li><a class="dropdown-item" href="/area-restrita/">Colaboradores</a></li>
+              
               <li><a class="dropdown-item" href="#">Sistemas</a></li>
             </ul>
           </div>
@@ -240,49 +240,13 @@
 
 <div id="search-backdrop" class="search-backdrop d-none"></div>
         
-        <main>
-            
-  <div class="pdf-wrap">
-    <div id="pdf-skeleton" class="pdf-skeleton" aria-hidden="true"></div>
-
-    <!-- Lazy real: src só é atribuído quando entra em viewport -->
-    <iframe
-      id="pdf-container"
-      title="Apresentação Zero Trust - Waya Fortis"
-      allowfullscreen
-      loading="lazy"
-      src="about:blank"
-      aria-describedby="pdf-help"
-      data-src="/static/pdfjs/web/viewer.html?file=/static/pdf/Apresenta%C3%A7%C3%A3o_Servi%C3%A7o%20Cherokee%20-%20Zero%20Trust_v1.1.pdf#zoom=page-width&disableAutoFetch=true&disableStream=false">
-    </iframe>
-
-    <p id="pdf-help" class="visually-hidden">
-      Use as setas do teclado para navegar; Ctrl/Cmd + ou - para zoom.
-    </p>
-
-    <div id="pdf-error" class="pdf-error" role="alert">
-      <p><strong>Não foi possível carregar o PDF.</strong></p>
-      <p>Tente abrir em uma nova aba:</p>
-      <p>
-        <a id="pdf-direct-link"
-           href="/static/pdfjs/web/viewer.html?file=/static/pdf/Apresenta%C3%A7%C3%A3o_Servi%C3%A7o%20Cherokee%20-%20Zero%20Trust_v1.1.pdf#zoom=page-width&disableAutoFetch=true&disableStream=false"
-           target="_blank" rel="noopener">Abrir o PDF</a>
-      </p>
-    </div>
-
-    <noscript>
-      <iframe
-        style="width:100%;min-height:80vh;border:0"
-        src="/static/pdfjs/web/viewer.html?file=/static/pdf/Apresenta%C3%A7%C3%A3o_Servi%C3%A7o%20Cherokee%20-%20Zero%20Trust_v1.1.pdf#zoom=page-width&disableAutoFetch=true&disableStream=false"
-        title="Apresentação Zero Trust - Waya Fortis"
-        allowfullscreen>
-      </iframe>
-    </noscript>
-  </div>
-
-  <script nonce="NGINX_CSP_NONCE" type="text/javascript" src="/static/js/pdf.js"></script>
-
-        </main>
+        <main><div class="wf">
+<section class="topo"><div class="dentro"><small>Nunca confie, sempre verifique</small><h1>Zero Trust (ZTNA)</h1><p>Nenhum usuário, dispositivo ou aplicação é confiável por padrão: cada acesso é verificado pelo contexto e liberado só para o necessário.</p></div></section>
+<section class="bloco"><div class="dentro"><h2>O que entregamos</h2><ul class="lista"><li>Autenticação forte com MFA e SSO</li><li>Acesso por aplicação, não à rede inteira</li><li>Microssegmentação</li><li>Avaliação de dispositivo, local e risco</li><li>Sessões monitoradas e revogáveis</li></ul></div></section>
+<section class="bloco claro"><div class="dentro"><h2>O que sua empresa ganha</h2><div class="grade"><div class="cartao"><h3>Menos movimentação lateral</h3></div><div class="cartao"><h3>Alternativa ou complemento à VPN</h3></div><div class="cartao"><h3>Mais visibilidade</h3></div></div>
+<p class="nota mt-3">Referências: NIST SP 800-207.</p></div></section>
+<section class="chamada"><div class="dentro"><h2>Vamos conversar sobre Zero Trust?</h2><p>Conte o seu cenário e indicamos o primeiro passo.</p><a class="bt" href="mailto:contato@wayafortis.com.br?subject=Zero%20Trust%20(ZTNA)">contato@wayafortis.com.br</a></div></section>
+</div></main>
 
         
 <footer >    
