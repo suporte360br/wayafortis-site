@@ -263,7 +263,17 @@
 .wfsl .barra button:disabled{opacity:.4}
 .wfsl .barra span{margin:0 auto;font-weight:700}
 .wfsl .prog{height:4px;background:#e3e7eb}.wfsl .prog i{display:block;height:100%;background:#008F72;width:0;transition:width .25s}
-.wfsl .palco:fullscreen{border-radius:0}.wfsl .palco:fullscreen .s{height:auto;flex:1;font-size:1.25rem;padding:6vh 8vw}
+.wfsl .palco.cheia{position:fixed;top:0;left:0;right:0;bottom:0;height:100dvh;z-index:100000;border-radius:0;border:0}
+.wfsl .palco.cheia .slides{flex:1;min-height:0;display:flex;flex-direction:column}
+.wfsl .palco.cheia .s{flex:1;height:auto;min-height:0;font-size:clamp(1.05rem,2.6vh,1.8rem);padding:5vh max(6vw,calc((100% - 1300px)/2))}
+.wfsl .palco.cheia .js .s.on{display:flex;flex-direction:column;justify-content:safe center;align-items:stretch}
+.wfsl .palco.cheia .js .s.capa.on{align-items:flex-start}
+.wfsl .palco.cheia .s>*{flex-shrink:0}
+.wfsl .palco.cheia h2{font-size:clamp(1.8rem,5vh,3.2rem)}
+.wfsl .palco.cheia .capa h2{font-size:clamp(2.2rem,8vh,5rem)}
+.wfsl .palco.cheia .capa img{width:min(36vw,420px)}
+.wfsl .palco.cheia h3{font-size:1.15em}
+.wfsl .palco.cheia .indice button{font-size:.8em}
 @media (max-width:600px){.wfsl .s{padding:22px 18px;height:70vh}.wfsl .barra button{padding:7px 12px}}
 </style>
 <div class="wfsl">
@@ -324,9 +334,18 @@
   voltar.addEventListener('click', function () { ir(n - 1); });
   avancar.addEventListener('click', function () { ir(n + 1); });
   raiz.querySelectorAll('[data-ir]').forEach(function (b) { b.addEventListener('click', function () { ir(+b.dataset.ir); }); });
-  raiz.querySelector('[data-tela]').addEventListener('click', function () {
-    if (document.fullscreenElement) document.exitFullscreen(); else raiz.querySelector('.palco').requestFullscreen();
-  });
+  var palco = raiz.querySelector('.palco'), tela = raiz.querySelector('[data-tela]');
+  function cheia(sim) {
+    palco.classList.toggle('cheia', sim);
+    document.documentElement.style.overflow = sim ? 'hidden' : '';
+    tela.textContent = sim ? 'Sair da tela cheia' : 'Tela cheia';
+    // além de cobrir a janela, pede a tela cheia do navegador, quando ele permite
+    if (sim && palco.requestFullscreen) palco.requestFullscreen().catch(function () {});
+    if (!sim && document.fullscreenElement) document.exitFullscreen();
+  }
+  tela.addEventListener('click', function () { cheia(!palco.classList.contains('cheia')); });
+  document.addEventListener('fullscreenchange', function () { if (!document.fullscreenElement) cheia(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') cheia(false); });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'ArrowRight' || e.key === 'PageDown') ir(n + 1);
     if (e.key === 'ArrowLeft' || e.key === 'PageUp') ir(n - 1);
