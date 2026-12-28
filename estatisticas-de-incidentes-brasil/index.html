@@ -239,78 +239,97 @@
 <div id="search-backdrop" class="search-backdrop d-none"></div>
         
         <main>
-            
-    <div class="container-fluid" >
-        
-        
-        <div class="pt-5 ps-5 pe-5 pb-5">
-            <div class="d-flex justify-content-center align-items-center mb-5">
-                <h1 class="page-title mb-0">Estatísticas de Incidentes no Brasil em 2025</h1>
-            </div>
-            
-            <div class="row align-items-center justify-content-center mb-5">
-                
-                <div class="col-md-4 d-flex flex-column justify-content-center align-items-center"> 
-                    <p class="stat-number">19.461</p>
-                    <div class="d-flex">
-                        <img src="/static/img/mouse.svg" alt="Ícone de mouse" title="Ícone de mouse" class="me-1"/>
-                        <h2 class="page-title-h2 mb-0">DDoS</h2>     
-                    </div>
-                    
-                </div>
-                <div class="col-md-4 d-flex flex-column justify-content-center align-items-center"> 
-                    <p class="stat-number">5.159</p>
-                    <div class="d-flex">
-                        <img src="/static/img/world.svg" alt="Ícone de mundo" title="Ícone de mundo" class="me-1"/>
-                        <h2 class="page-title-h2 mb-0">Web</h2>     
-                    </div> 
-                    
-                </div>
-                <div class="col-md-4 d-flex flex-column justify-content-center align-items-center"> 
-                    <p class="stat-number">1.677</p>
-                    <div class="d-flex">
-                        <img src="/static/img/fullscreen.svg" alt="Ícone de setas fullscreen" title="Ícone de setas fullscreen" class="me-1"/>
-                        <h2 class="page-title-h2 mb-0">Outros</h2>     
-                    </div>  
-                    
-                </div>   
-            </div>
-            <div class="row justify-content-center align-items-center mb-5"> 
-                <div class="col-md-4 d-flex flex-column justify-content-center align-items-center"> 
-                    <p class="stat-number">2.177</p>
-                    <div class="d-flex">
-                        <img src="/static/img/shield.svg" alt="Ícone de escudo" title="Ícone de escudo" class="me-1"/>
-                        <h2 class="page-title-h2 mb-0">Invasão</h2>     
-                    </div> 
-                    
-                </div>
-                <div class="col-md-4 d-flex flex-column justify-content-center align-items-center"> 
-                    <p class="stat-number">227.404</p>
-                    <div class="d-flex">
-                        <img src="/static/img/binoculars.svg" alt="Ícone de binóculos" title="Ícone de binóculos" class="me-1"/>
-                        <h2 class="page-title-h2 mb-0">Scan</h2>     
-                    </div> 
-                
-                </div>
-                <div class="col-md-4 d-flex flex-column justify-content-center align-items-center"> 
-                    <p class="stat-number">13.454</p>
-                    <div class="d-flex">
-                        <img src="/static/img/emoji-frown.svg" alt="Ícone de rosto triste" title="Ícone de rosto triste" class="me-1"/>
-                        <h2 class="page-title-h2 mb-0">Fraude</h2>     
-                    </div> 
-                    
-                </div>   
-            </div>
-            <div class="d-flex justify-content-center align-items-center mt-5 mb-0">
-                <p class="mb-0"><b>Fonte:</b> CERT.br - <a href="https://stats.cert.br/incidentes" target="_blank">https://stats.cert.br/incidentes</a></p>
-            </div>                    
-        </div>
-        
-            
-        
-    </div>
-
-        </main>
+<style>
+.wfi{color:#0B1920;background:#f5f7f9}
+.wfi .topo{background:radial-gradient(circle at 85% 15%,rgba(0,143,114,.55),transparent 55%),#0B1920;color:#fff;padding:56px 24px}
+.wfi .topo>div,.wfi .corpo{max-width:1100px;margin:0 auto}
+.wfi h1{font-weight:800;font-size:clamp(1.9rem,4.6vw,2.8rem);color:#fff}
+.wfi .topo p{color:#dbe3e8;margin:0;max-width:70ch}
+.wfi .corpo{padding:28px 24px 56px}
+.wfi .anos{display:flex;gap:8px;margin-bottom:20px}
+.wfi .anos button{border:1px solid #008F72;background:#fff;color:#00735c;border-radius:999px;padding:7px 22px;font-weight:700}
+.wfi .anos button[aria-pressed=true]{background:#008F72;color:#fff}
+.wfi .total{background:#0B1920;color:#fff;border-radius:16px;padding:24px 28px;margin-bottom:18px}
+.wfi .total b{display:block;font-size:clamp(2.4rem,7vw,4rem);line-height:1.1;color:#35d0ad}
+.wfi .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.wfi .c{background:#fff;border:1px solid #e3e7eb;border-radius:16px;padding:20px 22px}
+.wfi .c h2{font-size:1rem;font-weight:800;text-transform:uppercase;color:#00735c;margin:0}
+.wfi .c strong{display:block;font-size:2.1rem;font-weight:800}
+.wfi .barra{display:block;height:8px;border-radius:8px;background:#e6f5f1;overflow:hidden}
+.wfi .barra i{display:block;height:100%;background:#008F72}
+.wfi .c em{display:block;font-style:normal;font-size:.85rem;color:#4a565e;margin-top:6px}
+.wfi .c p{font-size:.9rem;color:#4a565e;margin:10px 0 0}
+.wfi h3{font-weight:800;font-size:1.5rem;margin:44px 0 14px}
+.wfi .destaques{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.wfi .destaques div{background:#e6f5f1;border-radius:14px;padding:18px 22px}
+.wfi .destaques b{display:block;font-size:1.7rem;color:#00735c}
+.wfi .hist{background:#fff;border:1px solid #e3e7eb;border-radius:16px;padding:20px 22px}
+.wfi .l{display:grid;grid-template-columns:3.2em 1fr 6em;gap:10px;align-items:center;margin:7px 0;font-size:.9rem}
+.wfi .l i{display:block;height:14px;border-radius:8px;background:#BFC5CC}
+.wfi .l.atual i{background:#008F72}
+.wfi .l span:last-child{text-align:right;font-weight:700}
+.wfi .fonte{font-size:.88rem;color:#4a565e;margin-top:24px}
+</style>
+<div class="wfi">
+<div class="topo"><div><h1>Incidentes de segurança no Brasil</h1><p>Notificações de incidentes recebidas pelo CERT.br, o grupo de resposta a incidentes para a internet no país.</p></div></div>
+<div class="corpo">
+<div class="anos" aria-label="Escolha o ano"><button type="button" data-ano="2025" aria-pressed="true">2025</button><button type="button" data-ano="2026" aria-pressed="false">2026 (até nov.)</button></div>
+<div class="painel" data-ano="2025">
+<div class="total"><b>470.885</b><span>notificações de janeiro a dezembro de 2025</span></div>
+<div class="grade"><div class="c"><h2>Scan</h2><strong>393.919</strong>
+<span class="barra"><i style="width:83.7%"></i></span>
+<em>83,7% do total</em><p>Varreduras em redes para descobrir computadores ativos e serviços vulneráveis.</p></div><div class="c"><h2>DoS</h2><strong>26.418</strong>
+<span class="barra"><i style="width:5.6%"></i></span>
+<em>5,6% do total</em><p>Negação de serviço: equipamentos usados para derrubar ou degradar sistemas.</p></div><div class="c"><h2>Fraude</h2><strong>24.030</strong>
+<span class="barra"><i style="width:5.1%"></i></span>
+<em>5,1% do total</em><p>Tentativas de obter vantagem indevida, como phishing e malware voltado a golpes.</p></div><div class="c"><h2>Web</h2><strong>19.965</strong>
+<span class="barra"><i style="width:4.2%"></i></span>
+<em>4,2% do total</em><p>Ataques que visam comprometer servidores e aplicações web.</p></div><div class="c"><h2>Invasão</h2><strong>3.729</strong>
+<span class="barra"><i style="width:1.0%"></i></span>
+<em>0,8% do total</em><p>Ataques bem-sucedidos, com acesso não autorizado a um computador ou rede.</p></div><div class="c"><h2>Outros</h2><strong>2.824</strong>
+<span class="barra"><i style="width:1.0%"></i></span>
+<em>0,6% do total</em><p>Notificações que não se enquadram nas categorias anteriores.</p></div></div>
+</div>
+<div class="painel" data-ano="2026" hidden>
+<div class="total"><b>549.162</b><span>notificações de janeiro a novembro de 2026 (parcial)</span></div>
+<div class="grade"><div class="c"><h2>Scan</h2><strong>377.471</strong>
+<span class="barra"><i style="width:68.7%"></i></span>
+<em>68,7% do total</em><p>Varreduras em redes para descobrir computadores ativos e serviços vulneráveis.</p></div><div class="c"><h2>DoS</h2><strong>120.647</strong>
+<span class="barra"><i style="width:22.0%"></i></span>
+<em>22,0% do total</em><p>Negação de serviço: equipamentos usados para derrubar ou degradar sistemas.</p></div><div class="c"><h2>Fraude</h2><strong>26.248</strong>
+<span class="barra"><i style="width:4.8%"></i></span>
+<em>4,8% do total</em><p>Tentativas de obter vantagem indevida, como phishing e malware voltado a golpes.</p></div><div class="c"><h2>Web</h2><strong>14.843</strong>
+<span class="barra"><i style="width:2.7%"></i></span>
+<em>2,7% do total</em><p>Ataques que visam comprometer servidores e aplicações web.</p></div><div class="c"><h2>Invasão</h2><strong>3.279</strong>
+<span class="barra"><i style="width:1.0%"></i></span>
+<em>0,6% do total</em><p>Ataques bem-sucedidos, com acesso não autorizado a um computador ou rede.</p></div><div class="c"><h2>Outros</h2><strong>6.674</strong>
+<span class="barra"><i style="width:1.2%"></i></span>
+<em>1,2% do total</em><p>Notificações que não se enquadram nas categorias anteriores.</p></div></div>
+</div>
+<h3>O que mudou em 2026</h3>
+<div class="destaques">
+<div><b>+16,6%</b>no total: os onze primeiros meses de 2026 já superam o ano de 2025 inteiro.</div>
+<div><b>4,6 vezes</b>mais notificações de negação de serviço (DoS) que em todo o ano de 2025.</div>
+<div><b>26.248</b>notificações de fraude até novembro, acima das 24.030 de 2025.</div>
+</div>
+<h3>Evolução desde 2015</h3>
+<div class="hist"><div class="l"><span>2015</span><span><i style="width:91.6%"></i></span><span>722.205</span></div><div class="l"><span>2016</span><span><i style="width:78.4%"></i></span><span>618.343</span></div><div class="l"><span>2017</span><span><i style="width:100.0%"></i></span><span>788.674</span></div><div class="l"><span>2018</span><span><i style="width:80.8%"></i></span><span>637.443</span></div><div class="l"><span>2019</span><span><i style="width:98.2%"></i></span><span>774.850</span></div><div class="l"><span>2020</span><span><i style="width:67.3%"></i></span><span>531.039</span></div><div class="l"><span>2021</span><span><i style="width:58.0%"></i></span><span>457.270</span></div><div class="l"><span>2022</span><span><i style="width:61.1%"></i></span><span>481.652</span></div><div class="l"><span>2023</span><span><i style="width:78.8%"></i></span><span>621.537</span></div><div class="l"><span>2024</span><span><i style="width:65.5%"></i></span><span>516.556</span></div><div class="l atual"><span>2025</span><span><i style="width:59.7%"></i></span><span>470.885</span></div><div class="l atual"><span>2026*</span><span><i style="width:69.6%"></i></span><span>549.162</span></div>
+<small>* 2026 até novembro.</small></div>
+<p class="fonte">Fonte: CERT.br, <a href="https://stats.cert.br/incidentes/" target="_blank" rel="noopener noreferrer">stats.cert.br/incidentes</a>, consultada em 28/12/2026. As notificações são voluntárias e não representam todos os incidentes ocorridos no país.</p>
+</div>
+</div>
+<script>
+(function () {
+  var botoes = document.querySelectorAll('.wfi .anos button');
+  botoes.forEach(function (b) {
+    b.addEventListener('click', function () {
+      botoes.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      document.querySelectorAll('.wfi .painel').forEach(function (p) { p.hidden = p.dataset.ano !== b.dataset.ano; });
+    });
+  });
+})();
+</script>
+</main>
 
         
 <footer >    
@@ -326,6 +345,8 @@
           <li class="d-flex align-items-center"><img class="me-2 footer-row" loading="lazy" height="10px" src="/static/img/right-arrow.png" alt="Ícone Mapa"/><a class="footer-link" href="/estatisticas-de-incidentes-brasil/">Estatística de Incidentes no Brasil</a></li>
 </ul>
       </div>  
+      </div>
+    <div class="col-md-4 ps-4 pe-4">
       <div class="link-container">
         <p class="footer-title mb-2">
           Sobre o Site
