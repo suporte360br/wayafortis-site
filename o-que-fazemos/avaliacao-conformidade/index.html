@@ -55,6 +55,7 @@
         
         
     <style id="wf-sem-servidor">#search-bar,#search-backdrop,#lawSearchForm,#verbeteSearchForm,#userMenu,[aria-label="Abrir busca"]{display:none!important}</style>
+<link rel="stylesheet" href="/static/css/servicos.css">
 </head>
     <body>
 
@@ -121,7 +122,7 @@
               <li><a class="dropdown-item" href="/servicos/alocacao-de-recursos/">Alocação de Recursos</a></li>
               <li><a class="dropdown-item" href="/o-que-fazemos/auditoria/">Auditorias</a></li>
               <li><a class="dropdown-item" href="/o-que-fazemos/prevencao-a-fraudes/">Prevenção</a></li>
-              <li><a class="dropdown-item" href="/solucoes/avalia%C3%A7%C3%A3o-de-conformidade/">Avaliação de Conformidade</a></li>
+              <li><a class="dropdown-item" href="/o-que-fazemos/avaliacao-conformidade/">Avaliação de Conformidade</a></li>
             </ul>
           </li>
 
@@ -238,27 +239,29 @@
 
 <div id="search-backdrop" class="search-backdrop d-none"></div>
         
-        <main>
+        <main class="wfs">
             
     <div class="container-fluid ">
         <div class="pt-5 ps-5 pe-5">
 
             <div class="services-grid me-5">
                 <div class="service-card fade-in">
-                    <div class="d-flex align-items-center">
-                        <div class="service-icon">📊</div>
+<div class="wfs-hero"><div class="d-flex align-items-center">
+                        <div class="service-icon"><img src="/static/img/icone_conformidade_2.png" width="48" alt=""></div>
                         <h1 class="service-title ms-3">Avaliação de conformidade</h1>
                     </div>                
 
-                    <p class="mt-4">A avaliação de conformidade em segurança da informação, tecnologia, privacidade e prevenção à fraudes é um processo essencial para garantir que as políticas, controles e práticas de uma organização estejam alinhados aos requisitos regulatórios, normas técnicas e melhores práticas de mercado.</p> 
+                    <p class="mt-4">A avaliação de conformidade em segurança da informação, tecnologia, privacidade e prevenção a fraudes é um processo essencial para garantir que as políticas, controles e práticas de uma organização estejam alinhados aos requisitos regulatórios, normas técnicas e melhores práticas de mercado.</p> 
                     <p>Esse processo envolve etapas estruturadas que asseguram a integridade, a confidencialidade e a disponibilidade das informações, além de fortalecer a resiliência organizacional.</p>
                     
-                    <h2 class="page-title-h2 mt-4">Objetivos da Avaliação de Conformidade</h2>
+                    </div>
+<div class="wfs-corpo">
+<h2 class="page-title-h2 mt-4">Objetivos da Avaliação de Conformidade</h2>
                     <ul>
                         <li class="mt-3"><b>Segurança da Informação:</b> Verificar a aderência a normas e padrões reconhecidos internacionalmente, como ISO/IEC 27001 e NIST, assegurando a gestão eficaz da segurança da informação.</li>
                         <li class="mt-2"><b>Tecnologia:</b> Garantir que a infraestrutura tecnológica esteja atualizada, segura e protegida contra acessos não autorizados, vulnerabilidades e ataques cibernéticos.</li>
                         <li class="mt-2"><b>Privacidade:</b> Avaliar o cumprimento de legislações de proteção de dados, como GDPR e LGPD, assegurando que o tratamento de dados pessoais ocorra de forma segura, ética e legal.</li>
-                        <li class="mt-2"><b>Prevenção à Fraudes:</b> Implementar e revisar controles internos que permitam detectar, mitigar e prevenir atividades fraudulentas, reduzindo riscos financeiros e impactos reputacionais.</li>
+                        <li class="mt-2"><b>Prevenção a Fraudes:</b> Implementar e revisar controles internos que permitam detectar, mitigar e prevenir atividades fraudulentas, reduzindo riscos financeiros e impactos reputacionais.</li>
                     </ul>
 
                     <h2 class="page-title-h2 mt-4">Componentes da Avaliação de Conformidade</h2>
@@ -280,6 +283,7 @@
                     <p>Implementar um programa abrangente de avaliação de conformidade não só fortalece as defesas contra ameaças externas e internas, mas também suporta a sustentabilidade do negócio a longo prazo.</p>
                     
                 </div>
+</div>
                 
             </div>            
             
@@ -287,7 +291,8 @@
 
     </div>
 
-        </main>
+        <div class="wfs-cta"><h2>Quer conversar sobre o que a sua empresa precisa?</h2><a href="/contato/">Fale conosco</a></div>
+</main>
 
         
 <footer >    

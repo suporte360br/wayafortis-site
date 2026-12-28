@@ -1,0 +1,36 @@
+/* Páginas "O que fazemos" */
+main.wfs{color:#0B1920;padding-bottom:0}
+main.wfs .container-fluid,main.wfs .pt-5.ps-5.pe-5,main.wfs section.services{padding:0!important;margin:0;max-width:none}
+main.wfs .fade-in{opacity:1!important;transform:none;animation:none}
+main.wfs .section-header,main.wfs .wfs-hero{background:radial-gradient(circle at 88% 10%,rgba(0,143,114,.5),transparent 55%),#0B1920;color:#fff;padding:64px max(24px,calc((100% - 1100px)/2)) 56px;margin:0!important;text-align:left}
+main.wfs .wfs-hero h1.service-title{margin-left:20px!important}
+main.wfs .section-header *,main.wfs .wfs-hero *{color:#fff!important}
+main.wfs .section-header p,main.wfs .wfs-hero p{color:#dbe3e8!important;max-width:74ch;margin-top:12px}
+main.wfs .section-header h1,main.wfs .wfs-hero h1{font-size:clamp(2rem,4.5vw,3rem)!important;font-weight:800;margin:0!important;text-align:left}
+main.wfs .wfs-hero h1.service-title{margin-left:20px!important}
+main.wfs .section-header h2{font-size:1.25rem;font-weight:600;border:0;padding:0}
+main.wfs .wfs-hero .service-icon{background:rgba(255,255,255,.12);border-radius:16px;width:78px;height:78px;display:flex;align-items:center;justify-content:center;flex:0 0 78px}
+main.wfs h2.vertical-text{display:none}
+main.wfs .services-grid{margin:0!important;padding:0;display:block}
+/* páginas com cartões de serviços */
+main.wfs section.services .services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;max-width:1100px;margin:40px auto!important;padding:0 24px}
+main.wfs a.service-card,main.wfs section.services .service-card{display:block;background:#fff;border:1px solid #e3e7eb;border-radius:16px;padding:24px;text-decoration:none;color:#0B1920;transition:transform .2s,box-shadow .2s,border-color .2s;box-shadow:none;width:auto;max-width:none;margin:0}
+main.wfs a.service-card:hover{transform:translateY(-4px);border-color:#008F72;box-shadow:0 14px 30px rgba(11,25,32,.12)}
+main.wfs section.services .service-icon{background:#0B1920;border-radius:12px;width:58px;height:58px;display:flex;align-items:center;justify-content:center;flex:0 0 58px}
+main.wfs section.services .service-icon img{max-width:36px;max-height:36px;object-fit:contain}
+main.wfs section.services .service-title{font-size:1.08rem;font-weight:700;color:#0B1920;margin-bottom:0}
+main.wfs section.services .service-description{color:#56636d;font-size:.93rem;margin:14px 0 0}
+/* páginas de texto */
+main.wfs div.services-grid>.service-card{background:none;border:0;box-shadow:none;padding:0;margin:0;max-width:none;width:auto;transform:none}
+main.wfs .wfs-corpo{max-width:1100px;margin:0 auto;padding:24px 24px 8px}
+main.wfs .wfs-corpo h2,main.wfs .wfs-corpo p>b.page-title-h2{display:block;font-size:1.4rem;font-weight:800;color:#0B1920;border-left:5px solid #008F72;padding-left:12px;margin:40px 0 14px!important;text-align:left}
+main.wfs .wfs-corpo h3{font-size:1.08rem;font-weight:700;margin:0 0 8px!important;color:#0B1920}
+main.wfs .wfs-corpo p>b{color:#00735c}
+main.wfs .wfs-corpo ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:12px 0}
+main.wfs .wfs-corpo li{background:#fff;border:1px solid #e3e7eb;border-top:3px solid #008F72;border-radius:12px;padding:16px 18px;margin:0!important;font-size:.95rem}
+main.wfs .wfs-corpo ol{list-style:none;padding:0;display:block}
+main.wfs .wfs-corpo ol>li{border-top:1px solid #e3e7eb;border-left:5px solid #008F72;padding:22px 24px;margin:0 0 16px!important}
+main.wfs .wfs-corpo ol li li{background:#f4f6f8;border:0;border-radius:10px}
+main.wfs .wfs-cta{background:#0B1920;color:#fff;text-align:center;padding:52px 24px;margin-top:40px}
+main.wfs .wfs-cta h2{color:#fff;font-weight:800;font-size:clamp(1.3rem,3vw,1.8rem);border:0;padding:0}
+main.wfs .wfs-cta a{display:inline-block;margin-top:12px;background:#008F72;color:#fff;font-weight:700;border-radius:999px;padding:12px 30px;text-decoration:none}
