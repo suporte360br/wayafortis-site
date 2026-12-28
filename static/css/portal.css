@@ -991,13 +991,13 @@ header .wf-cta:hover{background:#008F72;color:#fff}
 /* retangulos de Servicos e Solucoes */
 @media (min-width:992px){
 header .navbar-nav li.wf-mega{position:static}
-header .navbar-nav li.wf-mega .dropdown-menu{left:0;right:0;margin:0 auto;width:calc(100% - 32px);max-width:1100px;padding:0;border:0;border-radius:16px;overflow:hidden;background:#24414a;grid-template-columns:repeat(4,1fr);gap:1px}
+header .navbar-nav li.wf-mega .dropdown-menu{left:0;right:0;margin:0 auto;width:calc(100% - 32px);max-width:1100px;padding:0;border:0;border-radius:16px;overflow:hidden;background:#35d0ad;grid-template-columns:repeat(4,1fr);gap:1px}
 header .navbar-nav li.wf-mega .dropdown-menu.show{display:grid}
 header .navbar-nav li.wf-mega .dropdown-menu li{display:flex}
 }
-header .navbar-nav li.wf-mega .dropdown-item{flex:1;width:100%;display:block;border-radius:0;background:#0B1920!important;color:#fff!important;padding:20px 22px}
+header .navbar-nav li.wf-mega .dropdown-item{flex:1;width:100%;display:block;border-radius:0;background:#00735c!important;color:#fff!important;padding:20px 22px}
 header .navbar-nav li.wf-mega .dropdown-item strong{display:block;font-size:1rem}
-header .navbar-nav li.wf-mega .dropdown-item span{display:block;font-size:.85rem;font-weight:400;color:#c9d3d9;margin-top:4px;line-height:1.4}
-header .navbar-nav li.wf-mega .dropdown-item:hover,header .navbar-nav li.wf-mega .dropdown-item:focus,header .navbar-nav li.wf-mega .dropdown-item.active,header .navbar-nav li.wf-mega .dropdown-item[aria-current]{background:#00735c!important;color:#fff!important}
-header .navbar-nav li.wf-mega .dropdown-item:hover span{color:#fff}
+header .navbar-nav li.wf-mega .dropdown-item span{display:block;font-size:.85rem;font-weight:400;color:#e6f5f1;margin-top:4px;line-height:1.4}
+header .navbar-nav li.wf-mega .dropdown-item:hover,header .navbar-nav li.wf-mega .dropdown-item:focus,header .navbar-nav li.wf-mega .dropdown-item.active,header .navbar-nav li.wf-mega .dropdown-item[aria-current]{background:#fff!important;color:#00735c!important}
+header .navbar-nav li.wf-mega .dropdown-item:hover span,header .navbar-nav li.wf-mega .dropdown-item:focus span,header .navbar-nav li.wf-mega .dropdown-item[aria-current] span,header .navbar-nav li.wf-mega .dropdown-item.active span{color:#4a565e}
 @media (max-width:991px){header .navbar-nav li.wf-mega .dropdown-menu{padding:6px;border:0}header .navbar-nav li.wf-mega .dropdown-menu li{margin-bottom:4px}header .navbar-nav li.wf-mega .dropdown-item{border-radius:10px;padding:12px 16px}}
