@@ -204,7 +204,7 @@
 <p><strong>Como Funciona o DMARC</strong></p>
 <ol>
 <li><strong>Publicação de Políticas DMARC</strong>: O proprietário do domínio publica um registro DMARC no DNS, especificando como os e-mails que falham nas verificações SPF e DKIM devem ser tratados (rejeitar, quarentena ou nenhuma ação).</li>
-<li><strong>Verificação DMARC</strong>: Quando um servidor de e-mail recebe uma mensagem, ele verifica se o e-mail passa nas políticas SPF e DKIM e aplica a política DMARC correspondente.</li>
+<li><strong>Verificação DMARC</strong>: Quando um servidor de e-mail recebe uma mensagem, ele verifica se a mensagem passa em SPF ou em DKIM, com domínio alinhado ao do remetente visível. Se nenhum dos dois passar, aplica a política publicada.</li>
 <li><strong>Relatórios DMARC</strong>: O DMARC também fornece relatórios que ajudam os proprietários de domínios a monitorar e entender o desempenho das políticas de autenticação de e-mail.</li>
 </ol>
 <p><strong>Benefícios do DMARC</strong></p>

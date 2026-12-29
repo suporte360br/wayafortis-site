@@ -6,6 +6,6 @@
 <rect x="72" y="340" width="90" height="8" rx="4" fill="#00B08D"/>
 <g font-family="Montserrat,'Segoe UI',Arial,sans-serif" fill="#fff">
 <text x="72" y="432" font-size="62" font-weight="800">CSIRT: Computer Security</text>
-<text x="72" y="505" font-size="62" font-weight="800">Incidente Response Team</text>
+<text x="72" y="505" font-size="62" font-weight="800">Incident Response Team</text>
 <text x="72" y="567" font-size="26" font-weight="700" letter-spacing="7" fill="#BFC5CC">WAYA FORTIS</text></g>
 </svg>

@@ -187,7 +187,7 @@ Ferramentas de recuperação forense, muitas delas acessíveis gratuitamente, s�
 Existem diferentes métodos de data wiping, variando em níveis de segurança e complexidade:</p>
 <ul>
 <li><strong>Sobrescrita simples:</strong> Substitui os dados com zeros ou padrões aleatórios uma única vez. Adequado para uso doméstico ou dados não críticos.</li>
-<li><strong>Sobrescrita múltipla (DoD 5220.22-M):</strong> Padrão do Departamento de Defesa dos EUA, que realiza várias passagens com diferentes padrões de bits. Indicado para dados mais sensíveis.</li>
+<li><strong>Padrões de referência:</strong> a norma atual é a NIST SP 800-88 Rev. 2 (2025), que orienta um programa de sanitização com os níveis limpar, expurgar e destruir, além da IEEE 2883. O antigo método DoD 5220.22-M, de várias passagens, não é mais necessário em discos atuais e não é adequado a SSDs.</li>
 <li><strong>Métodos criptográficos:</strong> Consiste na destruição segura de chaves de criptografia, inutilizando os dados protegidos por elas. Bastante utilizado em SSDs e dispositivos com criptografia nativa.</li>
 </ul>
 <p><strong>Por que Implementar o Wipe em sua rotina?</strong><br><br>
