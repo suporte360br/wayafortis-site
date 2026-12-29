@@ -55,6 +55,11 @@ a.cartao:hover{box-shadow:0 14px 30px rgba(11,25,32,.12);color:var(--wf-navy)}
 .wfb .indice{border:1px solid #e3e7eb;border-radius:12px;padding:14px 18px;margin-bottom:24px}
 .wfb .indice ul{margin:6px 0 0;padding-left:18px}
 .wfb .post-content h2,.wfb .post-content h3{scroll-margin-top:90px}
+.wfb .busca{margin-bottom:16px;max-width:520px}
+.wfb .busca label{display:block;font-weight:700;margin-bottom:6px}
+.wfb .busca input{width:100%;border:1px solid #c5ced6;border-radius:12px;padding:10px 14px;font-size:1rem}
+.wfb .busca input:focus{outline:2px solid var(--wf-verde);border-color:transparent}
+.wfb .busca .contagem{margin:6px 0 0;font-size:.9rem;min-height:1.3em}
 .wfb .filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .wfb .filtros button{border:1px solid var(--wf-verde);background:#fff;color:var(--wf-verde-escuro);border-radius:999px;padding:6px 14px;font-weight:600}
 .wfb .filtros button[aria-pressed="true"]{background:var(--wf-verde-escuro);color:#fff}

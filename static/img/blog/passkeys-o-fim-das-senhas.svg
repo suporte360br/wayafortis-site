@@ -2,9 +2,10 @@
 <defs><linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1920"/><stop offset="1" stop-color="#132F38"/></linearGradient>
 <radialGradient id="b"><stop offset="0" stop-color="#00B08D" stop-opacity=".55"/><stop offset="1" stop-color="#00B08D" stop-opacity="0"/></radialGradient></defs>
 <rect width="1200" height="628" fill="url(#f)"/><circle cx="969" cy="319" r="360" fill="url(#b)"/><circle cx="969" cy="319" r="150" fill="none" stroke="#00B08D" stroke-opacity="0.34" stroke-width="2"/><circle cx="969" cy="319" r="235" fill="none" stroke="#00B08D" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="3 14"/><circle cx="969" cy="319" r="325" fill="none" stroke="#00B08D" stroke-opacity="0.22" stroke-width="2"/><circle cx="969" cy="319" r="420" fill="none" stroke="#00B08D" stroke-opacity="0.16" stroke-width="2" stroke-dasharray="3 14"/><circle cx="969" cy="319" r="520" fill="none" stroke="#00B08D" stroke-opacity="0.10" stroke-width="2"/><circle cx="789" cy="367" r="3" fill="#00B08D" opacity=".55"/><circle cx="674" cy="208" r="4" fill="#00B08D" opacity=".55"/><circle cx="617" cy="389" r="5" fill="#00B08D" opacity=".55"/><circle cx="588" cy="479" r="6" fill="#00B08D" opacity=".55"/><circle cx="874" cy="264" r="3" fill="#00B08D" opacity=".55"/><circle cx="717" cy="417" r="4" fill="#00B08D" opacity=".55"/><circle cx="638" cy="493" r="5" fill="#00B08D" opacity=".55"/><circle cx="899" cy="271" r="6" fill="#00B08D" opacity=".55"/><circle cx="1029" cy="420" r="3" fill="#00B08D" opacity=".55"/>
-<g transform="translate(813 163) scale(13)" fill="none" stroke="#fff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.500" cy="15.500" r="4.500"/><path d="m11 12 9-9M16.500 6.500l3 3M14 9l2 2"/></g>
-<rect x="72" y="420" width="90" height="8" rx="4" fill="#00B08D"/>
+<g transform="translate(864 56) scale(9)" fill="none" stroke="#fff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.500" cy="15.500" r="4.500"/><path d="m11 12 9-9M16.500 6.500l3 3M14 9l2 2"/></g>
+<rect x="72" y="340" width="90" height="8" rx="4" fill="#00B08D"/>
 <g font-family="Montserrat,'Segoe UI',Arial,sans-serif" fill="#fff">
-<text x="72" y="515" font-size="68" font-weight="800">Passkeys</text>
+<text x="72" y="432" font-size="62" font-weight="800">Passkeys: como entrar sem</text>
+<text x="72" y="505" font-size="62" font-weight="800">senha e com mais segurança</text>
 <text x="72" y="567" font-size="26" font-weight="700" letter-spacing="7" fill="#BFC5CC">WAYA FORTIS</text></g>
 </svg>
