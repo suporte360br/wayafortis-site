@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap');
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 800;font-display:swap;src:url(/static/fonts/inter-latin.woff2) format('woff2')}
 
 html,
 body {
@@ -7,7 +7,7 @@ body {
   /* Remover margens padrão */
   background-color: #efefef;
   font-size: 16px;
-  font-family: 'raleway';
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
 }
 
 a {
@@ -17,7 +17,7 @@ a {
 body {
   display: flex;
   flex-direction: column;
-  font-family: 'raleway';
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
 }
 
 main {
@@ -163,7 +163,7 @@ footer {
 .link-btn-carousel {
   border-radius: 30px !important;
   font-size: 1.5rem;
-  font-family: "Raleway";
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
   font-weight: 900;
   letter-spacing: 0px;
   white-space: nowrap;
@@ -307,7 +307,7 @@ footer a:hover {
 
 /* Estilos Cookie Consent */
 #cc-main {
-  font-family: 'raleway';
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
   font-size: .9rem;
 }
 
@@ -737,7 +737,7 @@ html,
 body {
   background-color: var(--wf-bg) !important;
   color: var(--wf-ink);
-  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif !important;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif !important;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -757,7 +757,7 @@ h1, h2, h3, h4, h5, h6,
 .page-title, .page-title-h2, .page-title-h3,
 .carousel-title, .section-header h2,
 .footer-title, .service-title, .stat-number {
-  font-family: 'Montserrat', 'Inter', sans-serif !important;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif !important;
   color: var(--wf-ink);
   letter-spacing: -0.015em;
   line-height: 1.2;
@@ -876,7 +876,7 @@ a:hover {
   background-color: var(--wf-emerald) !important;
   border: none !important;
   color: #fff !important;
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif !important;
   font-weight: 700 !important;
   border-radius: 999px !important;
   box-shadow: 0 12px 30px rgba(0, 143, 114, .40);
