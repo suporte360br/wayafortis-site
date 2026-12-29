@@ -29,6 +29,16 @@ a.cartao:hover{box-shadow:0 14px 30px rgba(11,25,32,.12);color:var(--wf-navy)}
 .wf .prosa{background:#fff;border:1px solid #e3e7eb;border-radius:16px;padding:32px;max-width:860px;margin:0 auto;overflow-wrap:anywhere}
 .wf .prosa img{max-width:100%;height:auto;border-radius:10px}
 .wf .prosa h1,.wf .prosa h2,.wf .prosa h3{color:var(--wf-navy);max-width:none;font-size:1.3rem;margin-top:24px}
+/* paginas */
+.wf .duas{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start}
+.wf .duas>img{width:220px;max-width:100%;height:auto;border-radius:12px;box-shadow:0 14px 30px rgba(11,25,32,.18)}
+.wf .duas>div{flex:1 1 320px}
+.wf .grade.mini{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.wf .grade.mini .cartao{text-align:center;padding:16px 12px}
+.wf .ic{display:flex;align-items:center;justify-content:center;height:84px;border-radius:12px;background:linear-gradient(135deg,var(--wf-verde),var(--wf-navy));margin-bottom:14px;padding:16px}
+.wf .ic.claro{background:var(--wf-claro)}
+.wf .ic img{max-height:100%;max-width:70%}
+.wf .cartao b{color:var(--wf-verde-escuro)}
 /* blog */
 .wfb .posts-container{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;max-width:1150px;margin:0 auto;padding:0 24px!important}
 .wfb .posts-container .card{width:auto;max-width:none;margin:0;border:1px solid #e3e7eb;border-radius:14px;overflow:hidden;text-decoration:none;color:var(--wf-navy)}
