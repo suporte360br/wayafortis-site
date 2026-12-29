@@ -54,6 +54,7 @@ a.cartao:hover{box-shadow:0 14px 30px rgba(11,25,32,.12);color:var(--wf-navy)}
 .wfb .resumo p{margin:4px 0 0}
 .wfb .indice{border:1px solid #e3e7eb;border-radius:12px;padding:14px 18px;margin-bottom:24px}
 .wfb .indice ul{margin:6px 0 0;padding-left:18px}
+.wf .prosa h4{font-size:1.02rem;font-weight:700;margin:14px 0 4px}
 .wfb .post-content h2,.wfb .post-content h3{scroll-margin-top:90px}
 .wfb .busca{margin-bottom:16px;max-width:520px}
 .wfb .busca label{display:block;font-weight:700;margin-bottom:6px}

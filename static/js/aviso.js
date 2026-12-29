@@ -8,7 +8,7 @@
   aviso.id = 'wf-aviso';
   aviso.setAttribute('role', 'region');
   aviso.setAttribute('aria-label', 'Aviso de privacidade');
-  aviso.innerHTML = '<span>Este site não usa cookies de publicidade nem de rastreamento. <a href="/politica-de-cookies/">Saiba mais</a></span><button type="button">Entendi</button>';
+  aviso.innerHTML = '<span>Este site não usa cookies de publicidade nem de rastreamento. <a href="/politica-de-privacidade/#cookies">Saiba mais</a></span><button type="button">Entendi</button>';
   aviso.querySelector('button').addEventListener('click', () => {
     try { localStorage.setItem(CHAVE, '1'); } catch {}
     aviso.remove();

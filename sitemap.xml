@@ -33,16 +33,13 @@
   <url><loc>https://wayafortis.com.br/blog/artigos/entendendo-spf-dkim-dmarc/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/fake-news-tudo-que-voce-precisa-saber-para-nao-cair-nessa/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/falsa-central-do-banco-e-boleto-adulterado/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://wayafortis.com.br/blog/artigos/golpe-da-voz-e-do-video-falsos/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/ia-para-seguranca/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://wayafortis.com.br/blog/artigos/ia-sem-regra-no-trabalho/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/ipv6-o-futuro-da-conectividade-na-internet/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/keycloak-a-solucao-completa-para-gestao-de-identidade-e-acesso/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/lgpd-para-pequenas-empresas/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/lgpd/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/passkeys-o-fim-das-senhas/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/pdsi/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://wayafortis.com.br/blog/artigos/pix-mais-seguro/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/politica-corporativa-inteligencia-artifical/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/politica-de-mesa/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/por-que-fazer-teste-de-seguranca/</loc><lastmod>2026-12-29</lastmod></url>
@@ -55,7 +52,6 @@
   <url><loc>https://wayafortis.com.br/blog/artigos/seu-celular-sumiu-ou-foi-roubado-saiba-o-que-fazer-o-quanto-antes/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/sistema-gestao-continuidade-negocios/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/threat-hunting-threat-intel/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://wayafortis.com.br/blog/artigos/treinamento-e-conscientizacao/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/vazamento-de-dados-prazo-da-anpd/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/blog/artigos/wipe/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://wayafortis.com.br/cartilha-codigo-de-conduta-etica-e-compliance/</loc></url>
@@ -67,7 +63,6 @@
   <url><loc>https://wayafortis.com.br/cartilha-de-seguranca-para-internet/celulares-e-tablets/</loc></url>
   <url><loc>https://wayafortis.com.br/cartilha-de-seguranca-para-internet/codigos-maliciosos/</loc></url>
   <url><loc>https://wayafortis.com.br/cartilha-de-seguranca-para-internet/comercio-via-internet/</loc></url>
-  <url><loc>https://wayafortis.com.br/cartilha-de-seguranca-para-internet/como-garantir-sua-privacidade-no-facebook/</loc></url>
   <url><loc>https://wayafortis.com.br/cartilha-de-seguranca-para-internet/computadores/</loc></url>
   <url><loc>https://wayafortis.com.br/cartilha-de-seguranca-para-internet/furto-de-celular/</loc></url>
   <url><loc>https://wayafortis.com.br/cartilha-de-seguranca-para-internet/phishing-e-outros-golpes/</loc></url>
@@ -92,7 +87,6 @@
   <url><loc>https://wayafortis.com.br/o-que-fazemos/servicos-seguranca/</loc></url>
   <url><loc>https://wayafortis.com.br/o-que-fazemos/servicos-tecnologia/</loc></url>
   <url><loc>https://wayafortis.com.br/o-que-fazemos/solucoes/</loc></url>
-  <url><loc>https://wayafortis.com.br/politica-de-cookies/</loc></url>
   <url><loc>https://wayafortis.com.br/politica-de-privacidade/</loc></url>
   <url><loc>https://wayafortis.com.br/politica-esg/</loc></url>
   <url><loc>https://wayafortis.com.br/principais-eventos/</loc></url>
@@ -102,27 +96,13 @@
   <url><loc>https://wayafortis.com.br/servicos/alocacao-de-recursos/</loc></url>
   <url><loc>https://wayafortis.com.br/servicos/desenvolvimento-sob-medida/</loc></url>
   <url><loc>https://wayafortis.com.br/soc/</loc></url>
-  <url><loc>https://wayafortis.com.br/soc/gestao/</loc></url>
-  <url><loc>https://wayafortis.com.br/soc/monitoramento/</loc></url>
-  <url><loc>https://wayafortis.com.br/soc/monitoramento/noc/</loc></url>
   <url><loc>https://wayafortis.com.br/solucoes/ciso/</loc></url>
+  <url><loc>https://wayafortis.com.br/solucoes/conscientizacao/</loc></url>
   <url><loc>https://wayafortis.com.br/solucoes/consultoria-em-ti/</loc></url>
   <url><loc>https://wayafortis.com.br/solucoes/continuidade-de-negocios/</loc></url>
   <url><loc>https://wayafortis.com.br/solucoes/cyber-security/</loc></url>
-  <url><loc>https://wayafortis.com.br/solucoes/e-leaning/</loc></url>
   <url><loc>https://wayafortis.com.br/solucoes/gestao-de-identidade-de-acessos/</loc></url>
-  <url><loc>https://wayafortis.com.br/solucoes/icma/</loc></url>
-  <url><loc>https://wayafortis.com.br/solucoes/keycloak/</loc></url>
-  <url><loc>https://wayafortis.com.br/solucoes/pam/</loc></url>
   <url><loc>https://wayafortis.com.br/solucoes/pentest/</loc></url>
-  <url><loc>https://wayafortis.com.br/solucoes/portal-de-seguranca/</loc></url>
-  <url><loc>https://wayafortis.com.br/solucoes/resposta-a-incidentes/</loc></url>
-  <url><loc>https://wayafortis.com.br/solucoes/si/</loc></url>
   <url><loc>https://wayafortis.com.br/solucoes/siem/</loc></url>
-  <url><loc>https://wayafortis.com.br/solucoes/simulacao-de-phishing/</loc></url>
-  <url><loc>https://wayafortis.com.br/solucoes/sso/</loc></url>
-  <url><loc>https://wayafortis.com.br/solucoes/ti-as-a-service/</loc></url>
-  <url><loc>https://wayafortis.com.br/solucoes/zero-trust/</loc></url>
   <url><loc>https://wayafortis.com.br/termos-de-uso/</loc></url>
-  <url><loc>https://wayafortis.com.br/trabalhe-conosco/</loc></url>
 </urlset>
