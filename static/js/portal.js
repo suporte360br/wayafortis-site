@@ -19,12 +19,3 @@ var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
   return new bootstrap.Tooltip(tooltipTriggerEl)
 })
 
-// Busca
-
-const form = document.getElementById('search-bar')
-const inputSubmit = document.getElementById("searchInput")
-
-form.addEventListener('submit', (e) => {
-  window.open('/busca?search=' + inputSubmit.value, '_self')
-  e.preventDefault()
-})
