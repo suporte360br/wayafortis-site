@@ -1,0 +1,41 @@
+# Waya Fortis
+
+> Cibersegurança, privacidade, continuidade e tecnologia para empresas. Site em português do Brasil.
+
+Contato: contato@wayafortis.com.br. Para avisar um incidente de segurança, use a página do CSIRT.
+
+## Serviços
+- [CISO as a Service (vCISO)](https://wayafortis.com.br/solucoes/ciso/): Apoio de um executivo de segurança experiente para governar e evoluir a segurança da informação, sem manter um CISO em tempo integral.
+- [Conscientização e Treinamento](https://wayafortis.com.br/solucoes/conscientizacao/): E-learning, portal de segurança e simulação de phishing para reduzir o erro humano e comprovar a capacitação.
+- [Consultoria em TI e TI como Serviço](https://wayafortis.com.br/solucoes/consultoria-em-ti/): Planejamento, projetos e operação contínua de TI, no formato que a sua empresa precisar.
+- [Continuidade de Negócios](https://wayafortis.com.br/solucoes/continuidade-de-negocios/): Políticas, processos e práticas para manter as operações críticas durante incidentes ou desastres e voltar ao normal com rapidez.
+- [Segurança da Informação e Cibersegurança](https://wayafortis.com.br/solucoes/cyber-security/): Da governança à proteção do ambiente digital: diagnóstico, controles técnicos e preparo das equipes.
+- [Identidade e Acesso](https://wayafortis.com.br/solucoes/gestao-de-identidade-de-acessos/): Contas, privilégios e autenticação sob controle: identidades, acessos privilegiados, login único, Keycloak e Zero Trust.
+- [Teste de Intrusão (Pentest)](https://wayafortis.com.br/solucoes/pentest/): Simulação controlada de ataques reais para encontrar vulnerabilidades, falhas de configuração e erros de lógica antes dos invasores.
+- [Campanha de Phishing Simulado](https://wayafortis.com.br/solucoes/phishing-simulado/): Campanha de phishing simulado com autorização por escrito: etapas, o que sua empresa recebe e como pedir uma proposta.
+- [Monitoramento e Resposta a Incidentes](https://wayafortis.com.br/solucoes/siem/): SIEM, inteligência de ameaças e resposta a incidentes, da detecção às lições aprendidas.
+- [Segurança da Informação](https://wayafortis.com.br/o-que-fazemos/servicos-seguranca/): Nós protegemos o que é realmente importante: a continuidade do seu negócio.
+- [Tecnologia da Informação](https://wayafortis.com.br/o-que-fazemos/servicos-tecnologia/): Serviços de tecnologia da informação para apoiar e melhorar o negócio, com segurança desde o planejamento.
+- [Auditoria](https://wayafortis.com.br/o-que-fazemos/auditoria/): O serviço de auditoria é essencial para avaliar a conformidade, a eficácia, a segurança, a privacidade e a contingência dos processos de uma empresa. Este…
+- [Avaliação de conformidade](https://wayafortis.com.br/o-que-fazemos/avaliacao-conformidade/): A avaliação de conformidade em segurança da informação, tecnologia, privacidade e prevenção a fraudes é um processo essencial para garantir que as…
+- [Prevenção a Fraudes](https://wayafortis.com.br/o-que-fazemos/prevencao-a-fraudes/): Soluções de prevenção à fraude para proteger sua empresa. Waya Fortis: tecnologia, compliance e segurança da informação para reduzir riscos.
+- [Alocação de Recursos, Outsourcing e Serviços](https://wayafortis.com.br/servicos/alocacao-de-recursos/): Alocação de especialistas, outsourcing estratégico e serviços em TI. Waya Fortis: inovação, segurança e eficiência para sua empresa crescer.
+- [Desenvolvimento Sob Medida](https://wayafortis.com.br/servicos/desenvolvimento-sob-medida/): O mercado dispõe de uma ampla gama de recursos prontos para integrar os departamentos de sua empresa e proporcionar o acesso rápido a dados e informações.…
+- [Centro de Operações de Segurança (SOC)](https://wayafortis.com.br/soc/): Uma central de inteligência remota que acompanha seus sistemas continuamente, detecta acessos e atividades suspeitas e age ao menor sinal de violação.
+
+## A empresa
+- [Quem somos](https://wayafortis.com.br/quem-somos/)
+- [Apresentação institucional](https://wayafortis.com.br/apresentacao-institucional/)
+- [CSIRT](https://wayafortis.com.br/csirt/)
+- [Contato](https://wayafortis.com.br/contato/)
+
+## Conteúdo educativo
+- [Blog](https://wayafortis.com.br/blog/artigos/)
+- [Glossário](https://wayafortis.com.br/glossario/)
+- [Leis e normas](https://wayafortis.com.br/leis/)
+- [Dicas de segurança](https://wayafortis.com.br/dicas/seguranca/)
+- [Diagnóstico de segurança](https://wayafortis.com.br/diagnostico/)
+
+## Opcional
+- [Mapa do site](https://wayafortis.com.br/mapa-do-site/)
+- [Política de privacidade](https://wayafortis.com.br/politica-de-privacidade/)
